@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-03T10:30:08Z",
-  "total_companies": 45,
+  "generated_at": "2026-12-03T12:14:34Z",
+  "total_companies": 90,
   "categories": [
     {
       "id": "ai-autonomy",
       "name": "Yapay Zeka, Uç Bilişim (Edge-AI) ve Otonomi",
+      "count": 15
+    },
+    {
+      "id": "cyber-simulation-software",
+      "name": "Siber Güvenlik, Simülasyon ve Kritik Yazılım",
       "count": 15
     },
     {
@@ -15,6 +20,16 @@
     {
       "id": "ew-rf-comms",
       "name": "Elektronik Harp, Haberleşme ve RF",
+      "count": 15
+    },
+    {
+      "id": "naval-space-aerospace",
+      "name": "Deniz, Uzay ve Havacılık Sistemleri",
+      "count": 15
+    },
+    {
+      "id": "robotics-mechatronics-power",
+      "name": "Robotik, Mekatronik, Malzeme ve Güç Sistemleri",
       "count": 15
     }
   ],
@@ -433,6 +448,410 @@
       "size": "Startup (<50)",
       "remote_policy": "Ofis",
       "category_name": "Yapay Zeka, Uç Bilişim (Edge-AI) ve Otonomi"
+    },
+    {
+      "id": "adeo-cyber-security",
+      "name": "ADEO Cyber Security",
+      "website": "https://adeo.com.tr",
+      "city": "İstanbul",
+      "location_detail": "İstanbul",
+      "category": "cyber-simulation-software",
+      "focus_areas": [
+        "Yönetilen Güvenlik Hizmetleri (MSSP)",
+        "Adli Bilişim ve Olay Müdahale (DFIR)",
+        "Tehdit Avcılığı (Threat Hunting)",
+        "Yönetişim, Risk ve Uyumluluk (GRC)"
+      ],
+      "tech_stack": [
+        "SIEM / EDR",
+        "Python",
+        "PowerShell",
+        "Windows / Linux Forensics",
+        "KQL / Sigma",
+        "Ağ Trafiği Analizi"
+      ],
+      "why_listed": "Gerçek siber olaylara müdahale, adli bilişim (DFIR) ve proaktif tehdit avcılığı konusunda Türkiye'nin en deneyimli ekiplerinden birine sahiptir; log analizi, detection engineering ve olay müdahale simülasyonlarında kendini kanıtlamış adaylara kapı açar.",
+      "culture": "Saha gerçeklerine dayalı, kriz anlarında soğukkanlı mühendislik yaklaşımını ve sürekli teknik gelişimi öne çıkaran uzman ekip kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Hibrit",
+      "category_name": "Siber Güvenlik, Simülasyon ve Kritik Yazılım"
+    },
+    {
+      "id": "berqnet",
+      "name": "Berqnet",
+      "website": "https://berqnet.com",
+      "city": "Kocaeli / İstanbul",
+      "location_detail": "Gebze OSB (Logo Yazılım Kampüsü)",
+      "category": "cyber-simulation-software",
+      "focus_areas": [
+        "Yerli Güvenlik Duvarı (Firewall)",
+        "SASE Platformu",
+        "Sıfır Güven Ağ Erişimi (ZTNA)",
+        "Ağ Güvenliği ve Loglama (5651)"
+      ],
+      "tech_stack": [
+        "C/C++",
+        "Go",
+        "Python",
+        "Linux Networking / Netfilter",
+        "VPN / WireGuard / IPsec",
+        "React"
+      ],
+      "why_listed": "Tamamen yerli Ar-Ge ile geliştirilen güvenlik duvarı ve SASE/ZTNA ürünlerini binlerce kuruma ulaştırır; Linux ağ yığını, paket filtreleme, VPN protokolleri ve yüksek performanslı sistem programlama pratiği olan mühendisler için güçlü bir ürün evidir.",
+      "culture": "Güçlü bir yazılım kampüsü altyapısı içinde ürün odaklı, sürdürülebilir ve mühendislik kalitesine önem veren Ar-Ge kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Hibrit",
+      "category_name": "Siber Güvenlik, Simülasyon ve Kritik Yazılım"
+    },
+    {
+      "id": "bga-security",
+      "name": "BGA Security",
+      "website": "https://www.bgasecurity.com",
+      "city": "İstanbul / Ankara",
+      "location_detail": "İstanbul / Ankara",
+      "category": "cyber-simulation-software",
+      "focus_areas": [
+        "Ofansif Siber Güvenlik",
+        "Sızma Testi (Pentest)",
+        "Siber Olay Müdahale (DFIR)",
+        "Güvenlik Mimarisi ve Eğitim (Siber Kamp)"
+      ],
+      "tech_stack": [
+        "Python",
+        "Bash / PowerShell",
+        "Linux",
+        "Burp Suite / Metasploit",
+        "Tersine Mühendislik",
+        "Ağ Protokolleri"
+      ],
+      "why_listed": "Türkiye siber güvenlik topluluğunun ve Siber Kamp gibi yetenek programlarının öncülerindendir; diploma yerine CTF dereceleri, zafiyet araştırmaları ve sahadaki ofansif güvenlik becerisine doğrudan değer verir.",
+      "culture": "Araştırma, bilgi paylaşımı ve ofansif güvenlik zihniyetini merkeze alan, topluluk ruhu güçlü teknik ekip kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Hibrit",
+      "category_name": "Siber Güvenlik, Simülasyon ve Kritik Yazılım"
+    },
+    {
+      "id": "brandefense",
+      "name": "Brandefense",
+      "website": "https://brandefense.io",
+      "city": "Ankara",
+      "location_detail": "ODTÜ Teknokent / Bilkent Cyberpark",
+      "category": "cyber-simulation-software",
+      "focus_areas": [
+        "Dijital Risk Koruması (DRP)",
+        "Siber Tehdit İstihbaratı (CTI)",
+        "Dış Saldırı Yüzeyi Yönetimi (EASM)",
+        "Yapay Zeka Destekli Tehdit Analizi"
+      ],
+      "tech_stack": [
+        "Python",
+        "Go",
+        "NLP / ML",
+        "Docker",
+        "PostgreSQL",
+        "Elasticsearch"
+      ],
+      "why_listed": "Yapay zeka destekli dijital risk koruması ve siber tehdit istihbaratı ürünleri geliştirerek uluslararası pazara açılır; veri toplama otomasyonu, makine öğrenmesi ve tehdit analizi portfolyosu olan mühendisler için dinamik bir merkezdir.",
+      "culture": "ODTÜ Teknokent ekosisteminde büyüyen, çevik, araştırma merakı yüksek ve ürün odaklı ölçeklenen girişim kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Hibrit",
+      "category_name": "Siber Güvenlik, Simülasyon ve Kritik Yazılım"
+    },
+    {
+      "id": "cybersoft",
+      "name": "Cybersoft",
+      "website": "https://cs.com.tr",
+      "city": "Ankara / İstanbul",
+      "location_detail": "ODTÜ Teknokent (Ankara) / İstanbul",
+      "category": "cyber-simulation-software",
+      "focus_areas": [
+        "Kritik Kamu ve Finans Yazılımları",
+        "Yüksek Erişilebilirlikli Kurumsal Mimariler",
+        "Büyük Ölçekli Sistem Modernizasyonu",
+        "Uçtan Uca Ar-Ge ve Ürün Geliştirme"
+      ],
+      "tech_stack": [
+        "Java",
+        "Spring Boot",
+        "Kubernetes / OpenShift",
+        "PostgreSQL / Oracle",
+        "Kafka",
+        "React / Angular"
+      ],
+      "why_listed": "Türkiye'nin ilk Ar-Ge merkezlerinden biri olarak milyonlarca kullanıcıya kesintisiz hizmet veren kritik kamu ve finans sistemlerini inşa eder; yüksek eşzamanlılık, dağıtık sistem tasarımı ve hata toleranslı yazılım mimarisi konusunda derin mühendislik pratiği kazandırır.",
+      "culture": "ODTÜ Teknokent köklerine dayanan, kurumsal mühendislik disiplinini güçlü bir Ar-Ge geleneğiyle sürdüren köklü yazılım evi kültürü.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Hibrit",
+      "category_name": "Siber Güvenlik, Simülasyon ve Kritik Yazılım"
+    },
+    {
+      "id": "cyberwise",
+      "name": "Cyberwise",
+      "website": "https://www.cyberwise.com",
+      "city": "İstanbul / Ankara",
+      "location_detail": "Kozyatağı (İstanbul) / ODTÜ Teknokent (Ankara)",
+      "category": "cyber-simulation-software",
+      "focus_areas": [
+        "Uçtan Uca Siber Güvenlik",
+        "Yönetilen Güvenlik Hizmetleri (SOC / MSSP)",
+        "Sızma Testi ve Güvenlik Denetimi",
+        "Kritik Altyapı Güvenliği"
+      ],
+      "tech_stack": [
+        "SIEM / SOAR",
+        "Python",
+        "Linux",
+        "Ağ Güvenliği",
+        "EDR / XDR",
+        "Bulut Güvenliği"
+      ],
+      "why_listed": "Türkiye'nin en kapsamlı siber güvenlik entegratör ve MSSP yapılarından biridir; kritik kamu, finans ve kurumsal altyapılarda aktif savunma, SOC mühendisliği ve güvenlik mimarisi deneyimi kazanmak isteyenler için güçlü bir okuldur.",
+      "culture": "ODTÜ Teknokent ve İstanbul ofisleriyle kurumsal ölçekte ama teknik uzmanlık odaklı, sürekli eğitim ve sertifikasyonu destekleyen yapı.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Hibrit",
+      "category_name": "Siber Güvenlik, Simülasyon ve Kritik Yazılım"
+    },
+    {
+      "id": "innova",
+      "name": "İnnova",
+      "website": "https://www.innova.com.tr",
+      "city": "İstanbul / Ankara",
+      "location_detail": "İTÜ Ayazağa (İstanbul) / ODTÜ Teknokent (Ankara)",
+      "category": "cyber-simulation-software",
+      "focus_areas": [
+        "Kritik Altyapı ve Telekom Yazılımları",
+        "Ulusal Ölçekli Sistem Entegrasyonu",
+        "Siber Güvenlik ve Kimlik Yönetimi",
+        "Akıllı Şehirler ve Sağlık Bilişimi"
+      ],
+      "tech_stack": [
+        "Java",
+        "C# / .NET",
+        "Python",
+        "Kubernetes",
+        "PostgreSQL / Oracle",
+        "SIEM / IAM"
+      ],
+      "why_listed": "Ülke çapında kritik telekom, kamu ve altyapı yazılımlarını uçtan uca tasarlayıp işletir; büyük ölçekli kritik sistem entegrasyonu, yüksek erişilebilirlik ve güvenli yazılım geliştirme deneyimi kazanmak isteyen mühendisler için geniş bir Ar-Ge sahası sunar.",
+      "culture": "ODTÜ Teknokent ve İstanbul Ar-Ge yerleşkelerinde büyük ölçekli sistem mühendisliği ve kurumsal ürün geliştirme disiplinini birleştiren yapı.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Hibrit",
+      "category_name": "Siber Güvenlik, Simülasyon ve Kritik Yazılım"
+    },
+    {
+      "id": "malwation",
+      "name": "Malwation",
+      "website": "https://www.malwation.com",
+      "city": "İstanbul",
+      "location_detail": "Teknopark İstanbul",
+      "category": "cyber-simulation-software",
+      "focus_areas": [
+        "Zararlı Yazılım Analizi (Sandbox / Threat.Zone)",
+        "İçerik Arındırma ve Yeniden Yapılandırma (CDR)",
+        "Tehdit Tespiti ve Otomasyon",
+        "API ve Dosya Güvenliği (HookMesh)"
+      ],
+      "tech_stack": [
+        "C/C++",
+        "Python",
+        "Rust / Go",
+        "Windows / Linux Kernel",
+        "YARA / Tersine Mühendislik",
+        "Sanallaştırma (KVM/QEMU)"
+      ],
+      "why_listed": "Threat.Zone zararlı yazılım analiz platformu ve HookMesh CDR teknolojisiyle derin sistem seviyesinde yerli güvenlik ürünleri üretir; tersine mühendislik, sandbox mimarisi ve işletim sistemi çekirdeğine meraklı geliştiriciler için nadir bir Ar-Ge ortamıdır.",
+      "culture": "Teknopark İstanbul merkezli, bürokrasisi sıfıra yakın, doğrudan çekirdek teknoloji ve araştırma üreten derin teknoloji girişimi.",
+      "size": "Startup (<50)",
+      "remote_policy": "Hibrit",
+      "category_name": "Siber Güvenlik, Simülasyon ve Kritik Yazılım"
+    },
+    {
+      "id": "numesys",
+      "name": "Numesys",
+      "website": "https://www.numesys.com.tr",
+      "city": "Ankara / İstanbul",
+      "location_detail": "Hacettepe Teknokent (Ankara) / Teknopark İstanbul",
+      "category": "cyber-simulation-software",
+      "focus_areas": [
+        "İleri Mühendislik Simülasyonları (CAE)",
+        "Simülasyon Tabanlı Dijital İkiz",
+        "Savunma ve Havacılık Analizleri (Yapısal/CFD/EM)",
+        "Gömülü Yazılım ve Sistem Modelleme"
+      ],
+      "tech_stack": [
+        "Ansys (Fluent, Mechanical, HFSS, Twin Builder)",
+        "Python / PyAnsys",
+        "C/C++",
+        "MATLAB / Simulink",
+        "HPC / Paralel Hesaplama"
+      ],
+      "why_listed": "Savunma, havacılık ve ileri mühendislik projelerinde yapısal, akışkanlar mekaniği, elektromanyetik ve dijital ikiz simülasyonlarının Türkiye'deki çekirdek uzmanlık merkezlerinden biridir; CAE otomasyonu (PyAnsys) ve çoklu-fizik modelleme portfolyosuna sahip mühendisler için güçlü bir platformdur.",
+      "culture": "Hacettepe Teknokent ve Teknopark İstanbul merkezli, akademi-sanayi köprüsünü canlı tutan, derin mühendislik analizi ve teknik danışmanlık odaklı kültür.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Hibrit",
+      "category_name": "Siber Güvenlik, Simülasyon ve Kritik Yazılım"
+    },
+    {
+      "id": "obss",
+      "name": "OBSS",
+      "website": "https://obss.tech",
+      "city": "İstanbul / Ankara",
+      "location_detail": "İstanbul / ODTÜ Teknokent (Ankara)",
+      "category": "cyber-simulation-software",
+      "focus_areas": [
+        "Kritik Kurumsal ve Savunma Yazılım Mühendisliği",
+        "Yapay Zeka ve Büyük Veri",
+        "Yüksek Güvenilirlikli Dağıtık Sistemler",
+        "DevSecOps ve Bulut Dönüşümü"
+      ],
+      "tech_stack": [
+        "Java",
+        "Python",
+        "Go",
+        "Kubernetes",
+        "Apache Spark / Kafka",
+        "React / TypeScript"
+      ],
+      "why_listed": "Savunma, finans ve kritik kurumsal sektörlerde yüksek ölçekli yazılım projeleri ve yapay zeka çözümleri geliştirir; güçlü kod kalitesi, açık kaynak katkıları ve algoritmik problem çözme becerisine sahip mühendislere hızlı sorumluluk verir.",
+      "culture": "Mühendislik kalitesini ve kod okuryazarlığını öne çıkaran, teknik topluluk ve sürekli öğrenme kültürüne sahip modern yazılım şirketi.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Hibrit",
+      "category_name": "Siber Güvenlik, Simülasyon ve Kritik Yazılım"
+    },
+    {
+      "id": "picus-security",
+      "name": "Picus Security",
+      "website": "https://www.picussecurity.com",
+      "city": "Ankara",
+      "location_detail": "Hacettepe Teknokent (Ankara) / Global",
+      "category": "cyber-simulation-software",
+      "focus_areas": [
+        "İhlal ve Saldırı Simülasyonu (BAS)",
+        "Güvenlik Doğrulama (AEV)",
+        "Tehdit Emülasyonu",
+        "Siber Güvenlik Araştırması (Picus Labs)"
+      ],
+      "tech_stack": [
+        "Go",
+        "Python",
+        "C/C++",
+        "React",
+        "MITRE ATT&CK",
+        "Linux / Windows Internals"
+      ],
+      "why_listed": "Türkiye çıkışlı olup küresel pazarda kategori yaratan Breach and Attack Simulation (BAS) platformunu geliştirir; saldırı simülasyonu, exploit/malware analizi ve ölçeklenebilir sistem mühendisliğinde pratik yetkinliği yüksek profillere güçlü kariyer yolu sunar.",
+      "culture": "Ankara Ar-Ge merkezli, küresel ürün vizyonuna sahip, araştırma odaklı ve yüksek mühendislik standartlı ölçeklenen yapı.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Hibrit",
+      "category_name": "Siber Güvenlik, Simülasyon ve Kritik Yazılım"
+    },
+    {
+      "id": "privia-security",
+      "name": "Privia Security",
+      "website": "https://www.priviasecurity.com",
+      "city": "İstanbul / Ankara",
+      "location_detail": "Ataşehir (İstanbul) / Bilkent (Ankara) / Cumhuriyet Teknokent Ar-Ge",
+      "category": "cyber-simulation-software",
+      "focus_areas": [
+        "Red Teaming",
+        "IT ve OT Sızma Testleri",
+        "Siber Atış Poligonu ve Simülasyon (PriviaHub)",
+        "Siber İstihbarat ve DFIR"
+      ],
+      "tech_stack": [
+        "Python",
+        "Go",
+        "C/C++",
+        "Docker / Sanallaştırma",
+        "Linux",
+        "SCADA / OT Güvenliği"
+      ],
+      "why_listed": "Red Team operasyonlarının yanı sıra PriviaHub siber eğitim/simülasyon platformu ve Siber Savaş Akademisi ile gerçekçi saldırı-savunma senaryoları üretir; ofansif güvenlik ve siber tatbikat altyapısı geliştirmek isteyen yetenekler için ideal bir adrestir.",
+      "culture": "Genç yeteneklere hızlı fırsat tanıyan, rekabetçi CTF ve Ar-Ge kültürünü birleştiren yüksek enerjili siber güvenlik ekibi.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Hibrit",
+      "category_name": "Siber Güvenlik, Simülasyon ve Kritik Yazılım"
+    },
+    {
+      "id": "simbt",
+      "name": "SimBT",
+      "website": "https://www.simbt.com.tr",
+      "city": "Ankara",
+      "location_detail": "ODTÜ Teknokent",
+      "category": "cyber-simulation-software",
+      "focus_areas": [
+        "Savunma ve Denizcilik Simülasyonları (MARSIM)",
+        "Modelleme ve Simülasyon (M&S)",
+        "3B Görselleştirme ve Sanal Gerçeklik (VR)",
+        "Eğitim Simülatörleri"
+      ],
+      "tech_stack": [
+        "C++",
+        "C#",
+        "Unity / Unreal Engine",
+        "HLA / DIS",
+        "OpenGL / DirectX",
+        "Fizik Modelleme"
+      ],
+      "why_listed": "ODTÜ Teknokent'te denizcilik ve savunma odaklı yüksek gerçeklikli eğitim simülatörleri ve dağıtık simülasyon altyapıları geliştirir; 3B grafik programlama, fizik motorları ve C++/oyun motoru portfolyosu olan geliştiriciler için doğrudan savunma simülasyonuna giriş kapısıdır.",
+      "culture": "ODTÜ Teknokent merkezli, görselleştirme ve algoritmik modelleme disiplinlerini birleştiren, teknik derinliği yüksek Ar-Ge ekibi.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis",
+      "category_name": "Siber Güvenlik, Simülasyon ve Kritik Yazılım"
+    },
+    {
+      "id": "simularge",
+      "name": "Simularge",
+      "website": "https://www.simularge.com",
+      "city": "İstanbul",
+      "location_detail": "Maltepe Ar-Ge / Teknopark İstanbul",
+      "category": "cyber-simulation-software",
+      "focus_areas": [
+        "Fizik Tabanlı Dijital İkiz",
+        "Yapay Zeka Destekli Mühendislik Simülasyonu",
+        "Gerçek Zamanlı Süreç Optimizasyonu",
+        "Endüstriyel IoT ve Sensör Füzyonu"
+      ],
+      "tech_stack": [
+        "Python",
+        "C++",
+        "FEA / CFD Modelleme",
+        "PyTorch / TensorFlow",
+        "IoT / MQTT",
+        "Bulut Mimarisi"
+      ],
+      "why_listed": "Klasik fizik tabanlı mühendislik denklemlerini makine öğrenmesi ve gerçek zamanlı sensör verisiyle birleştirerek yeni nesil dijital ikizler üretir; hesaplamalı mühendislik (CAE) ile yapay zeka/yazılımı harmanlayan disiplinlerarası yetenekler için çok güçlü bir adrestir.",
+      "culture": "Derin teknoloji (deep-tech) odaklı, hızlı iterasyon yapan, mühendislik fiziği ile modern yazılım geliştirme pratiklerini buluşturan çevik girişim kültürü.",
+      "size": "Startup (<50)",
+      "remote_policy": "Hibrit",
+      "category_name": "Siber Güvenlik, Simülasyon ve Kritik Yazılım"
+    },
+    {
+      "id": "socradar",
+      "name": "SOCRadar",
+      "website": "https://socradar.io",
+      "city": "İstanbul",
+      "location_detail": "İstanbul / Global",
+      "category": "cyber-simulation-software",
+      "focus_areas": [
+        "Genişletilmiş Tehdit İstihbaratı (XTI)",
+        "Saldırı Yüzeyi Yönetimi (ASM)",
+        "Dijital Risk Koruması (DRP)",
+        "Dark Web İzleme"
+      ],
+      "tech_stack": [
+        "Python",
+        "Go",
+        "Elasticsearch",
+        "Kafka",
+        "Kubernetes",
+        "OSINT / Veri Madenciliği"
+      ],
+      "why_listed": "Milyarlarca tehdit göstergesini gerçek zamanlı işleyen küresel bir XTI platformu üretir; büyük veri boru hatları, dağıtık tarayıcılar, OSINT ve tehdit istihbaratı alanında kendi araçlarını yazan geliştiricilere hızla alan açar.",
+      "culture": "Hızlı ürün geliştirme döngüsüne sahip, global SaaS temposunda çalışan ve teknik inisiyatifi ödüllendiren modern teknoloji kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Uzaktan",
+      "category_name": "Siber Güvenlik, Simülasyon ve Kritik Yazılım"
     },
     {
       "id": "3e-eos",
@@ -1239,6 +1658,850 @@
       "size": "Büyüyen (250+)",
       "remote_policy": "Hibrit",
       "category_name": "Elektronik Harp, Haberleşme ve RF"
+    },
+    {
+      "id": "alp-havacilik",
+      "name": "Alp Havacılık",
+      "website": "https://www.alp.com.tr",
+      "city": "Eskişehir",
+      "location_detail": "Eskişehir Organize Sanayi Bölgesi",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "Helikopter Transmisyon ve Dişli Kutusu",
+        "İniş Takımları",
+        "Jet Motor Kritik Parçaları",
+        "Uçuş Kritik Yapısal Bileşenler",
+        "Hassas Havacılık İmalatı"
+      ],
+      "tech_stack": [
+        "CATIA",
+        "Siemens NX",
+        "ANSYS",
+        "MATLAB",
+        "CAM/CNC",
+        "AS9100"
+      ],
+      "why_listed": "Sikorsky, Pratt & Whitney, GE ve TUSAŞ gibi küresel havacılık devlerinin uçuş kritik helikopter transmisyonları, iniş takımları ve motor parçalarını tasarlayıp üretiyor. Eskişehir havacılık kümelenmesinde mekanik tasarım, yorulma/yapısal analiz ve havacılık kalite-üretim mühendisliğinde dünya standardında deneyim kazandırıyor.",
+      "culture": "Uluslararası havacılık sertifikasyon standartlarıyla (AS9100/NADCAP) çalışan, hassas mühendislik ve sürekli iyileştirme odaklı sanayi kültürü.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Ofis",
+      "category_name": "Deniz, Uzay ve Havacılık Sistemleri"
+    },
+    {
+      "id": "ares-tersanesi",
+      "name": "ARES Tersanesi",
+      "website": "https://ares.global",
+      "city": "Antalya",
+      "location_detail": "Antalya Serbest Bölgesi",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "İDA / SİDA (ULAQ)",
+        "Yüksek Hızlı Karakol Botları",
+        "İleri Kompozit Tekne İnşa",
+        "Deniz Otonomisi Entegrasyonu",
+        "Silah ve Sensör Entegrasyonu"
+      ],
+      "tech_stack": [
+        "C++",
+        "MATLAB/Simulink",
+        "ROS2",
+        "Rhino/AutoCAD",
+        "ANSYS",
+        "NMEA 2000"
+      ],
+      "why_listed": "Türkiye'nin ilk silahlı insansız deniz aracı ULAQ ailesini ve dünyaya ihraç edilen yüksek hızlı kompozit askeri botları geliştiriyor. Antalya'da deniz sistemleri, gemi hidrodinamiği, kompozit yapısal mühendislik ve İDA sistem entegrasyonu alanında doğrudan su üstünde test edilen projeler sunuyor.",
+      "culture": "Akdeniz kıyısında doğrudan deniz testleriyle ilerleyen, hızlı üretim ve uluslararası ihracat odaklı dinamik tersane mühendisliği.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Ofis",
+      "category_name": "Deniz, Uzay ve Havacılık Sistemleri"
+    },
+    {
+      "id": "dearsan-tersanesi",
+      "name": "Dearsan Tersanesi",
+      "website": "https://www.dearsan.com",
+      "city": "İstanbul",
+      "location_detail": "Tuzla",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "İDA / SİDA (SALVO)",
+        "Korvet ve Fırkateyn İnşa",
+        "Açık Deniz Karakol Gemisi",
+        "Savaş Sistemleri Entegrasyonu",
+        "Gemi Mühendisliği"
+      ],
+      "tech_stack": [
+        "AVEVA Marine",
+        "AutoCAD",
+        "ANSYS",
+        "MATLAB/Simulink",
+        "C++",
+        "PLC"
+      ],
+      "why_listed": "Özkaynaklarıyla geliştirdiği SALVO SİDA'nın yanı sıra Tuzla sınıfı karakol gemileri ve ihraç korvet/fırkateyn projelerini uçtan uca yürüten özel askeri tersane. Platform tasarımı, silah-sensör entegrasyonu ve insansız deniz araçlarının saha atış testlerinde aktif görev almak isteyen mühendisler için cazip.",
+      "culture": "Tuzla denizcilik ekosisteminde çok uluslu savunma projelerini eş zamanlı yöneten, hızlı karar alma yapısına sahip özel tersane kültürü.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Ofis",
+      "category_name": "Deniz, Uzay ve Havacılık Sistemleri"
+    },
+    {
+      "id": "deltav-uzay",
+      "name": "DeltaV Uzay Teknolojileri",
+      "website": "https://www.deltav.com.tr",
+      "city": "İstanbul",
+      "location_detail": "Teknopark İstanbul, Pendik",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "Hibrit Roket Motorları",
+        "Sonda Roketleri",
+        "Uzay İtki Sistemleri",
+        "Uçuş Bilgisayarı",
+        "Güdüm ve Kontrol"
+      ],
+      "tech_stack": [
+        "C",
+        "C++",
+        "MATLAB/Simulink",
+        "ANSYS Fluent",
+        "SolidWorks",
+        "LabVIEW"
+      ],
+      "why_listed": "Türkiye'nin ilk hibrit roket motorunu ve uzay sınırını aşan sonda roketlerini (SORS) geliştirerek Milli Uzay Programı'nın itki ayağında kritik rol oynuyor. Roket itki, yanma analizi, telemetri ve ateşleme test sistemlerinde pratik proje geçmişine sahip mühendisler için eşsiz bir saha.",
+      "culture": "Teknopark İstanbul Ar-Ge ofisi ile ateşleme test sahalarını birleştiren, deneysel doğrulama ve Ar-Ge odaklı mühendislik kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis",
+      "category_name": "Deniz, Uzay ve Havacılık Sistemleri"
+    },
+    {
+      "id": "fergani-uzay",
+      "name": "Fergani Uzay",
+      "website": "https://www.ferganispace.com",
+      "city": "İstanbul",
+      "location_detail": "Arnavutköy",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "Yörünge Transfer Aracı (YTA)",
+        "Küresel Konumlama Takım Uydu",
+        "Uzay İtki Sistemleri",
+        "Uzay Aviyoniği",
+        "Güdüm ve Seyrüsefer"
+      ],
+      "tech_stack": [
+        "C++",
+        "C",
+        "Python",
+        "RTOS",
+        "MATLAB/Simulink",
+        "FPGA",
+        "ANSYS"
+      ],
+      "why_listed": "Alçak Dünya yörüngesi (LEO) takım uyduları, yörünge transfer araçları ve özgün uzay itki sistemleri geliştiriyor. Yeni nesil uzay mühendisliğinde hızlı prototipleme, gömülü uçuş bilgisayarları ve GNC algoritmaları üzerinde çalışan yetenekler için yüksek etki alanı sunuyor.",
+      "culture": "Hızlı yineleme ve uçtan uca donanım-yazılım testine odaklanan, iddialı uzay hedefleriyle büyüyen çevik mühendislik ekibi.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis",
+      "category_name": "Deniz, Uzay ve Havacılık Sistemleri"
+    },
+    {
+      "id": "gumush-aerospace",
+      "name": "GUMUSH AeroSpace",
+      "website": "https://gumush.com.tr",
+      "city": "İstanbul",
+      "location_detail": "İTÜ ARI Teknokent, Maslak",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "Küp Uydu (CubeSat)",
+        "Uydu Alt Sistemleri",
+        "Güneş Paneli ve Güç Birimi (EPS)",
+        "Yapısal ve Termal Analiz",
+        "Uzay Aviyoniği"
+      ],
+      "tech_stack": [
+        "C",
+        "C++",
+        "Altium Designer",
+        "ANSYS",
+        "SolidWorks",
+        "RTOS"
+      ],
+      "why_listed": "İTÜ uzay ekosisteminden doğan ve uluslararası standartlarda küp uydu alt sistemleri (EPS, OBC, yapısal gövde, haberleşme) üretip ihraç eden uzman bir uzay mühendisliği firması. Akademik uydu/roket takımlarından gelen donanım, termal-yapısal analiz ve gömülü yazılım portfolyosuna yüksek değer veriyor.",
+      "culture": "İTÜ ARI Teknokent merkezli, akademik disiplin ile ticari uzay kalifikasyonunu birleştiren butik Ar-Ge kültürü.",
+      "size": "Startup (<50)",
+      "remote_policy": "Hibrit",
+      "category_name": "Deniz, Uzay ve Havacılık Sistemleri"
+    },
+    {
+      "id": "hello-space",
+      "name": "Hello Space",
+      "website": "https://www.hellospace.world",
+      "city": "Ankara",
+      "location_detail": "Çankaya (Bilkent Ekosistemi)",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "PocketQube Cep Uydusu",
+        "Uydu IoT Ağı",
+        "Gömülü Uçuş Yazılımı",
+        "RF Haberleşme",
+        "Takım Uydu Operasyonu"
+      ],
+      "tech_stack": [
+        "C",
+        "C++",
+        "Python",
+        "FreeRTOS",
+        "LoRa",
+        "KiCad/Altium",
+        "Linux"
+      ],
+      "why_listed": "Türkiye'nin ilk ticari PocketQube cep uydusu 'İstanbul'u yörüngeye gönderen, cep boyutundaki uydularla küresel IoT bağlantısı kuran yalın bir uzay girişimi. Küçük donanım bütçesiyle PCB tasarımı, düşük güç gömülü yazılım ve RF link bütçesi çıkarabilen çok yönlü mühendislere hızla alan açıyor.",
+      "culture": "Gerçek startup hızında çalışan, hiyerarşiden uzak, her mühendisin uydu yaşam döngüsünün tamamına dokunduğu girişimci ortam.",
+      "size": "Startup (<50)",
+      "remote_policy": "Hibrit",
+      "category_name": "Deniz, Uzay ve Havacılık Sistemleri"
+    },
+    {
+      "id": "kale-arge",
+      "name": "Kale Arge",
+      "website": "https://kalejetengines.com",
+      "city": "İstanbul",
+      "location_detail": "Tuzla",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "Turbojet Motorlar (KTJ-3200)",
+        "Seyir Füzesi İtki Sistemleri",
+        "FADEC Motor Kontrol",
+        "Türbomakina Aerodinamiği",
+        "Yüksek İrtifa Motor Testi"
+      ],
+      "tech_stack": [
+        "ANSYS CFX/Fluent",
+        "Siemens NX",
+        "MATLAB/Simulink",
+        "C",
+        "LabVIEW",
+        "RTOS"
+      ],
+      "why_listed": "SOM ve ATMACA seyir füzelerine güç veren KTJ-3200 başta olmak üzere KTJ-1750 ve KTJ-3700 milli turbojet motorlarını sıfırdan tasarlayıp seri üretime taşıdı. Türbomakina, yanma odası, CFD/FEA analizi ve FADEC gömülü kontrol yazılımı alanında derinleşmek isteyen mühendisler için Türkiye'nin en kritik özel itki merkezlerinden biri.",
+      "culture": "Kendi irtifa test tesislerine sahip, sıfırdan jet motoru geliştirme heyecanıyla çalışan yüksek teknik derinlikli Ar-Ge ortamı.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis",
+      "category_name": "Deniz, Uzay ve Havacılık Sistemleri"
+    },
+    {
+      "id": "kale-havacilik",
+      "name": "Kale Havacılık (Kale Aero)",
+      "website": "https://www.kaleaero.com",
+      "city": "İstanbul",
+      "location_detail": "Tuzla Serbest Bölge / İzmir",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "Havacılık Yapısalları ve Gövde Parçaları",
+        "Uçak Motor Parçaları ve Alt Montaj",
+        "Hassas Havacılık İmalatı",
+        "AS9100 Kalite ve Tahribatsız Muayene"
+      ],
+      "tech_stack": [
+        "CATIA",
+        "Siemens NX",
+        "5 Eksen CNC / CAM",
+        "GD&T",
+        "AS9100 / NADCAP",
+        "CMM Ölçüm"
+      ],
+      "why_listed": "Dünya havacılık devlerine ve yerli hava platformlarına uçuş kritik gövde ve motor parçaları üreten Türkiye'nin önde gelen havacılık alt yüklenicilerindendir. Hassas imalat, CAD/CAM, GD&T ve havacılık kalite standartlarında sahada üretilen parçalara doğrudan imza atmak isteyen mühendisler için güçlü bir okuldur.",
+      "culture": "Yüksek hassasiyetli üretim, uluslararası havacılık kalite standartları ve mühendislik disiplinine dayalı dinamik sanayi kültürü.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Ofis",
+      "category_name": "Deniz, Uzay ve Havacılık Sistemleri"
+    },
+    {
+      "id": "lentatek",
+      "name": "Lentatek",
+      "website": "https://www.lentatek.com",
+      "city": "Ankara",
+      "location_detail": "ODTÜ Teknokent & Sincan OSB (Teknopark İstanbul şubeli)",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "Taktik İHA (KARAYEL)",
+        "Hidrojen ve Yakıt Pili Sistemleri",
+        "Uzay ve Havacılık Aviyoniği",
+        "Otonom Uçuş Kontrol",
+        "Kargo ve Hedef İHA"
+      ],
+      "tech_stack": [
+        "C",
+        "C++",
+        "MATLAB/Simulink",
+        "DO-178C",
+        "RTOS",
+        "CATIA",
+        "ANSYS"
+      ],
+      "why_listed": "NATO STANAG-4671 standardında geliştirilen KARAYEL taktik İHA'nın yanı sıra hidrojen yakıt pili ve yeni nesil uzay/havacılık teknolojileri üzerinde çalışıyor. Aviyonik, 3'lü yedekli uçuş kontrol yazılımları ve alternatif enerji itki sistemleri gibi niş alanlarda çok disiplinli Ar-Ge fırsatı sunuyor.",
+      "culture": "Zorlu Grubu çatısı altında ODTÜ Teknokent ve Teknopark İstanbul Ar-Ge merkezleriyle esnek ve yenilikçi mühendislik yaklaşımı.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Hibrit",
+      "category_name": "Deniz, Uzay ve Havacılık Sistemleri"
+    },
+    {
+      "id": "plan-s",
+      "name": "Plan-S",
+      "website": "https://plan.space",
+      "city": "Ankara",
+      "location_detail": "Hacettepe Teknokent, Çankaya",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "Uydu Teknolojileri",
+        "IoT Takım Uydu",
+        "Uçuş Yazılımı",
+        "Yer İstasyonu",
+        "Uzay Haberleşmesi"
+      ],
+      "tech_stack": [
+        "C",
+        "C++",
+        "Python",
+        "FreeRTOS",
+        "STM32",
+        "SDR",
+        "Linux"
+      ],
+      "why_listed": "Connecta serisi IoT ve yer gözlem uydularını yörüngeye yerleştiren Türkiye'nin en hızlı büyüyen özel uzay girişimlerinden biri. Uydu uçuş yazılımı, ADCS, RF/SDR haberleşme ve TEKNOFEST model uydu/roket geçmişi olan mühendislere doğrudan yörüngeye gidecek sistemlerde sorumluluk veriyor.",
+      "culture": "Hacettepe Teknokent merkezli, NewSpace hızında çalışan, genç ve yüksek teknik otonomiye sahip mühendislik kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Hibrit",
+      "category_name": "Deniz, Uzay ve Havacılık Sistemleri"
+    },
+    {
+      "id": "sefine-tersanesi",
+      "name": "Sefine Tersanesi",
+      "website": "https://sefine.com.tr",
+      "city": "Yalova",
+      "location_detail": "Altınova Tersaneler Bölgesi",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "İDA / SİDA (MARLIN)",
+        "Askeri Gemi İnşa",
+        "Denizde İkmal ve Destek Gemileri",
+        "Gemi Otomasyon ve Entegrasyon",
+        "Deniz Platformu Mühendisliği"
+      ],
+      "tech_stack": [
+        "AVEVA Marine",
+        "AutoCAD",
+        "ANSYS",
+        "PLC/SCADA",
+        "C++",
+        "MATLAB"
+      ],
+      "why_listed": "NATO tatbikatlarında elektronik harp kabiliyetiyle öne çıkan MARLIN SİDA'yı ve DERYA (DİMDEG) gibi stratejik askeri gemileri inşa ediyor. Gemi inşa, deniz makinaları, otomasyon ve insansız deniz platformu entegrasyonunda saha pratiği kazanmak isteyen mühendisler için güçlü bir merkez.",
+      "culture": "Büyük ölçekli askeri tersane disiplini ile MARLIN gibi yeni nesil insansız deniz Ar-Ge projelerini bir arada yürüten mühendislik yapısı.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Ofis",
+      "category_name": "Deniz, Uzay ve Havacılık Sistemleri"
+    },
+    {
+      "id": "stm",
+      "name": "STM (Savunma Teknolojileri Mühendislik)",
+      "website": "https://www.stm.com.tr",
+      "city": "Ankara",
+      "location_detail": "Çankaya (Genel Müdürlük) & OSTİM",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "Askeri Denizcilik (MİLGEM)",
+        "Denizaltı Modernizasyonu",
+        "Taktik Mini İHA (KARGU/TOGAN/BOYGA)",
+        "Otonom Sürü Sistemleri",
+        "Sistem Mühendisliği"
+      ],
+      "tech_stack": [
+        "C++",
+        "Python",
+        "ROS2",
+        "MATLAB/Simulink",
+        "Gömülü Linux",
+        "DOORS",
+        "ANSYS"
+      ],
+      "why_listed": "İSTİF sınıfı fırkateynlerden denizaltı modernizasyonlarına ve ihracat rekoru kıran KARGU/TOGAN/BOYGA taktik mini İHA ailesine kadar deniz ve havacılık mühendisliğini bir arada yönetiyor. Genç mühendislere yönelik teknik yarışma, staj ve proje tabanlı yetenek programlarıyla portfolyosu güçlü adaylara erken sorumluluk veriyor.",
+      "culture": "Proje ve sistem mühendisliği disiplini yüksek, hem askeri denizcilikte hem otonom taktik İHA'larda uluslararası ihracat temposuyla çalışan yapı.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Hibrit",
+      "category_name": "Deniz, Uzay ve Havacılık Sistemleri"
+    },
+    {
+      "id": "trmotor",
+      "name": "TRMotor",
+      "website": "https://www.trmotor.com.tr",
+      "city": "Ankara",
+      "location_detail": "Hacettepe Teknokent, Çankaya",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "Yardımcı Güç Ünitesi (APU-40 / APU-60)",
+        "Gaz Türbin Motorları",
+        "Hava Başlatma Sistemi (ATSS)",
+        "Motor Kontrol ve Aviyonik",
+        "Aerotermal ve Yapısal Analiz"
+      ],
+      "tech_stack": [
+        "ANSYS CFX/Mechanical",
+        "Siemens NX",
+        "MATLAB/Simulink",
+        "C",
+        "Python",
+        "Model-Based Design"
+      ],
+      "why_listed": "KAAN ve HÜRJET gibi milli hava platformları için yardımcı güç üniteleri (APU-60, APU-40) ve yeni nesil gaz türbin güç sistemlerini sıfırdan tasarlıyor. İtki, akışkanlar mekaniği, ısı transferi, yapısal titreşim ve motor kontrol algoritmalarında güçlü proje portfolyosuna sahip mühendisler için doğrudan kritik alt sistemlerde çalışma imkanı veriyor.",
+      "culture": "Hacettepe Teknokent merkezli, derin Ar-Ge ve tasarım mühendisliğine odaklanan, genç ve uzman çekirdek ekip kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Hibrit",
+      "category_name": "Deniz, Uzay ve Havacılık Sistemleri"
+    },
+    {
+      "id": "yonca-teknik",
+      "name": "Yonca Teknik Tersanesi",
+      "website": "https://www.yoncashipyard.com",
+      "city": "İstanbul",
+      "location_detail": "Tuzla",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "MRTP Hızlı Müdahale Botları",
+        "İDA / SİDA (SANCAR)",
+        "İleri Kompozit Deniz Yapıları",
+        "Yüksek Hızlı Tekne Hidrodinamiği",
+        "Askeri Platform Tasarımı"
+      ],
+      "tech_stack": [
+        "ANSYS CFD/FEA",
+        "Siemens NX",
+        "Rhino3D",
+        "MATLAB",
+        "PLC",
+        "NMEA/CAN"
+      ],
+      "why_listed": "Dünya çapında bilinen MRTP serisi ileri kompozit askeri hücumbotların ve SANCAR SİDA platformunun tasarım-üretim merkezi. Özellikle hidrodinamik, ileri kompozit malzemeler, hafif yüksek hızlı tekne mühendisliği ve deniz aracı entegrasyonunda derin uzmanlık arayan yetenekler için seçkin bir adres.",
+      "culture": "Tasarım ve mühendislik mükemmelliğini ön planda tutan, kendi özgün platformlarını dünyaya ihraç eden köklü ve çevik tersane kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis",
+      "category_name": "Deniz, Uzay ve Havacılık Sistemleri"
+    },
+    {
+      "id": "akinrobotics",
+      "name": "AKINROBOTICS",
+      "website": "https://www.akinrobotics.com",
+      "city": "Konya",
+      "location_detail": "Karatay / Konya (İnsansı Robot Fabrikası)",
+      "category": "robotics-mechatronics-power",
+      "focus_areas": [
+        "İnsansı Robotlar (AKINCI Serisi)",
+        "Dört Ayaklı ve Mobil Robotlar",
+        "Dinamik Denge ve Yürüme Kontrolü",
+        "Özgün Aktüatör ve Redüktör Tasarımı",
+        "Gömülü Robotik Kontrol"
+      ],
+      "tech_stack": [
+        "C/C++",
+        "ROS / ROS2",
+        "SolidWorks",
+        "Kinematik / Dinamik Kontrol",
+        "STM32 / Gömülü Sistemler",
+        "Python"
+      ],
+      "why_listed": "Türkiye'nin ilk insansı robot fabrikası olarak aktüatör, mekanik eklem, dinamik denge kontrolü ve gömülü yazılımı kendi bünyesinde geliştiriyor. İnsansı ve bacaklı robotik (bipedal/quadruped), ters kinematik, motor sürücü tasarımı ve gerçek zamanlı mekatronik kontrol konularında portfolyo sahibi genç mühendisler için nadir bir tam yığın robotik laboratuvarı.",
+      "culture": "Konya merkezli, vizyoner ve deneysel robotik Ar-Ge'ye odaklanan, genç mühendislerin doğrudan çalışan robotlar üzerinde sorumluluk aldığı üretken yapı.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis",
+      "category_name": "Robotik, Mekatronik, Malzeme ve Güç Sistemleri"
+    },
+    {
+      "id": "aspilsan-enerji",
+      "name": "ASPİLSAN Enerji",
+      "website": "https://www.aspilsan.com",
+      "city": "Kayseri",
+      "location_detail": "Mimarsinan OSB, Melikgazi / Kayseri (Üretim & Ar-Ge)",
+      "category": "robotics-mechatronics-power",
+      "focus_areas": [
+        "Lityum-İyon Pil Hücresi Üretimi",
+        "Askeri Batarya Sistemleri",
+        "Batarya Yönetim Sistemleri (BMS)",
+        "Enerji Depolama Sistemleri (ESS)",
+        "Hidrojen ve Yakıt Pili Ar-Ge"
+      ],
+      "tech_stack": [
+        "BMS Donanım/Yazılım",
+        "Gömülü C",
+        "CAN Bus",
+        "MATLAB/Simulink",
+        "ANSYS Termal",
+        "Altium Designer"
+      ],
+      "why_listed": "Türkiye'nin ilk yerli lityum-iyon silindirik pil (18650) seri üretim tesisini kurarak savunma telsizlerinden İHA ve deniz sistemlerine kadar kritik batarya çözümleri üretiyor. Güç elektroniği, elektrokimya, termal yönetim ve BMS gömülü yazılımı alanlarında uçtan uca üretim deneyimi kazanmak isteyen mühendisler için eşsiz bir tesis.",
+      "culture": "TSKGV çatısı altında kurumsal disiplin ile Ar-Ge ve seri üretim heyecanını birleştiren, Anadolu'nun en güçlü ileri teknoloji üretim merkezlerinden biri.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Ofis",
+      "category_name": "Robotik, Mekatronik, Malzeme ve Güç Sistemleri"
+    },
+    {
+      "id": "best-grup",
+      "name": "Best Grup Savunma",
+      "website": "https://best-grup.com",
+      "city": "Ankara",
+      "location_detail": "HAB OSB, Kahramankazan / Ankara",
+      "category": "robotics-mechatronics-power",
+      "focus_areas": [
+        "Uzaktan Komutalı Silah Sistemleri (KORALP)",
+        "Stabilize Silah Kuleleri",
+        "İnsansız Kara Araçları ve Robotik",
+        "Balistik Koruma Sistemleri",
+        "Elektromekanik Hareket Kontrol"
+      ],
+      "tech_stack": [
+        "SolidWorks",
+        "ANSYS",
+        "C/C++",
+        "MATLAB/Simulink",
+        "Servo Kontrol",
+        "CAN Bus"
+      ],
+      "why_listed": "KORALP uzaktan komutalı silah sistemleri (UKSS), jiroskopik stabilizasyonlu kuleler ve balistik koruma çözümlerini HAB OSB'deki modern tesislerinde geliştiriyor. İki eksenli stabilizasyon, servo motor kontrolü, geri tepme dinamiği ve mekatronik sistem entegrasyonu üzerine çalışan mühendisler için yüksek tempolu bir ürün geliştirme adresi.",
+      "culture": "HAB OSB merkezli, tasarım-imalat-atış testi döngüsünü hızlı döndüren, pratik mühendislik çözümüne değer veren girişimci savunma firması.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis",
+      "category_name": "Robotik, Mekatronik, Malzeme ve Güç Sistemleri"
+    },
+    {
+      "id": "bias-muhendislik",
+      "name": "BİAS Mühendislik",
+      "website": "https://bias.com.tr",
+      "city": "İstanbul",
+      "location_detail": "Altunizade, İstanbul (Ar-Ge Merkezi) & ODTÜ Teknokent, Ankara",
+      "category": "robotics-mechatronics-power",
+      "focus_areas": [
+        "Yapısal ve Yorulma Analizi",
+        "Titreşim ve Akustik (NVH)",
+        "Çevresel ve Mekanik Test (MIL-STD-810)",
+        "Çoklu Cisim Dinamiği (MBD)",
+        "Veri Toplama ve Kalifikasyon"
+      ],
+      "tech_stack": [
+        "Altair HyperWorks",
+        "MSC Adams",
+        "ANSYS",
+        "nCode",
+        "MATLAB",
+        "LabVIEW"
+      ],
+      "why_listed": "Savunma, havacılık ve kara araçlarında yapısal dayanım, şok/piroşok, titreşim ve MIL-STD-810 / DO-160 kalifikasyon testleri ile ileri CAE simülasyonlarını tek çatı altında yürütüyor. Sadece CAD çizen değil, yapıyı gerçekten kıran, ölçen ve fiziksel testle doğrulayan analiz/test mühendisleri için Türkiye'nin en güçlü adreslerinden biri.",
+      "culture": "İstanbul ve ODTÜ Teknokent arasında entegre çalışan, test-analiz korelasyonuna önem veren, teknik paylaşımı yüksek uzman mühendislik ekibi.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Hibrit",
+      "category_name": "Robotik, Mekatronik, Malzeme ve Güç Sistemleri"
+    },
+    {
+      "id": "coskunoz-savunma-havacilik",
+      "name": "Coşkunöz Savunma ve Havacılık",
+      "website": "https://www.coskunozaerospace.com",
+      "city": "Eskişehir",
+      "location_detail": "Eskişehir Organize Sanayi Bölgesi",
+      "category": "robotics-mechatronics-power",
+      "focus_areas": [
+        "Havacılık ve Savunma Yapısal Parçaları",
+        "5 Eksen Hassas Talaşlı İmalat",
+        "Sac Şekillendirme ve Özel Prosesler",
+        "Motor ve Gövde Alt Montajları",
+        "AS9100 Kalite ve Üretim Mühendisliği"
+      ],
+      "tech_stack": [
+        "CATIA",
+        "Siemens NX",
+        "5 Eksen CAM",
+        "CMM Ölçüm",
+        "GD&T",
+        "NADCAP / AS9100"
+      ],
+      "why_listed": "Küresel havacılık devlerine ve yerli savunma platformlarına yüksek hassasiyetli yapısal montajlar, motor bileşenleri ve özel prosesli parçalar üretiyor. Eskişehir havacılık kümesinde GD&T, 5 eksen CAM, fikstür tasarımı ve havacılık kalite standartlarında derinleşmek isteyen makine ve imalat mühendisleri için güçlü bir kariyer basamağı.",
+      "culture": "Köklü sanayi disiplini ile uluslararası havacılık kalite (AS9100/NADCAP) kültürünü birleştiren sistematik mühendislik ortamı.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Ofis",
+      "category_name": "Robotik, Mekatronik, Malzeme ve Güç Sistemleri"
+    },
+    {
+      "id": "erin-motor",
+      "name": "Erin Motor",
+      "website": "https://www.erinmotor.com",
+      "city": "İstanbul",
+      "location_detail": "Esenyurt / İstanbul",
+      "category": "robotics-mechatronics-power",
+      "focus_areas": [
+        "Yerli Dizel ve İçten Yanmalı Motorlar",
+        "İHA ve Savunma Platform Motorları",
+        "Askeri Jeneratör ve Güç Grupları",
+        "Yanma, Termodinamik ve Motor Test",
+        "Motor Kontrol Ünitesi (ECU) Kalibrasyonu"
+      ],
+      "tech_stack": [
+        "SolidWorks",
+        "ANSYS CFD / Termal",
+        "GT-POWER",
+        "Dinamometre Test",
+        "ECU / CAN Bus",
+        "MATLAB"
+      ],
+      "why_listed": "Türkiye'de sıfırdan özgün endüstriyel dizel motor, askeri jeneratör güç grubu ve insansız sistemlere yönelik içten yanmalı tahrik motorları tasarlayıp seri üretime geçiren nadir firmalardan biri. Termodinamik, motor mekaniği, dinamometre testi ve güç grubu entegrasyonu alanında doğrudan gerçek motorlar üzerinde çalışmak isteyen mühendisler için değerli bir okul.",
+      "culture": "Yerli motor geliştirme tutkusuna sahip, Ar-Ge laboratuvarı ile döküm/işleme/montaj süreçlerinin iç içe yürüdüğü pratik sanayi kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis",
+      "category_name": "Robotik, Mekatronik, Malzeme ve Güç Sistemleri"
+    },
+    {
+      "id": "figes-muhendislik",
+      "name": "FİGES Mühendislik",
+      "website": "https://figes.com.tr",
+      "city": "Bursa",
+      "location_detail": "Nilüfer, Bursa (Merkez) & Çankaya, Ankara (Ar-Ge Merkezi)",
+      "category": "robotics-mechatronics-power",
+      "focus_areas": [
+        "Bilgisayar Destekli Mühendislik (CAE)",
+        "Sonlu Elemanlar Analizi (FEA)",
+        "Akışkanlar Mekaniği (CFD)",
+        "Model Tabanlı Tasarım",
+        "Savunma Ar-Ge ve Sistem Mühendisliği"
+      ],
+      "tech_stack": [
+        "ANSYS",
+        "MATLAB/Simulink",
+        "Python",
+        "C/C++",
+        "LS-DYNA",
+        "SolidWorks"
+      ],
+      "why_listed": "Türkiye'de ANSYS ve MathWorks (MATLAB/Simulink) ekosisteminin öncüsü olmanın ötesinde, savunma ve enerji sektörüne yönelik ileri fizik tabanlı simülasyon, dijital ikiz ve mekatronik sistem tasarımı yapıyor. FEA, CFD veya kontrol simülasyonu portfolyosu olan mühendisler için hem derin teknik problem çözme hem de sektörün tamamına dokunan bir okul niteliğinde.",
+      "culture": "Akademik derinliği yüksek, teknik uzmanlığa ve sürekli öğrenmeye dayalı, Bursa ve Ankara ofislerinde hibrit çalışmaya açık köklü mühendislik kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Hibrit",
+      "category_name": "Robotik, Mekatronik, Malzeme ve Güç Sistemleri"
+    },
+    {
+      "id": "milmast",
+      "name": "MİLMAST",
+      "website": "https://www.milmast.com.tr",
+      "city": "Ankara",
+      "location_detail": "Başkent OSB, Sincan / Ankara",
+      "category": "robotics-mechatronics-power",
+      "focus_areas": [
+        "Teleskopik Yükseltme Direkleri (Mast)",
+        "Elektromekanik ve Pnömatik Aktüatörler",
+        "Ağır Yük Taşıma ve Stabilizasyon",
+        "Askeri Platform Entegrasyonu",
+        "Mekatronik Kontrol"
+      ],
+      "tech_stack": [
+        "SolidWorks",
+        "ANSYS",
+        "Gömülü C",
+        "CAN Bus",
+        "PLC / Hareket Kontrol",
+        "MIL-STD-810"
+      ],
+      "why_listed": "Radar, elektro-optik ve haberleşme sistemlerini zorlu rüzgar ve arazi koşullarında yüksek hassasiyetle taşıyan askeri teleskopik mast sistemlerini tamamen yerli olarak tasarlayıp ihraç ediyor. Mekanizma tasarımı, yapısal burkulma analizi, elektromekanik tahrik ve saha dayanıklılığına odaklanan mekanik/mekatronik mühendisleri için net ve somut ürün sahiplenme imkanı sunuyor.",
+      "culture": "Tasarım ofisi ile üretim ve saha test sahasının yan yana çalıştığı, hızlı prototipleme ve müşteri odaklı çevik savunma sanayi kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis",
+      "category_name": "Robotik, Mekatronik, Malzeme ve Güç Sistemleri"
+    },
+    {
+      "id": "nurol-teknoloji",
+      "name": "Nurol Teknoloji",
+      "website": "https://www.nurolteknoloji.com",
+      "city": "Ankara",
+      "location_detail": "Gölbaşı (Seramik) & Kahramankazan (Kompozit) Mükemmeliyet Merkezleri, Ankara",
+      "category": "robotics-mechatronics-power",
+      "focus_areas": [
+        "İleri Teknik Seramikler (B4C, SiC, Al2O3)",
+        "Balistik Zırh ve Kompozit Malzemeler",
+        "Personel ve Zırhlı Araç Koruma Sistemleri",
+        "Balistik Test ve Simülasyon",
+        "Malzeme Karakterizasyonu"
+      ],
+      "tech_stack": [
+        "ANSYS Autodyn",
+        "LS-DYNA",
+        "SolidWorks",
+        "CATIA",
+        "SEM / XRD Karakterizasyon",
+        "Kompozit Üretim"
+      ],
+      "why_listed": "Bor karbür ve silisyum karbür gibi ileri teknik seramiklerden hibrit balistik zırh çözümlerine kadar ham tozdan nihai koruma sistemine dikey entegre Ar-Ge yürütüyor. Malzeme bilimi, kompozit tasarımı ve yüksek hızlı çarpışma (explicit dynamics) simülasyonu alanında derinleşmek isteyen mühendisler için Türkiye'nin lider merkezi.",
+      "culture": "Laboratuvar ve balistik atış poligonu doğrulamasını birleştiren, malzeme Ar-Ge'sine ciddi yatırım yapan yenilikçi mühendislik ortamı.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Ofis",
+      "category_name": "Robotik, Mekatronik, Malzeme ve Güç Sistemleri"
+    },
+    {
+      "id": "poligon-muhendislik",
+      "name": "Poligon Mühendislik",
+      "website": "https://www.poligonmuhendislik.com",
+      "city": "Bursa",
+      "location_detail": "Nilüfer, Bursa (Merkez) & Ümraniye, İstanbul",
+      "category": "robotics-mechatronics-power",
+      "focus_areas": [
+        "3B Optik Tarama ve Metroloji",
+        "Tersine Mühendislik (Reverse Engineering)",
+        "Endüstriyel Eklemeli İmalat (3D Baskı)",
+        "Hızlı Prototipleme ve Kalite Kontrol",
+        "Topoloji Optimizasyonu"
+      ],
+      "tech_stack": [
+        "Geomagic Design X",
+        "PolyWorks",
+        "SolidWorks / Siemens NX",
+        "HP Multi Jet Fusion",
+        "3D Optik Tarama",
+        "GD&T"
+      ],
+      "why_listed": "Savunma ve havacılık projelerinde kritik parçaların 3B optik taranması, tersine mühendisliği, metroloji doğrulaması ve endüstriyel eklemeli imalatla (MJF/SLS) seri/prototip üretimi konularında uzmanlaşmış durumda. Eklemeli imalat için tasarım (DfAM), nokta bulutu işleme ve hassas ölçüm teknolojilerine ilgi duyan mühendisler için çok yönlü proje deneyimi sunuyor.",
+      "culture": "Bursa ve İstanbul ofislerinde yeni nesil dijital imalat ve metroloji teknolojilerini savunma/otomotiv projelerine hızla uyarlayan dinamik ekip.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis",
+      "category_name": "Robotik, Mekatronik, Malzeme ve Güç Sistemleri"
+    },
+    {
+      "id": "pomega-enerji",
+      "name": "Pomega Enerji Depolama",
+      "website": "https://tr.pomega.com",
+      "city": "Ankara",
+      "location_detail": "Polatlı OSB, Ankara (LFP Giga Fabrika)",
+      "category": "robotics-mechatronics-power",
+      "focus_areas": [
+        "LFP Prizmatik Batarya Hücresi",
+        "Şebeke ve Kritik Tesis Enerji Depolama",
+        "Güç Elektroniği ve BMS",
+        "Endüstriyel Otomasyon",
+        "Termal Yönetim"
+      ],
+      "tech_stack": [
+        "PLC / SCADA",
+        "C/C++",
+        "CANopen / Modbus",
+        "SolidWorks",
+        "ANSYS",
+        "Python"
+      ],
+      "why_listed": "Kontrolmatik ekosisteminde kurulan Türkiye'nin ilk özel sektör LFP batarya hücresi ve enerji depolama giga fabrikası olarak savunma tesisleri, mobil güç üniteleri ve kritik altyapılar için yüksek güvenlikli enerji sistemleri geliştiriyor. Batarya paketleme, güç elektroniği ve fabrika otomasyonu alanında yüksek büyüme temposuyla genç mühendislere hızlı sorumluluk veriyor.",
+      "culture": "Giga fabrika ölçeğinde hızlı ölçeklenen, girişimci ve sonuç odaklı yüksek tempolu üretim ve Ar-Ge kültürü.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Ofis",
+      "category_name": "Robotik, Mekatronik, Malzeme ve Güç Sistemleri"
+    },
+    {
+      "id": "repkon",
+      "name": "Repkon",
+      "website": "https://www.repkon.com.tr",
+      "city": "İstanbul",
+      "location_detail": "Şile / İstanbul (Merkez & Üretim)",
+      "category": "robotics-mechatronics-power",
+      "focus_areas": [
+        "Flowforming (Akışla Şekillendirme)",
+        "Hassas Metal Şekillendirme Makinaları",
+        "Mühimmat Gövde ve Namlu Üretim Hatları",
+        "Robotik Üretim Otomasyonu",
+        "Malzeme ve Metalurji"
+      ],
+      "tech_stack": [
+        "Siemens NX",
+        "ANSYS",
+        "DEFORM / Simufact",
+        "CNC / CAM",
+        "PLC / Hareket Kontrol",
+        "Metalurji"
+      ],
+      "why_listed": "Dünyada yalnızca birkaç ülkenin sahip olduğu patentli flowforming teknolojisiyle roket motoru gövdeleri, namlular ve stratejik mühimmat üretim hatlarını anahtar teslim ihraç ediyor. Plastik şekil verme, CNC makina tasarımı, mekatronik otomasyon ve ileri metalurji alanında küresel çapta referans projelerde çalışmak isteyen mühendisler için vitrin niteliğinde.",
+      "culture": "Küresel ihracat ve yüksek hassasiyetli makina/süreç mühendisliğine odaklı, Ar-Ge ile ağır sanayi üretimini birleştiren dinamik kültür.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Ofis",
+      "category_name": "Robotik, Mekatronik, Malzeme ve Güç Sistemleri"
+    },
+    {
+      "id": "robonik-mekatronik",
+      "name": "Robonik Mekatronik",
+      "website": "https://www.robonik.com.tr",
+      "city": "Ankara",
+      "location_detail": "Teknopark Ankara, Yenimahalle / Ankara",
+      "category": "robotics-mechatronics-power",
+      "focus_areas": [
+        "Kablolu İHA (Tethered Drone) Güç Sistemleri",
+        "Mekatronik ve Robotik Sistemler",
+        "Endüstriyel ve Askeri Dron Platformları",
+        "Yüksek Voltaj Güç Aktarımı",
+        "Faydalı Yük Mekanizmaları"
+      ],
+      "tech_stack": [
+        "SolidWorks",
+        "Gömülü C/C++",
+        "Güç Elektroniği",
+        "PX4 / ArduPilot",
+        "PCB Tasarımı",
+        "Python"
+      ],
+      "why_listed": "Kesintisiz havada kalabilen kablolu insansız hava sistemleri (tethered UAV), yer güç üniteleri ve özgün mekatronik alt sistemler geliştiriyor. Küçük ve çevik ekip yapısı sayesinde güç elektroniği, mekanik tasarım ve gömülü kontrolü bir arada deneyimlemek isteyen hands-on mekatronik mühendislerine geniş hareket alanı tanıyor.",
+      "culture": "Teknopark Ankara merkezli, çok disiplinli, maker ve Ar-Ge kültürünü sahadaki ürünleştirme hızıyla birleştiren butik ekip.",
+      "size": "Startup (<50)",
+      "remote_policy": "Ofis",
+      "category_name": "Robotik, Mekatronik, Malzeme ve Güç Sistemleri"
+    },
+    {
+      "id": "t-kalip",
+      "name": "T-Kalıp (T-MAK)",
+      "website": "https://t-kalip.com",
+      "city": "Ankara",
+      "location_detail": "ASO 1. OSB, Sincan / Ankara",
+      "category": "robotics-mechatronics-power",
+      "focus_areas": [
+        "Mayına Dayanıklı Askeri Araç Koltukları",
+        "Helikopter Çarpışma Korumalı Koltuklar",
+        "Enerji Sönümleme Mekanizmaları",
+        "Çarpışma ve Patlama Simülasyonu",
+        "Hassas Kalıp ve Mekanik Üretim"
+      ],
+      "tech_stack": [
+        "CATIA",
+        "SolidWorks",
+        "LS-DYNA",
+        "ANSYS",
+        "STANAG 4569",
+        "CNC / Kalıp Tasarımı"
+      ],
+      "why_listed": "Zırhlı kara araçları için STANAG 4569 uyumlu mayına/patlamaya dayanıklı koltuklar ve askeri helikopterler için çarpışma enerjisi sönümleyen koltuk sistemlerini geliştirip dünya çapında ihraç ediyor. Enerji sönümleyici mekanizma tasarımı, insan biyomekaniği, LS-DYNA çarpışma/patlama analizi ve seri üretim kalıpçılığına odaklanan mekanik mühendisler için niş ama küresel bir lider.",
+      "culture": "Ankara ASO 1. OSB'de Ar-Ge, dinamik düşürme/şok testleri ve seri imalatı tek çatı altında yöneten mühendislik odaklı üretim kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis",
+      "category_name": "Robotik, Mekatronik, Malzeme ve Güç Sistemleri"
+    },
+    {
+      "id": "unidef",
+      "name": "UNIDEF (Birleşik Savunma)",
+      "website": "https://www.unidef.com.tr",
+      "city": "İstanbul",
+      "location_detail": "Ümraniye / İstanbul",
+      "category": "robotics-mechatronics-power",
+      "focus_areas": [
+        "Silah Sistemi ve Platform Entegrasyonu",
+        "Gizlenebilir / Katlanabilir Taret Sistemleri",
+        "Helikopter ve Kara Aracı Kaide Tasarımı",
+        "Esnek Mermi Yolu ve Alt Sistemler",
+        "Elektromekanik Entegrasyon"
+      ],
+      "tech_stack": [
+        "SolidWorks",
+        "CATIA",
+        "ANSYS",
+        "Gömülü Kontrol",
+        "MIL-STD-810",
+        "CAD/CAM"
+      ],
+      "why_listed": "Kara, deniz ve hava platformlarına (helikopterler, zırhlı araçlar, silahlı konteynerler) özgün silah kaideleri, gizlenebilir taretler ve entegrasyon sistemleri geliştirip Avrupa dahil uluslararası pazarlara ihraç ediyor. Mekanik tasarım, titreşim/geri tepme sönümleme ve çok disiplinli platform entegrasyonu alanında İstanbul'da çalışmak isteyen mühendisler için güçlü bir adres.",
+      "culture": "Canik / SYS ekosistemiyle uyumlu, uluslararası projelere ve yüksek mühendislik kalitesine odaklanan çevik savunma entegrasyon ekibi.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis",
+      "category_name": "Robotik, Mekatronik, Malzeme ve Güç Sistemleri"
     }
   ]
 }

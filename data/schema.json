@@ -17,7 +17,10 @@
       "enum": [
         "ai-autonomy",
         "ew-rf-comms",
-        "embedded-avionics"
+        "embedded-avionics",
+        "naval-space-aerospace",
+        "robotics-mechatronics-power",
+        "cyber-simulation-software"
       ]
     },
     "category_name": {
@@ -83,7 +86,10 @@
           "enum": [
             "ai-autonomy",
             "ew-rf-comms",
-            "embedded-avionics"
+            "embedded-avionics",
+            "naval-space-aerospace",
+            "robotics-mechatronics-power",
+            "cyber-simulation-software"
           ]
         },
         "focus_areas": {

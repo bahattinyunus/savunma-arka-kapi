@@ -2,7 +2,51 @@
   'use strict';
 
   const DATA_URL = './companies.json';
+  const STORAGE_KEY = 'savunma-arka-kapi-shortlist-v1';
   const MAX_TECH_CHIPS = 18;
+
+  const CATEGORY_META = {
+    'ai-autonomy': { emoji: '🤖', badge: 'Yapay Zeka & Otonomi', color: '#10b981' },
+    'ew-rf-comms': { emoji: '📡', badge: 'Elektronik Harp, RF & Haberleşme', color: '#06b6d4' },
+    'embedded-avionics': { emoji: '⚙️', badge: 'Gömülü Sistemler & Aviyonik', color: '#f59e0b' },
+    'naval-space-aerospace': { emoji: '🚀', badge: 'Deniz, Uzay & Havacılık', color: '#8b5cf6' },
+    'robotics-mechatronics-power': { emoji: '🦾', badge: 'Robotik, Mekatronik & Güç', color: '#ec4899' },
+    'cyber-simulation-software': { emoji: '🔐', badge: 'Siber Güvenlik & Simülasyon', color: '#3b82f6' },
+  };
+
+  const CSV_COLUMNS = [
+    'id',
+    'name',
+    'category_name',
+    'city',
+    'location_detail',
+    'size',
+    'remote_policy',
+    'focus_areas',
+    'tech_stack',
+    'website',
+    'why_listed',
+    'culture',
+  ];
+
+  function loadShortlist() {
+    try {
+      const raw = window.localStorage.getItem(STORAGE_KEY);
+      if (!raw) return new Set();
+      const parsed = JSON.parse(raw);
+      return Array.isArray(parsed) ? new Set(parsed.map(String)) : new Set();
+    } catch {
+      return new Set();
+    }
+  }
+
+  function saveShortlist(set) {
+    try {
+      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(set)));
+    } catch {
+      // ignore storage quota / private mode restrictions
+    }
+  }
 
   const state = {
     catalog: null,
@@ -14,6 +58,9 @@
     remote: '',
     sort: 'default',
     selectedTechs: new Set(),
+    shortlist: loadShortlist(),
+    onlyShortlist: false,
+    activeModalCompanyId: null,
   };
 
   const dom = {
@@ -30,7 +77,15 @@
     techFilterBlock: document.getElementById('tech-filter-block'),
     techChips: document.getElementById('tech-chips'),
     resultsSummary: document.getElementById('results-summary'),
+    shortlistToggleBtn: document.getElementById('shortlist-toggle-btn'),
+    shortlistCount: document.getElementById('shortlist-count'),
+    copyMarkdownBtn: document.getElementById('copy-markdown-btn'),
     resetFiltersBtn: document.getElementById('reset-filters-btn'),
+    exportCsvBtn: document.getElementById('export-csv-btn'),
+    categoryTelemetry: document.getElementById('category-telemetry'),
+    telemetryTotal: document.getElementById('telemetry-total'),
+    telemetryTrack: document.getElementById('telemetry-track'),
+    telemetryLegend: document.getElementById('telemetry-legend'),
     loadingState: document.getElementById('loading-state'),
     errorState: document.getElementById('error-state'),
     errorTitle: document.getElementById('error-title'),
@@ -43,6 +98,15 @@
     emptyResetBtn: document.getElementById('empty-reset-btn'),
     companiesGrid: document.getElementById('companies-grid'),
     generatedAt: document.getElementById('generated-at'),
+    modal: document.getElementById('company-modal'),
+    modalCategory: document.getElementById('modal-category'),
+    modalTitle: document.getElementById('modal-title'),
+    modalBadges: document.getElementById('modal-badges'),
+    modalDetails: document.getElementById('modal-details'),
+    modalOutreachText: document.getElementById('modal-outreach-text'),
+    modalCopyOutreach: document.getElementById('modal-copy-outreach'),
+    modalShortlistBtn: document.getElementById('modal-shortlist-btn'),
+    modalVisitLink: document.getElementById('modal-visit-link'),
   };
 
   function normalizeText(value) {
@@ -69,6 +133,211 @@
     const trimmed = url.trim();
     if (/^https?:\/\//i.test(trimmed)) return trimmed;
     return '';
+  }
+
+  function getCategoryEmoji(categoryId) {
+    return CATEGORY_META[categoryId]?.emoji || '🛡️';
+  }
+
+  function getCategoryColor(categoryId) {
+    return CATEGORY_META[categoryId]?.color || '#10b981';
+  }
+
+  function hydrateStateFromUrl() {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const q = params.get('q');
+      const cat = params.get('cat');
+      const city = params.get('city');
+      const remote = params.get('remote');
+      const saved = params.get('saved');
+      if (q) {
+        state.query = q;
+        dom.searchInput.value = q;
+      }
+      if (cat && (cat === 'all' || state.categories.some((c) => c.id === cat))) {
+        state.category = cat;
+      }
+      if (city && Array.from(dom.cityFilter.options).some((opt) => opt.value === city)) {
+        state.city = city;
+        dom.cityFilter.value = city;
+      }
+      if (remote && Array.from(dom.remoteFilter.options).some((opt) => opt.value === remote)) {
+        state.remote = remote;
+        dom.remoteFilter.value = remote;
+      }
+      if (saved === '1') {
+        state.onlyShortlist = true;
+      }
+    } catch {
+      // ignore malformed URL params
+    }
+  }
+
+  function syncUrlFromState() {
+    try {
+      const params = new URLSearchParams();
+      if (state.query.trim()) params.set('q', state.query.trim());
+      if (state.category !== 'all') params.set('cat', state.category);
+      if (state.city) params.set('city', state.city);
+      if (state.remote) params.set('remote', state.remote);
+      if (state.onlyShortlist) params.set('saved', '1');
+      const qs = params.toString();
+      const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+      window.history.replaceState(null, '', nextUrl);
+    } catch {
+      // ignore history errors under file://
+    }
+  }
+
+  function escapeCsvCell(value) {
+    let text = '';
+    if (Array.isArray(value)) {
+      text = value.map((item) => String(item ?? '').trim()).filter(Boolean).join('; ');
+    } else if (value !== null && value !== undefined) {
+      text = String(value).replace(/\r?\n/g, ' ').trim();
+    }
+    if (/[",\r\n]/.test(text)) {
+      return `"${text.replace(/"/g, '""')}"`;
+    }
+    return text;
+  }
+
+  function exportFilteredCsv() {
+    const filtered = getFilteredCompanies();
+    if (filtered.length === 0) return;
+
+    const lines = [CSV_COLUMNS.join(',')];
+    filtered.forEach((company) => {
+      const row = CSV_COLUMNS.map((col) => escapeCsvCell(company[col]));
+      lines.push(row.join(','));
+    });
+
+    const csvContent = `\uFEFF${lines.join('\r\n')}\r\n`;
+    const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = state.onlyShortlist
+      ? 'savunma-arka-kapi-hedef-listem.csv'
+      : hasActiveFilters()
+        ? 'savunma-arka-kapi-filtreli.csv'
+        : 'savunma-arka-kapi-sirketler.csv';
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
+  async function copyFilteredMarkdown() {
+    const filtered = getFilteredCompanies();
+    if (filtered.length === 0 || !dom.copyMarkdownBtn) return;
+
+    const header = '| Şirket | Kategori | Şehir | Teknoloji Yığını | Durum |\n| :--- | :--- | :--- | :--- | :---: |';
+    const rows = filtered.map((c) => {
+      const name = c.website ? `[${c.name}](${c.website})` : c.name;
+      const techs = (Array.isArray(c.tech_stack) ? c.tech_stack.slice(0, 4) : []).join(', ');
+      return `| ${name} | ${c.category_name || c.category} | ${c.city || ''} | ${techs} | ⬜ Bekliyor |`;
+    });
+    const markdown = `${header}\n${rows.join('\n')}\n`;
+
+    const original = dom.copyMarkdownBtn.textContent;
+    try {
+      await navigator.clipboard.writeText(markdown);
+      dom.copyMarkdownBtn.textContent = `✓ ${filtered.length} Satır Kopyalandı`;
+      window.setTimeout(() => {
+        dom.copyMarkdownBtn.textContent = original;
+      }, 2000);
+    } catch {
+      dom.copyMarkdownBtn.textContent = 'Pano İzni Gerekli';
+      window.setTimeout(() => {
+        dom.copyMarkdownBtn.textContent = original;
+      }, 2000);
+    }
+  }
+
+  function buildOutreachDraft(company) {
+    const focus = (Array.isArray(company.focus_areas) ? company.focus_areas.slice(0, 2) : []).join(' ve ') || 'savunma teknolojileri';
+    const stack = (Array.isArray(company.tech_stack) ? company.tech_stack.slice(0, 3) : []).join(', ') || 'C++ / Python';
+    return [
+      `Merhaba [Teknik Lider / Takım Lideri Adı] Bey/Hanım,`,
+      ``,
+      `${company.name} ekibinin ${focus} alanındaki çalışmalarını yakından takip ediyorum.`,
+      ``,
+      `CV ve klasik İK filtresi yerine doğrudan çalışan işlerimle ulaşmak istedim: ${stack} ekseninde geliştirdiğim açık kaynak projemi ve test sonuçlarını şurada paylaştım → [GitHub Repo veya 60 sn Demo Video Linki]`,
+      ``,
+      `Eğer ${company.name} bünyesinde ${focus} tarafında elini taşın altına koyacak bir mühendis arayışınız varsa 10 dakikalık kısa bir teknik tanışma yapmak isterim.`,
+      ``,
+      `İyi çalışmalar,`,
+      `[Adınız Soyadınız] | [GitHub Profil Linkiniz]`,
+    ].join('\n');
+  }
+
+  function openCompanyModal(companyId) {
+    const company = state.companies.find((c) => c.id === companyId);
+    if (!company || !dom.modal) return;
+
+    state.activeModalCompanyId = company.id;
+    const emoji = getCategoryEmoji(company.category);
+    dom.modalCategory.textContent = `${emoji} ${company.category_name || company.category}`;
+    dom.modalTitle.textContent = company.name;
+
+    const locationText = [company.city, company.location_detail].filter(Boolean).join(' · ');
+    const remoteClass = getRemoteBadgeClass(company.remote_policy);
+    dom.modalBadges.innerHTML = [
+      locationText ? `<span class="meta-badge">📍 ${escapeHtml(locationText)}</span>` : '',
+      company.size ? `<span class="meta-badge">👥 ${escapeHtml(company.size)}</span>` : '',
+      company.remote_policy ? `<span class="meta-badge ${remoteClass}">🛰️ ${escapeHtml(company.remote_policy)}</span>` : '',
+    ].filter(Boolean).join('');
+
+    dom.modalDetails.innerHTML = [
+      company.why_listed
+        ? `<div class="callout"><span class="callout__title">Neden Bu Listede?</span><p class="callout__body">${escapeHtml(company.why_listed)}</p></div>`
+        : '',
+      company.culture
+        ? `<div class="callout callout--culture"><span class="callout__title">Kültür &amp; Mühendislik</span><p class="callout__body">${escapeHtml(company.culture)}</p></div>`
+        : '',
+    ].filter(Boolean).join('');
+
+    dom.modalOutreachText.value = buildOutreachDraft(company);
+    updateModalShortlistButton();
+
+    const url = safeUrl(company.website);
+    if (url) {
+      dom.modalVisitLink.href = url;
+      dom.modalVisitLink.hidden = false;
+    } else {
+      dom.modalVisitLink.hidden = true;
+    }
+
+    dom.modal.hidden = false;
+    document.body.style.overflow = 'hidden';
+  }
+
+  function updateModalShortlistButton() {
+    if (!dom.modalShortlistBtn || !state.activeModalCompanyId) return;
+    const saved = state.shortlist.has(state.activeModalCompanyId);
+    dom.modalShortlistBtn.classList.toggle('is-active', saved);
+    dom.modalShortlistBtn.textContent = saved ? '★ Hedef Listemde' : '☆ Hedef Listeme Ekle';
+  }
+
+  function closeCompanyModal() {
+    if (!dom.modal || dom.modal.hidden) return;
+    dom.modal.hidden = true;
+    state.activeModalCompanyId = null;
+    document.body.style.overflow = '';
+  }
+
+  function toggleShortlist(companyId) {
+    if (!companyId) return;
+    if (state.shortlist.has(companyId)) {
+      state.shortlist.delete(companyId);
+    } else {
+      state.shortlist.add(companyId);
+    }
+    saveShortlist(state.shortlist);
+    updateModalShortlistButton();
+    render();
   }
 
   function getRemoteBadgeClass(remotePolicy) {
@@ -208,12 +477,13 @@
 
     state.categories.forEach((cat) => {
       const isActive = state.category === cat.id;
+      const emoji = getCategoryEmoji(cat.id);
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = `filter-pill${isActive ? ' is-active' : ''}`;
       btn.dataset.category = cat.id;
       btn.setAttribute('aria-pressed', String(isActive));
-      btn.innerHTML = `<span>${escapeHtml(cat.name)}</span><span class="filter-pill__count">${cat.count}</span>`;
+      btn.innerHTML = `<span aria-hidden="true">${emoji}</span><span>${escapeHtml(cat.name)}</span><span class="filter-pill__count">${cat.count}</span>`;
       fragment.appendChild(btn);
     });
 
@@ -266,6 +536,43 @@
     dom.techChips.appendChild(fragment);
   }
 
+  function renderTelemetry(filtered) {
+    if (!dom.categoryTelemetry) return;
+    if (filtered.length === 0) {
+      dom.categoryTelemetry.hidden = true;
+      return;
+    }
+
+    const counts = new Map();
+    filtered.forEach((c) => {
+      const id = c.category || 'diger';
+      counts.set(id, (counts.get(id) || 0) + 1);
+    });
+
+    const entries = Array.from(counts.entries()).sort((a, b) => b[1] - a[1]);
+    dom.telemetryTotal.textContent = `${filtered.length} hedef · ${entries.length} kategori`;
+
+    dom.telemetryTrack.innerHTML = entries
+      .map(([catId, cnt]) => {
+        const pct = (cnt / filtered.length) * 100;
+        const color = getCategoryColor(catId);
+        const label = CATEGORY_META[catId]?.badge || catId;
+        return `<span class="telemetry-seg" style="width:${pct.toFixed(2)}%;background:${color};" title="${escapeHtml(label)}: ${cnt}"></span>`;
+      })
+      .join('');
+
+    dom.telemetryLegend.innerHTML = entries
+      .map(([catId, cnt]) => {
+        const color = getCategoryColor(catId);
+        const emoji = getCategoryEmoji(catId);
+        const label = CATEGORY_META[catId]?.badge || catId;
+        return `<span class="telemetry-legend-item"><span class="telemetry-legend-swatch" style="background:${color};"></span><span>${emoji} ${escapeHtml(label)} (<strong>${cnt}</strong>)</span></span>`;
+      })
+      .join('');
+
+    dom.categoryTelemetry.hidden = false;
+  }
+
   function hasActiveFilters() {
     return (
       state.query.trim().length > 0 ||
@@ -273,7 +580,8 @@
       state.city !== '' ||
       state.remote !== '' ||
       state.selectedTechs.size > 0 ||
-      state.sort !== 'default'
+      state.sort !== 'default' ||
+      state.onlyShortlist
     );
   }
 
@@ -283,6 +591,10 @@
       .filter(Boolean);
 
     const filtered = state.companies.filter((company) => {
+      if (state.onlyShortlist && !state.shortlist.has(company.id)) {
+        return false;
+      }
+
       if (state.category !== 'all' && company.category !== state.category) {
         return false;
       }
@@ -345,6 +657,7 @@
     const remoteClass = getRemoteBadgeClass(company.remote_policy);
     const focusAreas = Array.isArray(company.focus_areas) ? company.focus_areas.filter(Boolean) : [];
     const techStack = Array.isArray(company.tech_stack) ? company.tech_stack.filter(Boolean) : [];
+    const isSaved = state.shortlist.has(company.id);
 
     const visitHtml = website
       ? `<a class="card__visit" href="${escapeHtml(website)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(company.name)} web sitesini aç">Web Sitesi <span aria-hidden="true">↗</span></a>`
@@ -408,10 +721,12 @@
       .filter(Boolean)
       .join('');
 
+    const categoryEmoji = getCategoryEmoji(company.category);
+
     article.innerHTML = `
       <div class="card__top">
         <div class="card__identity">
-          ${company.category_name ? `<span class="card__category">${escapeHtml(company.category_name)}</span>` : ''}
+          ${company.category_name ? `<span class="card__category">${categoryEmoji} ${escapeHtml(company.category_name)}</span>` : ''}
           <h2 class="card__title">${escapeHtml(company.name || 'İsimsiz Şirket')}</h2>
         </div>
         ${visitHtml}
@@ -420,6 +735,14 @@
       ${focusHtml}
       ${techHtml}
       ${calloutsHtml ? `<div class="card__callouts">${calloutsHtml}</div>` : ''}
+      <div class="card__actions">
+        <button type="button" class="card__action-btn${isSaved ? ' is-saved' : ''}" data-toggle-shortlist="${escapeHtml(company.id)}">
+          ${isSaved ? '★ Hedefte' : '☆ Hedefle'}
+        </button>
+        <button type="button" class="card__action-btn" data-open-modal="${escapeHtml(company.id)}">
+          ⚡ Arka Kapı Mesajı
+        </button>
+      </div>
     `;
 
     return article;
@@ -432,8 +755,27 @@
     dom.searchClear.hidden = state.query.length === 0;
     dom.resetFiltersBtn.hidden = !hasActiveFilters();
 
+    if (dom.shortlistCount) {
+      dom.shortlistCount.textContent = String(state.shortlist.size);
+    }
+    if (dom.shortlistToggleBtn) {
+      dom.shortlistToggleBtn.classList.toggle('is-active', state.onlyShortlist);
+      dom.shortlistToggleBtn.setAttribute('aria-pressed', String(state.onlyShortlist));
+    }
+    if (dom.copyMarkdownBtn) {
+      dom.copyMarkdownBtn.disabled = filtered.length === 0;
+    }
+    if (dom.exportCsvBtn) {
+      dom.exportCsvBtn.disabled = filtered.length === 0;
+      dom.exportCsvBtn.textContent = filtered.length > 0
+        ? `📥 CSV İndir (${filtered.length})`
+        : '📥 CSV İndir';
+    }
+
     if (total === 0) {
       dom.resultsSummary.textContent = 'Katalogda görüntülenecek şirket bulunamadı.';
+    } else if (state.onlyShortlist) {
+      dom.resultsSummary.innerHTML = `🎯 Hedef listenizde <strong>${filtered.length}</strong> şirket gösteriliyor.`;
     } else if (filtered.length === total && !hasActiveFilters()) {
       dom.resultsSummary.innerHTML = `Toplam <strong>${total}</strong> şirket listeleniyor.`;
     } else {
@@ -442,6 +784,8 @@
 
     renderCategoryPills();
     renderTechChips();
+    renderTelemetry(filtered);
+    syncUrlFromState();
 
     if (filtered.length === 0) {
       dom.companiesGrid.hidden = true;
@@ -468,6 +812,7 @@
     state.city = '';
     state.remote = '';
     state.sort = 'default';
+    state.onlyShortlist = false;
     state.selectedTechs.clear();
 
     dom.searchInput.value = '';
@@ -482,6 +827,7 @@
     dom.loadingState.hidden = true;
     dom.companiesGrid.hidden = true;
     dom.emptyState.hidden = true;
+    if (dom.categoryTelemetry) dom.categoryTelemetry.hidden = true;
     dom.errorState.hidden = false;
 
     const isFileProtocol = window.location.protocol === 'file:';
@@ -524,8 +870,20 @@
       }));
       state.categories = deriveCategories(data, state.companies);
 
+      // Prune stale IDs from persisted shortlist
+      const validIds = new Set(state.companies.map((c) => c.id));
+      let pruned = false;
+      state.shortlist.forEach((id) => {
+        if (!validIds.has(id)) {
+          state.shortlist.delete(id);
+          pruned = true;
+        }
+      });
+      if (pruned) saveShortlist(state.shortlist);
+
       populateKpis();
       populateSelectOptions();
+      hydrateStateFromUrl();
 
       const formattedDate = formatDateTr(data.generated_at);
       if (formattedDate) {
@@ -587,20 +945,78 @@
     });
 
     dom.companiesGrid.addEventListener('click', (event) => {
-      const btn = event.target.closest('button[data-card-tech]');
-      if (!btn) return;
-      const tech = btn.dataset.cardTech;
-      if (state.selectedTechs.has(tech)) {
-        state.selectedTechs.delete(tech);
-      } else {
-        state.selectedTechs.add(tech);
+      const techBtn = event.target.closest('button[data-card-tech]');
+      if (techBtn) {
+        const tech = techBtn.dataset.cardTech;
+        if (state.selectedTechs.has(tech)) {
+          state.selectedTechs.delete(tech);
+        } else {
+          state.selectedTechs.add(tech);
+        }
+        render();
+        return;
       }
-      render();
+
+      const saveBtn = event.target.closest('button[data-toggle-shortlist]');
+      if (saveBtn) {
+        toggleShortlist(saveBtn.dataset.toggleShortlist);
+        return;
+      }
+
+      const modalBtn = event.target.closest('button[data-open-modal]');
+      if (modalBtn) {
+        openCompanyModal(modalBtn.dataset.openModal);
+      }
     });
 
+    if (dom.shortlistToggleBtn) {
+      dom.shortlistToggleBtn.addEventListener('click', () => {
+        state.onlyShortlist = !state.onlyShortlist;
+        render();
+      });
+    }
+
+    if (dom.copyMarkdownBtn) {
+      dom.copyMarkdownBtn.addEventListener('click', copyFilteredMarkdown);
+    }
+
     dom.resetFiltersBtn.addEventListener('click', resetFilters);
+    if (dom.exportCsvBtn) {
+      dom.exportCsvBtn.addEventListener('click', exportFilteredCsv);
+    }
     dom.emptyResetBtn.addEventListener('click', resetFilters);
     dom.retryBtn.addEventListener('click', loadCatalog);
+
+    if (dom.modal) {
+      dom.modal.addEventListener('click', (event) => {
+        if (event.target.closest('[data-modal-close]')) {
+          closeCompanyModal();
+        }
+      });
+    }
+
+    if (dom.modalShortlistBtn) {
+      dom.modalShortlistBtn.addEventListener('click', () => {
+        if (state.activeModalCompanyId) {
+          toggleShortlist(state.activeModalCompanyId);
+        }
+      });
+    }
+
+    if (dom.modalCopyOutreach) {
+      dom.modalCopyOutreach.addEventListener('click', async () => {
+        const text = dom.modalOutreachText.value;
+        try {
+          await navigator.clipboard.writeText(text);
+          dom.modalCopyOutreach.textContent = '✓ Kopyalandı';
+          window.setTimeout(() => {
+            dom.modalCopyOutreach.textContent = '📋 Mesajı Kopyala';
+          }, 1800);
+        } catch {
+          dom.modalOutreachText.select();
+        }
+      });
+    }
 
     dom.copyCommandBtn.addEventListener('click', async () => {
       const cmd = dom.errorCommand.textContent || 'python -m http.server 8000';
@@ -616,6 +1032,11 @@
     });
 
     document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && dom.modal && !dom.modal.hidden) {
+        closeCompanyModal();
+        return;
+      }
+
       if (
         event.key === '/' &&
         document.activeElement !== dom.searchInput &&

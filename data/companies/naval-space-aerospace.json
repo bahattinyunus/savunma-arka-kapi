@@ -1,0 +1,415 @@
+{
+  "category_id": "naval-space-aerospace",
+  "category_name": "Deniz, Uzay ve Havacılık Sistemleri",
+  "companies": [
+    {
+      "id": "plan-s",
+      "name": "Plan-S",
+      "website": "https://plan.space",
+      "city": "Ankara",
+      "location_detail": "Hacettepe Teknokent, Çankaya",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "Uydu Teknolojileri",
+        "IoT Takım Uydu",
+        "Uçuş Yazılımı",
+        "Yer İstasyonu",
+        "Uzay Haberleşmesi"
+      ],
+      "tech_stack": [
+        "C",
+        "C++",
+        "Python",
+        "FreeRTOS",
+        "STM32",
+        "SDR",
+        "Linux"
+      ],
+      "why_listed": "Connecta serisi IoT ve yer gözlem uydularını yörüngeye yerleştiren Türkiye'nin en hızlı büyüyen özel uzay girişimlerinden biri. Uydu uçuş yazılımı, ADCS, RF/SDR haberleşme ve TEKNOFEST model uydu/roket geçmişi olan mühendislere doğrudan yörüngeye gidecek sistemlerde sorumluluk veriyor.",
+      "culture": "Hacettepe Teknokent merkezli, NewSpace hızında çalışan, genç ve yüksek teknik otonomiye sahip mühendislik kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "fergani-uzay",
+      "name": "Fergani Uzay",
+      "website": "https://www.ferganispace.com",
+      "city": "İstanbul",
+      "location_detail": "Arnavutköy",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "Yörünge Transfer Aracı (YTA)",
+        "Küresel Konumlama Takım Uydu",
+        "Uzay İtki Sistemleri",
+        "Uzay Aviyoniği",
+        "Güdüm ve Seyrüsefer"
+      ],
+      "tech_stack": [
+        "C++",
+        "C",
+        "Python",
+        "RTOS",
+        "MATLAB/Simulink",
+        "FPGA",
+        "ANSYS"
+      ],
+      "why_listed": "Alçak Dünya yörüngesi (LEO) takım uyduları, yörünge transfer araçları ve özgün uzay itki sistemleri geliştiriyor. Yeni nesil uzay mühendisliğinde hızlı prototipleme, gömülü uçuş bilgisayarları ve GNC algoritmaları üzerinde çalışan yetenekler için yüksek etki alanı sunuyor.",
+      "culture": "Hızlı yineleme ve uçtan uca donanım-yazılım testine odaklanan, iddialı uzay hedefleriyle büyüyen çevik mühendislik ekibi.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "deltav-uzay",
+      "name": "DeltaV Uzay Teknolojileri",
+      "website": "https://www.deltav.com.tr",
+      "city": "İstanbul",
+      "location_detail": "Teknopark İstanbul, Pendik",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "Hibrit Roket Motorları",
+        "Sonda Roketleri",
+        "Uzay İtki Sistemleri",
+        "Uçuş Bilgisayarı",
+        "Güdüm ve Kontrol"
+      ],
+      "tech_stack": [
+        "C",
+        "C++",
+        "MATLAB/Simulink",
+        "ANSYS Fluent",
+        "SolidWorks",
+        "LabVIEW"
+      ],
+      "why_listed": "Türkiye'nin ilk hibrit roket motorunu ve uzay sınırını aşan sonda roketlerini (SORS) geliştirerek Milli Uzay Programı'nın itki ayağında kritik rol oynuyor. Roket itki, yanma analizi, telemetri ve ateşleme test sistemlerinde pratik proje geçmişine sahip mühendisler için eşsiz bir saha.",
+      "culture": "Teknopark İstanbul Ar-Ge ofisi ile ateşleme test sahalarını birleştiren, deneysel doğrulama ve Ar-Ge odaklı mühendislik kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "hello-space",
+      "name": "Hello Space",
+      "website": "https://www.hellospace.world",
+      "city": "Ankara",
+      "location_detail": "Çankaya (Bilkent Ekosistemi)",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "PocketQube Cep Uydusu",
+        "Uydu IoT Ağı",
+        "Gömülü Uçuş Yazılımı",
+        "RF Haberleşme",
+        "Takım Uydu Operasyonu"
+      ],
+      "tech_stack": [
+        "C",
+        "C++",
+        "Python",
+        "FreeRTOS",
+        "LoRa",
+        "KiCad/Altium",
+        "Linux"
+      ],
+      "why_listed": "Türkiye'nin ilk ticari PocketQube cep uydusu 'İstanbul'u yörüngeye gönderen, cep boyutundaki uydularla küresel IoT bağlantısı kuran yalın bir uzay girişimi. Küçük donanım bütçesiyle PCB tasarımı, düşük güç gömülü yazılım ve RF link bütçesi çıkarabilen çok yönlü mühendislere hızla alan açıyor.",
+      "culture": "Gerçek startup hızında çalışan, hiyerarşiden uzak, her mühendisin uydu yaşam döngüsünün tamamına dokunduğu girişimci ortam.",
+      "size": "Startup (<50)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "gumush-aerospace",
+      "name": "GUMUSH AeroSpace",
+      "website": "https://gumush.com.tr",
+      "city": "İstanbul",
+      "location_detail": "İTÜ ARI Teknokent, Maslak",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "Küp Uydu (CubeSat)",
+        "Uydu Alt Sistemleri",
+        "Güneş Paneli ve Güç Birimi (EPS)",
+        "Yapısal ve Termal Analiz",
+        "Uzay Aviyoniği"
+      ],
+      "tech_stack": [
+        "C",
+        "C++",
+        "Altium Designer",
+        "ANSYS",
+        "SolidWorks",
+        "RTOS"
+      ],
+      "why_listed": "İTÜ uzay ekosisteminden doğan ve uluslararası standartlarda küp uydu alt sistemleri (EPS, OBC, yapısal gövde, haberleşme) üretip ihraç eden uzman bir uzay mühendisliği firması. Akademik uydu/roket takımlarından gelen donanım, termal-yapısal analiz ve gömülü yazılım portfolyosuna yüksek değer veriyor.",
+      "culture": "İTÜ ARI Teknokent merkezli, akademik disiplin ile ticari uzay kalifikasyonunu birleştiren butik Ar-Ge kültürü.",
+      "size": "Startup (<50)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "ares-tersanesi",
+      "name": "ARES Tersanesi",
+      "website": "https://ares.global",
+      "city": "Antalya",
+      "location_detail": "Antalya Serbest Bölgesi",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "İDA / SİDA (ULAQ)",
+        "Yüksek Hızlı Karakol Botları",
+        "İleri Kompozit Tekne İnşa",
+        "Deniz Otonomisi Entegrasyonu",
+        "Silah ve Sensör Entegrasyonu"
+      ],
+      "tech_stack": [
+        "C++",
+        "MATLAB/Simulink",
+        "ROS2",
+        "Rhino/AutoCAD",
+        "ANSYS",
+        "NMEA 2000"
+      ],
+      "why_listed": "Türkiye'nin ilk silahlı insansız deniz aracı ULAQ ailesini ve dünyaya ihraç edilen yüksek hızlı kompozit askeri botları geliştiriyor. Antalya'da deniz sistemleri, gemi hidrodinamiği, kompozit yapısal mühendislik ve İDA sistem entegrasyonu alanında doğrudan su üstünde test edilen projeler sunuyor.",
+      "culture": "Akdeniz kıyısında doğrudan deniz testleriyle ilerleyen, hızlı üretim ve uluslararası ihracat odaklı dinamik tersane mühendisliği.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "sefine-tersanesi",
+      "name": "Sefine Tersanesi",
+      "website": "https://sefine.com.tr",
+      "city": "Yalova",
+      "location_detail": "Altınova Tersaneler Bölgesi",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "İDA / SİDA (MARLIN)",
+        "Askeri Gemi İnşa",
+        "Denizde İkmal ve Destek Gemileri",
+        "Gemi Otomasyon ve Entegrasyon",
+        "Deniz Platformu Mühendisliği"
+      ],
+      "tech_stack": [
+        "AVEVA Marine",
+        "AutoCAD",
+        "ANSYS",
+        "PLC/SCADA",
+        "C++",
+        "MATLAB"
+      ],
+      "why_listed": "NATO tatbikatlarında elektronik harp kabiliyetiyle öne çıkan MARLIN SİDA'yı ve DERYA (DİMDEG) gibi stratejik askeri gemileri inşa ediyor. Gemi inşa, deniz makinaları, otomasyon ve insansız deniz platformu entegrasyonunda saha pratiği kazanmak isteyen mühendisler için güçlü bir merkez.",
+      "culture": "Büyük ölçekli askeri tersane disiplini ile MARLIN gibi yeni nesil insansız deniz Ar-Ge projelerini bir arada yürüten mühendislik yapısı.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "yonca-teknik",
+      "name": "Yonca Teknik Tersanesi",
+      "website": "https://www.yoncashipyard.com",
+      "city": "İstanbul",
+      "location_detail": "Tuzla",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "MRTP Hızlı Müdahale Botları",
+        "İDA / SİDA (SANCAR)",
+        "İleri Kompozit Deniz Yapıları",
+        "Yüksek Hızlı Tekne Hidrodinamiği",
+        "Askeri Platform Tasarımı"
+      ],
+      "tech_stack": [
+        "ANSYS CFD/FEA",
+        "Siemens NX",
+        "Rhino3D",
+        "MATLAB",
+        "PLC",
+        "NMEA/CAN"
+      ],
+      "why_listed": "Dünya çapında bilinen MRTP serisi ileri kompozit askeri hücumbotların ve SANCAR SİDA platformunun tasarım-üretim merkezi. Özellikle hidrodinamik, ileri kompozit malzemeler, hafif yüksek hızlı tekne mühendisliği ve deniz aracı entegrasyonunda derin uzmanlık arayan yetenekler için seçkin bir adres.",
+      "culture": "Tasarım ve mühendislik mükemmelliğini ön planda tutan, kendi özgün platformlarını dünyaya ihraç eden köklü ve çevik tersane kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "dearsan-tersanesi",
+      "name": "Dearsan Tersanesi",
+      "website": "https://www.dearsan.com",
+      "city": "İstanbul",
+      "location_detail": "Tuzla",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "İDA / SİDA (SALVO)",
+        "Korvet ve Fırkateyn İnşa",
+        "Açık Deniz Karakol Gemisi",
+        "Savaş Sistemleri Entegrasyonu",
+        "Gemi Mühendisliği"
+      ],
+      "tech_stack": [
+        "AVEVA Marine",
+        "AutoCAD",
+        "ANSYS",
+        "MATLAB/Simulink",
+        "C++",
+        "PLC"
+      ],
+      "why_listed": "Özkaynaklarıyla geliştirdiği SALVO SİDA'nın yanı sıra Tuzla sınıfı karakol gemileri ve ihraç korvet/fırkateyn projelerini uçtan uca yürüten özel askeri tersane. Platform tasarımı, silah-sensör entegrasyonu ve insansız deniz araçlarının saha atış testlerinde aktif görev almak isteyen mühendisler için cazip.",
+      "culture": "Tuzla denizcilik ekosisteminde çok uluslu savunma projelerini eş zamanlı yöneten, hızlı karar alma yapısına sahip özel tersane kültürü.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "stm",
+      "name": "STM (Savunma Teknolojileri Mühendislik)",
+      "website": "https://www.stm.com.tr",
+      "city": "Ankara",
+      "location_detail": "Çankaya (Genel Müdürlük) & OSTİM",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "Askeri Denizcilik (MİLGEM)",
+        "Denizaltı Modernizasyonu",
+        "Taktik Mini İHA (KARGU/TOGAN/BOYGA)",
+        "Otonom Sürü Sistemleri",
+        "Sistem Mühendisliği"
+      ],
+      "tech_stack": [
+        "C++",
+        "Python",
+        "ROS2",
+        "MATLAB/Simulink",
+        "Gömülü Linux",
+        "DOORS",
+        "ANSYS"
+      ],
+      "why_listed": "İSTİF sınıfı fırkateynlerden denizaltı modernizasyonlarına ve ihracat rekoru kıran KARGU/TOGAN/BOYGA taktik mini İHA ailesine kadar deniz ve havacılık mühendisliğini bir arada yönetiyor. Genç mühendislere yönelik teknik yarışma, staj ve proje tabanlı yetenek programlarıyla portfolyosu güçlü adaylara erken sorumluluk veriyor.",
+      "culture": "Proje ve sistem mühendisliği disiplini yüksek, hem askeri denizcilikte hem otonom taktik İHA'larda uluslararası ihracat temposuyla çalışan yapı.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "kale-arge",
+      "name": "Kale Arge",
+      "website": "https://kalejetengines.com",
+      "city": "İstanbul",
+      "location_detail": "Tuzla",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "Turbojet Motorlar (KTJ-3200)",
+        "Seyir Füzesi İtki Sistemleri",
+        "FADEC Motor Kontrol",
+        "Türbomakina Aerodinamiği",
+        "Yüksek İrtifa Motor Testi"
+      ],
+      "tech_stack": [
+        "ANSYS CFX/Fluent",
+        "Siemens NX",
+        "MATLAB/Simulink",
+        "C",
+        "LabVIEW",
+        "RTOS"
+      ],
+      "why_listed": "SOM ve ATMACA seyir füzelerine güç veren KTJ-3200 başta olmak üzere KTJ-1750 ve KTJ-3700 milli turbojet motorlarını sıfırdan tasarlayıp seri üretime taşıdı. Türbomakina, yanma odası, CFD/FEA analizi ve FADEC gömülü kontrol yazılımı alanında derinleşmek isteyen mühendisler için Türkiye'nin en kritik özel itki merkezlerinden biri.",
+      "culture": "Kendi irtifa test tesislerine sahip, sıfırdan jet motoru geliştirme heyecanıyla çalışan yüksek teknik derinlikli Ar-Ge ortamı.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "alp-havacilik",
+      "name": "Alp Havacılık",
+      "website": "https://www.alp.com.tr",
+      "city": "Eskişehir",
+      "location_detail": "Eskişehir Organize Sanayi Bölgesi",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "Helikopter Transmisyon ve Dişli Kutusu",
+        "İniş Takımları",
+        "Jet Motor Kritik Parçaları",
+        "Uçuş Kritik Yapısal Bileşenler",
+        "Hassas Havacılık İmalatı"
+      ],
+      "tech_stack": [
+        "CATIA",
+        "Siemens NX",
+        "ANSYS",
+        "MATLAB",
+        "CAM/CNC",
+        "AS9100"
+      ],
+      "why_listed": "Sikorsky, Pratt & Whitney, GE ve TUSAŞ gibi küresel havacılık devlerinin uçuş kritik helikopter transmisyonları, iniş takımları ve motor parçalarını tasarlayıp üretiyor. Eskişehir havacılık kümelenmesinde mekanik tasarım, yorulma/yapısal analiz ve havacılık kalite-üretim mühendisliğinde dünya standardında deneyim kazandırıyor.",
+      "culture": "Uluslararası havacılık sertifikasyon standartlarıyla (AS9100/NADCAP) çalışan, hassas mühendislik ve sürekli iyileştirme odaklı sanayi kültürü.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "lentatek",
+      "name": "Lentatek",
+      "website": "https://www.lentatek.com",
+      "city": "Ankara",
+      "location_detail": "ODTÜ Teknokent & Sincan OSB (Teknopark İstanbul şubeli)",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "Taktik İHA (KARAYEL)",
+        "Hidrojen ve Yakıt Pili Sistemleri",
+        "Uzay ve Havacılık Aviyoniği",
+        "Otonom Uçuş Kontrol",
+        "Kargo ve Hedef İHA"
+      ],
+      "tech_stack": [
+        "C",
+        "C++",
+        "MATLAB/Simulink",
+        "DO-178C",
+        "RTOS",
+        "CATIA",
+        "ANSYS"
+      ],
+      "why_listed": "NATO STANAG-4671 standardında geliştirilen KARAYEL taktik İHA'nın yanı sıra hidrojen yakıt pili ve yeni nesil uzay/havacılık teknolojileri üzerinde çalışıyor. Aviyonik, 3'lü yedekli uçuş kontrol yazılımları ve alternatif enerji itki sistemleri gibi niş alanlarda çok disiplinli Ar-Ge fırsatı sunuyor.",
+      "culture": "Zorlu Grubu çatısı altında ODTÜ Teknokent ve Teknopark İstanbul Ar-Ge merkezleriyle esnek ve yenilikçi mühendislik yaklaşımı.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "trmotor",
+      "name": "TRMotor",
+      "website": "https://www.trmotor.com.tr",
+      "city": "Ankara",
+      "location_detail": "Hacettepe Teknokent, Çankaya",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "Yardımcı Güç Ünitesi (APU-40 / APU-60)",
+        "Gaz Türbin Motorları",
+        "Hava Başlatma Sistemi (ATSS)",
+        "Motor Kontrol ve Aviyonik",
+        "Aerotermal ve Yapısal Analiz"
+      ],
+      "tech_stack": [
+        "ANSYS CFX/Mechanical",
+        "Siemens NX",
+        "MATLAB/Simulink",
+        "C",
+        "Python",
+        "Model-Based Design"
+      ],
+      "why_listed": "KAAN ve HÜRJET gibi milli hava platformları için yardımcı güç üniteleri (APU-60, APU-40) ve yeni nesil gaz türbin güç sistemlerini sıfırdan tasarlıyor. İtki, akışkanlar mekaniği, ısı transferi, yapısal titreşim ve motor kontrol algoritmalarında güçlü proje portfolyosuna sahip mühendisler için doğrudan kritik alt sistemlerde çalışma imkanı veriyor.",
+      "culture": "Hacettepe Teknokent merkezli, derin Ar-Ge ve tasarım mühendisliğine odaklanan, genç ve uzman çekirdek ekip kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "kale-havacilik",
+      "name": "Kale Havacılık (Kale Aero)",
+      "website": "https://www.kaleaero.com",
+      "city": "İstanbul",
+      "location_detail": "Tuzla Serbest Bölge / İzmir",
+      "category": "naval-space-aerospace",
+      "focus_areas": [
+        "Havacılık Yapısalları ve Gövde Parçaları",
+        "Uçak Motor Parçaları ve Alt Montaj",
+        "Hassas Havacılık İmalatı",
+        "AS9100 Kalite ve Tahribatsız Muayene"
+      ],
+      "tech_stack": [
+        "CATIA",
+        "Siemens NX",
+        "5 Eksen CNC / CAM",
+        "GD&T",
+        "AS9100 / NADCAP",
+        "CMM Ölçüm"
+      ],
+      "why_listed": "Dünya havacılık devlerine ve yerli hava platformlarına uçuş kritik gövde ve motor parçaları üreten Türkiye'nin önde gelen havacılık alt yüklenicilerindendir. Hassas imalat, CAD/CAM, GD&T ve havacılık kalite standartlarında sahada üretilen parçalara doğrudan imza atmak isteyen mühendisler için güçlü bir okuldur.",
+      "culture": "Yüksek hassasiyetli üretim, uluslararası havacılık kalite standartları ve mühendislik disiplinine dayalı dinamik sanayi kültürü.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Ofis"
+    }
+  ]
+}

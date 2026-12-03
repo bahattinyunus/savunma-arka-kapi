@@ -4,6 +4,7 @@
 data/companies/*.json dosyalarını okur, kategoriler içinde alfabetik olarak sıralar ve:
   1. docs/site/companies.json (birleştirilmiş web kataloğu JSON'u)
   2. docs/tum-sirketler.md (aranabilir tam Markdown tablosu)
+  3. docs/site/companies.csv (Excel uyumlu UTF-8-BOM CSV dışa aktarımı)
 dosyalarını üretir. Yalnızca Python standart kütüphanesini kullanır.
 """
 
@@ -14,6 +15,12 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+if str(SCRIPT_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPT_DIR))
+
+from export_csv import write_companies_csv
 
 TURKISH_ALPHABET = "0123456789abcçdefgğhıijklmnoöpqrsştuüvwxyz"
 TURKISH_ORDER = {ch: idx for idx, ch in enumerate(TURKISH_ALPHABET)}
@@ -187,6 +194,7 @@ def build_all(repo_root: Path) -> int:
     companies_dir = repo_root / "data" / "companies"
     output_json_path = repo_root / "docs" / "site" / "companies.json"
     output_md_path = repo_root / "docs" / "tum-sirketler.md"
+    output_csv_path = repo_root / "docs" / "site" / "companies.csv"
 
     categories_data = load_category_files(companies_dir)
     catalog = build_unified_catalog(categories_data)
@@ -205,10 +213,13 @@ def build_all(repo_root: Path) -> int:
     with output_md_path.open("w", encoding="utf-8", newline="\n") as fh:
         fh.write(markdown_content)
 
+    write_companies_csv(catalog["companies"], output_csv_path)
+
     print("Savunma Arka Kapı - Katalog Derleme Tamamlandı")
     print(f"  Toplam şirket : {catalog['total_companies']}")
     print(f"  JSON çıktısı  : {output_json_path.relative_to(repo_root).as_posix()}")
     print(f"  Markdown      : {output_md_path.relative_to(repo_root).as_posix()}")
+    print(f"  CSV çıktısı   : {output_csv_path.relative_to(repo_root).as_posix()}")
     return 0
 
 

@@ -1,4 +1,4 @@
-name: Veri Doğrulama ve Katalog Derleme
+name: Veri Doğrulama, Test ve Katalog Derleme
 
 on:
   push:
@@ -12,8 +12,8 @@ permissions:
   contents: read
 
 jobs:
-  validate-and-build:
-    name: JSON Doğrulama ve Katalog Kontrolü
+  validate-and-test:
+    name: JSON Doğrulama, Birim Testleri ve Katalog Kontrolü
     runs-on: ubuntu-latest
 
     steps:
@@ -25,30 +25,31 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Bağımlılıkları yükle (varsa)
-        run: |
-          if [ -f requirements.txt ]; then
-            python -m pip install --upgrade pip
-            pip install -r requirements.txt
-          fi
-
       - name: Şirket verilerini doğrula
         run: python scripts/validate_data.py
 
-      - name: Katalog çıktısını derle
-        run: python scripts/build_catalog.py
+      - name: Katalog, CSV ve istatistik çıktılarını derle
+        run: |
+          python scripts/build_catalog.py
+          python scripts/stats.py
 
-      - name: docs/site/companies.json çıktısını doğrula
+      - name: Birim testlerini çalıştır
+        run: python -m unittest discover -s tests -v
+
+      - name: Üretilen JSON ve CSV çıktılarını doğrula
         run: |
           python -c "
-          import json
+          import csv, json
           from pathlib import Path
 
-          catalog_path = Path('docs/site/companies.json')
-          assert catalog_path.exists(), 'docs/site/companies.json oluşturulamadı!'
-          assert catalog_path.stat().st_size > 0, 'docs/site/companies.json boş!'
+          json_path = Path('docs/site/companies.json')
+          csv_path = Path('docs/site/companies.csv')
+          assert json_path.exists() and json_path.stat().st_size > 0
+          assert csv_path.exists() and csv_path.stat().st_size > 0
 
-          data = json.loads(catalog_path.read_text(encoding='utf-8'))
-          assert isinstance(data, (list, dict)) and len(data) > 0, 'docs/site/companies.json geçerli veri içermiyor!'
-          print(f'Katalog başarıyla doğrulandı: {catalog_path} ({catalog_path.stat().st_size} bayt)')
+          data = json.loads(json_path.read_text(encoding='utf-8'))
+          with csv_path.open('r', encoding='utf-8-sig', newline='') as fh:
+              rows = list(csv.DictReader(fh))
+          assert data['total_companies'] == len(rows) and len(rows) >= 90
+          print(f'Doğrulandı: {len(rows)} şirket (JSON + CSV)')
           "

@@ -14,7 +14,16 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
 
-VALID_CATEGORIES = frozenset({"ai-autonomy", "ew-rf-comms", "embedded-avionics"})
+VALID_CATEGORIES = frozenset(
+    {
+        "ai-autonomy",
+        "ew-rf-comms",
+        "embedded-avionics",
+        "naval-space-aerospace",
+        "robotics-mechatronics-power",
+        "cyber-simulation-software",
+    }
+)
 VALID_SIZES = frozenset({"Startup (<50)", "Orta Ölçekli (50-250)", "Büyüyen (250+)"})
 VALID_REMOTE_POLICIES = frozenset({"Ofis", "Hibrit", "Uzaktan", "Belirsiz"})
 
@@ -91,6 +100,14 @@ def validate_string_list(
         seen.add(normalized)
 
 
+def normalize_domain(url: str) -> str:
+    """URL'den karşılaştırma için normalize alan adını çıkarır."""
+    host = urlparse(url).netloc.lower()
+    if host.startswith("www."):
+        host = host[4:]
+    return host
+
+
 def validate_company(
     company: Any,
     idx: int,
@@ -99,6 +116,7 @@ def validate_company(
     seen_ids: dict[str, str],
     seen_names: dict[str, str],
     errors: list[str],
+    seen_domains: dict[str, str] | None = None,
 ) -> None:
     """Tek bir şirket nesnesini tüm kurallara göre doğrular."""
     if not isinstance(company, dict):
@@ -154,13 +172,22 @@ def validate_company(
         else:
             seen_names[norm_name] = file_label
 
-    # website URL kontrolü
+    # website URL ve global alan adı benzersizlik kontrolü
     website = company.get("website")
     if isinstance(website, str) and website.strip():
         if not is_valid_url(website):
             errors.append(
                 f"{context}: 'website' geçerli bir http:// veya https:// URL'si olmalıdır ('{website}')."
             )
+        elif seen_domains is not None:
+            domain = normalize_domain(website)
+            if domain in seen_domains:
+                errors.append(
+                    f"{context}: Yinelenen şirket alan adı '{domain}' "
+                    f"(ilk görüldüğü yer: {seen_domains[domain]})."
+                )
+            else:
+                seen_domains[domain] = file_label
 
     # category kontrolü ve category_id eşleşmesi
     category = company.get("category")
@@ -209,6 +236,7 @@ def validate_repository(repo_root: Path) -> int:
     errors: list[str] = []
     seen_ids: dict[str, str] = {}
     seen_names: dict[str, str] = {}
+    seen_domains: dict[str, str] = {}
     seen_category_ids: dict[str, str] = {}
     category_counts: list[tuple[str, str, int]] = []
 
@@ -295,6 +323,7 @@ def validate_repository(repo_root: Path) -> int:
                 seen_ids=seen_ids,
                 seen_names=seen_names,
                 errors=errors,
+                seen_domains=seen_domains,
             )
 
         total_companies += len(companies)
