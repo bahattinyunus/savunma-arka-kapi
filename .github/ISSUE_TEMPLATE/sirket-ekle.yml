@@ -1,0 +1,92 @@
+name: Şirket Ekleme Önerisi
+description: Savunma Arka Kapı kataloğuna yetenek/portfolyo odaklı yeni bir şirket önerin.
+title: "[Şirket Ekle]: "
+labels: ["yeni-sirket", "inceleme-bekliyor"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### 🛡️ Yeni Şirket Önerisi
+        Lütfen yalnızca **kamuya açık (OSINT)** bilgileri paylaşın. Gizli, tasnifli veya NDA kapsamındaki proje/personel bilgilerini kesinlikle eklemeyin.
+        Doğrudan Pull Request açmak isterseniz [CONTRIBUTING.md](../../blob/main/CONTRIBUTING.md) rehberini inceleyebilirsiniz.
+
+  - type: input
+    id: company_name
+    attributes:
+      label: Şirket Adı
+      description: Şirketin resmi veya bilinen adı.
+      placeholder: "Örn: Kuartis, OpenZeka, Pavotek"
+    validations:
+      required: true
+
+  - type: input
+    id: website
+    attributes:
+      label: Resmi Web Sitesi
+      description: Doğrulanabilir ve erişilebilir HTTPS bağlantısı.
+      placeholder: "https://ornek-sirket.com.tr"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Kategori
+      description: Şirketin ana faaliyet alanına en uygun kategoriyi seçin.
+      options:
+        - Yapay Zeka, Uç Bilişim (Edge-AI) ve Otonomi
+        - Elektronik Harp, Haberleşme ve RF
+        - Gömülü Sistemler ve Aviyonik Yazılım
+        - İnsansız Sistemler ve Robotik (İHA / İDA / İKA)
+        - Siber Güvenlik, Simülasyon ve Komuta Kontrol (C4ISR)
+        - Optik, Sensör, Mekanik ve Güç Sistemleri
+        - Diğer
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: Konum / Teknokent
+      description: Şirketin bulunduğu şehir ve varsa teknokent bilgisi.
+      placeholder: "Örn: Ankara (ODTÜ Teknokent), İstanbul (Teknopark İstanbul)"
+    validations:
+      required: false
+
+  - type: textarea
+    id: focus_and_stack
+    attributes:
+      label: Odak Alanları ve Teknoloji Yığını
+      description: Şirketin çalıştığı teknik alanlar, diller, donanımlar veya araçlar.
+      placeholder: "Örn: Gömülü C/C++, ROS2, CUDA, FPGA, SDR, gerçek zamanlı görüntü işleme..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: why_listed
+    attributes:
+      label: Neden Bu Listede Olmalı?
+      description: Şirketin yetenek/portfolyo odaklı işe alım yaklaşımını veya çevik Ar-Ge kültürünü açıklayın.
+      placeholder: "Örn: TEKNOFEST takımlarından doğrudan yetenek alıyorlar, GitHub/proje portfolyosuna önem veriyorlar..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: culture_and_careers
+    attributes:
+      label: Çalışma Kültürü ve Kariyer Bağlantısı (Opsiyonel)
+      description: Çalışma düzeni (hibrit, uzaktan, ofis), kariyer sayfası veya LinkedIn bağlantısı.
+      placeholder: "Örn: Hibrit çalışma, Ar-Ge yoğun startup kültürü. Kariyer: https://..."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Kontrol Listesi
+      description: Göndermeden önce aşağıdaki maddeleri onaylayın.
+      options:
+        - label: Paylaştığım tüm bilgiler kamuya açık kaynaklara dayanmaktadır; gizli, tasnifli veya NDA kapsamındaki hiçbir bilgi içermemektedir (OPSEC).
+          required: true
+        - label: Şirketin resmi web sitesini doğruladım ve bu öneri reklam/spam amaçlı değildir.
+          required: true

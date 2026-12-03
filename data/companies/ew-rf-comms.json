@@ -1,0 +1,392 @@
+{
+  "category_id": "ew-rf-comms",
+  "category_name": "Elektronik Harp, Haberleşme ve RF",
+  "companies": [
+    {
+      "id": "pavotek",
+      "name": "Pavotek",
+      "website": "https://pavotek.com.tr",
+      "city": "İstanbul",
+      "location_detail": "Teknopark İstanbul",
+      "category": "ew-rf-comms",
+      "focus_areas": [
+        "Taktik Haberleşme",
+        "Askeri Ağ ve Anahtarlama (MIL-STD)",
+        "Gömülü Donanım",
+        "Siber Güvenlik"
+      ],
+      "tech_stack": [
+        "C/C++",
+        "VHDL/Verilog",
+        "Embedded Linux",
+        "FPGA",
+        "PCB / RF Tasarım"
+      ],
+      "why_listed": "Askeri standartlarda ağ anahtarları, kripto/haberleşme modülleri ve gömülü donanımları uçtan uca tasarlar; donanım-yazılım sınırında pratik üretim deneyimi olan mühendislere hızlı sorumluluk verir.",
+      "culture": "Teknopark merkezli, donanım ve gömülü yazılım ekiplerinin iç içe çalıştığı çevik Ar-Ge kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "ctech",
+      "name": "CTech",
+      "website": "https://www.ctech.com.tr",
+      "city": "İstanbul",
+      "location_detail": "Teknopark İstanbul",
+      "category": "ew-rf-comms",
+      "focus_areas": [
+        "Uydu Haberleşmesi (SATCOM)",
+        "RF / Mikrodalga",
+        "Taktik Veri Bağı",
+        "Siber Güvenlik"
+      ],
+      "tech_stack": [
+        "C++",
+        "VHDL",
+        "MATLAB/Simulink",
+        "SDR",
+        "DSP",
+        "RF Tasarım"
+      ],
+      "why_listed": "İHA ve hava platformları için milli SATCOM ve haberleşme terminalleri geliştirir; akademik etiketlerden çok gerçek RF, FPGA ve haberleşme protokolü pratiğine değer veren güçlü bir mühendislik ekibine sahiptir.",
+      "culture": "İnovasyon odaklı, ana yüklenicilerle doğrudan kritik alt sistemler üreten proje bazlı ve dinamik yapı.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "sdt-uzay-ve-savunma",
+      "name": "SDT Uzay ve Savunma",
+      "website": "https://www.sdt.com.tr",
+      "city": "Ankara",
+      "location_detail": "Ankara (HAB / ASO Teknopark)",
+      "category": "ew-rf-comms",
+      "focus_areas": [
+        "Elektronik Harp",
+        "Radar Sinyal İşleme",
+        "RF Karıştırma ve Aldatma",
+        "Uydu Yer İstasyonları"
+      ],
+      "tech_stack": [
+        "C++",
+        "VHDL/Verilog",
+        "DSP",
+        "CUDA",
+        "MATLAB",
+        "FPGA"
+      ],
+      "why_listed": "Elektronik harp podları, radar sinyal işleme ve RF sistemlerinde derin uzmanlığa sahiptir; büyük ana yüklenicilere kıyasla yetenekli ve portfolyosu güçlü mühendislere daha hızlı şans tanır.",
+      "culture": "Sistem mühendisliği disipliniyle çalışan, Ar-Ge yoğun ve teknik derinliği yüksek orta-büyük ölçekli sistem evi.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "tualcom",
+      "name": "Tualcom Elektronik",
+      "website": "https://www.tualcom.com.tr",
+      "city": "Ankara",
+      "location_detail": "ODTÜ Teknokent",
+      "category": "ew-rf-comms",
+      "focus_areas": [
+        "Anti-Jam GNSS (CRPA)",
+        "Elektronik Harp",
+        "RF / Mikrodalga",
+        "Telemetri ve Veri Bağı"
+      ],
+      "tech_stack": [
+        "C/C++",
+        "VHDL/Verilog",
+        "RF/HFSS/ADS",
+        "DSP",
+        "SDR",
+        "FPGA"
+      ],
+      "why_listed": "Karıştırmaya dayanıklı GNSS (Anti-Jam), RF haberleşme ve telemetri alanında küresel ölçekte ihraç edilen ürünler geliştirir; RF ve sinyal işleme tutkusu olan mühendisler için doğrudan sahaya çıkan ürünler üretme fırsatı sunar.",
+      "culture": "Hızlı ürün geliştirme döngüsüne sahip, ihracat ve Ar-Ge odaklı yüksek tempolu teknokent kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "ehsim",
+      "name": "EHSİM (Elektronik Harp Sistemleri Mühendislik)",
+      "website": "https://www.ehsim.com.tr",
+      "city": "Ankara",
+      "location_detail": "Hacettepe Teknokent",
+      "category": "ew-rf-comms",
+      "focus_areas": [
+        "Elektronik Harp",
+        "Kendini Koruma Sistemleri",
+        "Radar İkaz Alıcıları (RWR)",
+        "RF Sinyal İşleme"
+      ],
+      "tech_stack": [
+        "C/C++",
+        "VHDL",
+        "MATLAB",
+        "DSP",
+        "RF Simülasyon",
+        "RTOS"
+      ],
+      "why_listed": "Hava, kara ve deniz platformlarının elektronik harp kendini koruma sistemlerine odaklanan niş bir mühendislik firmasıdır; EH algoritmaları ve sinyal analizi alanında derinleşmek isteyenler için doğrudan çekirdek projelerde yer alma imkanı sağlar.",
+      "culture": "Niş uzmanlık alanına odaklanan, bürokrasisi düşük ve mühendislik ağırlıklı teknokent çalışma ortamı.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "meteksan-savunma",
+      "name": "Meteksan Savunma",
+      "website": "https://www.meteksan.com",
+      "city": "Ankara",
+      "location_detail": "Bilkent Cyberpark",
+      "category": "ew-rf-comms",
+      "focus_areas": [
+        "Radar Sistemleri",
+        "Elektronik Harp",
+        "Taktik Veri Bağı",
+        "RF / Milimetrik Dalga"
+      ],
+      "tech_stack": [
+        "C++",
+        "VHDL/Verilog",
+        "MATLAB/Simulink",
+        "DSP",
+        "FPGA",
+        "RF/Mikrodalga"
+      ],
+      "why_listed": "Retinar çevre gözetleme radarları, MİLDAR ve KEMENT veri bağı gibi milli yüksek teknoloji sistemleri geliştirir; radar sinyal işleme, RF donanım ve gömülü yazılımda uçtan uca ürün sahiplenme kültürü sunar.",
+      "culture": "Akademi-sanayi iş birliğine yakın, güçlü Ar-Ge laboratuvarlarına sahip kurumsal ama çevik savunma şirketi.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "profen",
+      "name": "Profen",
+      "website": "https://profen.com",
+      "city": "İstanbul",
+      "location_detail": "İstanbul (Şişli) / Ankara",
+      "category": "ew-rf-comms",
+      "focus_areas": [
+        "Uydu Haberleşmesi (SATCOM)",
+        "RF / Mikrodalga Sistemleri",
+        "Savunma Haberleşme Altyapıları",
+        "Uydu Yer İstasyonları"
+      ],
+      "tech_stack": [
+        "C/C++",
+        "Python",
+        "RF/Mikrodalga",
+        "SDR",
+        "Linux",
+        "Ağ Protokolleri"
+      ],
+      "why_listed": "Uydu yer istasyonları, RF alt sistemleri ve askeri haberleşme çözümlerinde hem Türkiye'de hem uluslararası pazarda aktiftir; saha mühendisliği ile Ar-Ge'yi birleştiren pratik mühendisler için güçlü bir adrestir.",
+      "culture": "Uluslararası proje deneyimi yüksek, telekomünikasyon ve savunma disiplinini birleştiren dinamik yapı.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "ulak-haberlesme",
+      "name": "ULAK Haberleşme",
+      "website": "https://www.ulakhaberlesme.com.tr",
+      "city": "Ankara",
+      "location_detail": "Ankara (Çankaya) / Teknopark İstanbul",
+      "category": "ew-rf-comms",
+      "focus_areas": [
+        "4.5G / 5G Baz İstasyonları",
+        "Taktik Genişbant Haberleşme",
+        "Yazılım Tanımlı Radyo (SDR)",
+        "SD-WAN ve Ağ Güvenliği"
+      ],
+      "tech_stack": [
+        "C/C++",
+        "Embedded Linux",
+        "DSP",
+        "FPGA",
+        "3GPP / LTE / 5G NR",
+        "Python"
+      ],
+      "why_listed": "Türkiye'nin milli baz istasyonu ve taktik genişbant haberleşme altyapılarını geliştirir; SDR, 5G PHY/MAC katmanları, DSP ve Linux ağ yığını konularında derin teknik portfolyosu olan geliştiriciler için nadir bir Ar-Ge merkezidir.",
+      "culture": "Genişbant haberleşme ve yeni nesil ağ teknolojilerinde Ar-Ge odaklı, mühendislik yoğun çalışma ortamı.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "rftr-elektronik",
+      "name": "RFTR Elektronik",
+      "website": "https://rftrelectronics.com",
+      "city": "Ankara",
+      "location_detail": "Ankara (Teknokent / Ar-Ge Merkezi)",
+      "category": "ew-rf-comms",
+      "focus_areas": [
+        "Yüksek Güçlü RF / Mikrodalga Yükselteçler",
+        "Elektronik Harp Alt Sistemleri",
+        "Radar RF Modülleri",
+        "Karıştırıcı (Jammer) Güç Katları"
+      ],
+      "tech_stack": [
+        "RF/Mikrodalga Tasarım",
+        "ADS / HFSS",
+        "GaN / GaAs MMIC",
+        "C/C++",
+        "Gömülü Kontrol",
+        "VNA / Spektrum Analizi"
+      ],
+      "why_listed": "Askeri radarlar, karıştırıcılar ve uydu haberleşmesi için yüksek güçlü RF/mikrodalga güç yükselteçleri ve RF alt sistemleri tasarlar; RF donanım, anten ve mikrodalga devre pratiği olan mühendisler için doğrudan donanım üretilen çevik bir merkezdir.",
+      "culture": "RF laboratuvarı ve tasarım disiplininin iç içe geçtiği, bürokrasisi düşük ve teknik odaklı uzman ekip.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "harp-arge",
+      "name": "Harp Arge",
+      "website": "https://harparge.com",
+      "city": "Ankara",
+      "location_detail": "Ankara (OSTİM / Teknokent)",
+      "category": "ew-rf-comms",
+      "focus_areas": [
+        "Anti-Dron (C-UAS) Sistemleri",
+        "RF Karıştırma (Jamming) ve Köreltme",
+        "Elektronik Harp",
+        "Taşınabilir Taktik RF Sistemler"
+      ],
+      "tech_stack": [
+        "RF/Mikrodalga",
+        "SDR",
+        "C/C++",
+        "Anten Tasarımı",
+        "Gömülü Sistemler",
+        "DSP"
+      ],
+      "why_listed": "Dron savar tüfekler ve alan koruma amaçlı C-UAS elektronik harp sistemleri geliştirir; hızlı prototipleme, sahada RF testleri ve doğrudan çalışan ürün çıkarma becerisine sahip yeteneklere hızlı alan açar.",
+      "culture": "Hızlı ürün geliştirme ve saha testi odaklı, çevik ve girişimci savunma mühendisliği kültürü.",
+      "size": "Startup (<50)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "barikat-siber-guvenlik",
+      "name": "Barikat Siber Güvenlik",
+      "website": "https://www.barikat.com.tr",
+      "city": "Ankara",
+      "location_detail": "Ankara (Teknokent) / İstanbul",
+      "category": "ew-rf-comms",
+      "focus_areas": [
+        "Savunma ve Kritik Altyapı Siber Güvenliği",
+        "Red Teaming ve Sızma Testi",
+        "SOC / Tehdit İstihbaratı",
+        "Siber Tatbikat (Cyber Range)"
+      ],
+      "tech_stack": [
+        "Python",
+        "C/C++",
+        "Linux",
+        "Ağ Güvenliği",
+        "Tersine Mühendislik",
+        "SIEM / SOAR"
+      ],
+      "why_listed": "Kritik kamu ve savunma altyapılarının siber güvenliğinde Türkiye'nin en aktif ekiplerinden biridir; CTF başarıları, açık kaynak güvenlik araçları veya tersine mühendislik portfolyosu olan alaylı ve akademik yetenekleri doğrudan değerlendirir.",
+      "culture": "CTF ve araştırma ruhunu koruyan, sürekli eğitim ve teknik derinliğe dayalı dinamik güvenlik ekibi.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "karel-savunma",
+      "name": "Karel Savunma",
+      "website": "https://www.karel.com.tr",
+      "city": "Ankara",
+      "location_detail": "Bilkent Cyberplaza / Hacettepe Teknokent",
+      "category": "ew-rf-comms",
+      "focus_areas": [
+        "Taktik Saha Haberleşmesi",
+        "Askeri Dahili Muhabere Sistemleri",
+        "Elektronik Harp Ürünleri",
+        "Askeri Elektronik Kart Tasarımı"
+      ],
+      "tech_stack": [
+        "C/C++",
+        "Embedded Linux",
+        "FPGA",
+        "VoIP / DSP",
+        "MIL-STD Donanım"
+      ],
+      "why_listed": "Kara, deniz ve hava araçları için dahili muhabere ve taktik haberleşme sistemleri geliştirir; donanım tasarımı, gömülü yazılım ve askeri çevre koşullarına dayanıklı ürün geliştirmede kapsamlı pratik deneyim kazandırır.",
+      "culture": "Bilkent ve Hacettepe Teknokent yerleşkelerinde Ar-Ge ve test odaklı, köklü haberleşme mühendisliği kültürü.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "procenne",
+      "name": "Procenne",
+      "website": "https://procenne.com",
+      "city": "İstanbul",
+      "location_detail": "İstanbul (Maslak) / ODTÜ Teknokent",
+      "category": "ew-rf-comms",
+      "focus_areas": [
+        "Donanım Güvenlik Modülü (HSM)",
+        "Kriptografi",
+        "Savunma Siber Güvenliği",
+        "Gömülü Güvenlik Donanımları"
+      ],
+      "tech_stack": [
+        "C/C++",
+        "FPGA / VHDL",
+        "Kriptografi (PKCS#11, FIPS)",
+        "Embedded Linux",
+        "Python"
+      ],
+      "why_listed": "Türkiye'nin ilk yerli ve milli Donanım Güvenlik Modülü (ProCrypt HSM) üreticisidir; düşük seviye kriptografi, güvenli donanım tasarımı ve savunma odaklı siber güvenlik alanında çalışan yetenekli mühendisler için benzersiz bir niş sunar.",
+      "culture": "Kriptografi ve yüksek güvenlik standartlarında ürün geliştiren, teknik merakı yüksek Ar-Ge ekibi.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "labris-networks",
+      "name": "Labris Networks",
+      "website": "https://labrisnetworks.com",
+      "city": "Ankara",
+      "location_detail": "ODTÜ Teknokent",
+      "category": "ew-rf-comms",
+      "focus_areas": [
+        "Siber Güvenlik",
+        "DDoS Koruma Sistemleri",
+        "Ağ Güvenliği ve UTM",
+        "Kritik Altyapı Savunması"
+      ],
+      "tech_stack": [
+        "C/C++",
+        "Linux Kernel / DPDK / eBPF",
+        "Python",
+        "Go",
+        "Ağ Protokolleri"
+      ],
+      "why_listed": "Yüksek performanslı ağ güvenliği ve DDoS engelleme sistemlerini kendi çekirdek teknolojisiyle geliştirir; Linux çekirdeği, paket işleme (DPDK/eBPF) ve CTF/siber güvenlik geçmişi olan alaylı ya da akademik geliştiricilere doğrudan kapı açar.",
+      "culture": "ODTÜ Teknokent çıkışlı, derin teknik problem çözmeye ve açık kaynak ekosistemine yakın hacker/mühendis kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "kron-teknoloji",
+      "name": "Kron Teknoloji",
+      "website": "https://www.krontech.com",
+      "city": "İstanbul",
+      "location_detail": "İTÜ ARI Teknokent / Bilkent Cyberpark",
+      "category": "ew-rf-comms",
+      "focus_areas": [
+        "Savunma ve Telekom Siber Güvenliği",
+        "Ayrıcalıklı Erişim Yönetimi (PAM)",
+        "Ağ ve Veri Güvenliği",
+        "Yüksek Ölçekli Telekom Yazılımları"
+      ],
+      "tech_stack": [
+        "Java",
+        "C/C++",
+        "Go",
+        "Linux",
+        "Ağ Güvenliği",
+        "Kriptografi"
+      ],
+      "why_listed": "Kritik altyapılar, savunma ve telekom operatörleri için küresel pazarda rekabet eden siber güvenlik ürünleri (Single Connect vb.) üretir; güvenli yazılım mimarisi, ağ protokolleri ve ölçeklenebilir sistemlerde kendini kanıtlamış geliştiricilere değer verir.",
+      "culture": "İTÜ ARI Teknokent ve Bilkent Cyberpark merkezli, global ürün vizyonuna sahip modern yazılım mühendisliği kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Hibrit"
+    }
+  ]
+}

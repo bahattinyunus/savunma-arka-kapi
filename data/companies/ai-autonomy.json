@@ -1,0 +1,406 @@
+{
+  "category_id": "ai-autonomy",
+  "category_name": "Yapay Zeka, Uç Bilişim (Edge-AI) ve Otonomi",
+  "companies": [
+    {
+      "id": "kuartis",
+      "name": "Kuartis",
+      "website": "https://kuartis.com",
+      "city": "Ankara",
+      "location_detail": "ODTÜ Teknokent",
+      "category": "ai-autonomy",
+      "focus_areas": [
+        "Otonomi",
+        "İDA",
+        "Edge-AI",
+        "Bilgisayarlı Görü",
+        "Teleoperasyon"
+      ],
+      "tech_stack": [
+        "C++",
+        "Python",
+        "ROS2",
+        "CUDA",
+        "TensorRT",
+        "OpenCV"
+      ],
+      "why_listed": "Kara ve deniz insansız platformları (İDA/İKA) ile geniş alan gözetleme sistemlerinin otonomi ve algılama katmanlarını uçtan uca geliştiriyor. Akademik kökenli ama saha odaklı derin mühendislik problemlerinde, çalışan kod ve gerçek proje portfolyosuna ciddi değer veriyor.",
+      "culture": "ODTÜ Teknokent merkezli, Ar-Ge yoğun, yayın ve gerçek saha testini birleştiren mühendislik kültürü; yazılım ekiplerinde hibrit esneklik.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "openzeka",
+      "name": "OpenZeka",
+      "website": "https://openzeka.com",
+      "city": "Ankara",
+      "location_detail": "ODTÜ Teknokent / Bilkent Cyberpark",
+      "category": "ai-autonomy",
+      "focus_areas": [
+        "Edge-AI",
+        "NVIDIA Jetson",
+        "Video Analitiği",
+        "Dijital İkiz",
+        "Robotik"
+      ],
+      "tech_stack": [
+        "CUDA",
+        "TensorRT",
+        "DeepStream",
+        "C++",
+        "Python",
+        "NVIDIA Isaac",
+        "ROS2"
+      ],
+      "why_listed": "NVIDIA'nın Türkiye ve MEA bölgesindeki Robotics distribütörü ve Elite iş ortağı olarak savunma devlerine Edge-AI ve gömülü yapay zeka donanım/yazılım altyapısı (Cordatus AI vb.) sağlıyor. Jetson üzerinde model optimizasyonu, TensorRT veya DeepStream portfolyosu olan geliştiriciler için doğrudan teknik yetkinliğin konuştuğu bir adres.",
+      "culture": "Girişimci, modern yapay zeka geliştirme araçlarını hızla benimseyen, topluluk ve hackathon odaklı dinamik teknoloji merkezi.",
+      "size": "Startup (<50)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "buyutech",
+      "name": "Büyütech",
+      "website": "https://www.buyutech.com.tr",
+      "city": "Ankara",
+      "location_detail": "ODTÜ Teknokent (Ar-Ge) & Bilişim Vadisi, Kocaeli (Üretim)",
+      "category": "ai-autonomy",
+      "focus_areas": [
+        "Bilgisayarlı Görü",
+        "Akıllı Kamera",
+        "Edge-AI",
+        "ADAS",
+        "Algılama Sistemleri"
+      ],
+      "tech_stack": [
+        "C++",
+        "Python",
+        "PyTorch",
+        "OpenCV",
+        "CUDA",
+        "Gömülü Linux"
+      ],
+      "why_listed": "Savunma ve otomotiv sektörü için uçta yapay zeka destekli akıllı kamera ve görsel algılama donanımları tasarlayıp seri üretime taşıyor. Görüntü işleme, kamera kalibrasyonu ve gömülü derin öğrenme projeleriyle öne çıkan genç mühendisler için hızlı sorumluluk alma imkanı sunuyor.",
+      "culture": "ODTÜ Teknokent çıkışlı, küresel ölçekte büyüyen, donanım-yazılım bütünleşik Ar-Ge kültürüne sahip yenilikçi ekip.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "titra-teknoloji",
+      "name": "Titra Teknoloji",
+      "website": "https://www.titra.com.tr",
+      "city": "Ankara",
+      "location_detail": "HAB OSB (Kahramankazan) & ODTÜ Teknokent",
+      "category": "ai-autonomy",
+      "focus_areas": [
+        "İnsansız Helikopter",
+        "Kamikaze İHA",
+        "Otonomi",
+        "Sürü Zekası",
+        "Uçuş Kontrol"
+      ],
+      "tech_stack": [
+        "C++",
+        "Python",
+        "ROS2",
+        "PX4",
+        "MAVLink",
+        "Gömülü Linux"
+      ],
+      "why_listed": "Türkiye'nin ilk insansız helikopteri ALPİN'in yanı sıra DELİ kamikaze İHA ve sürü/filo yönetim sistemlerini geliştiren yüksek tempolu bir mühendislik firması. TEKNOFEST İHA takımlarından ve otonom uçuş/kontrol projelerinden gelen pratik saha deneyimine sahip yeteneklere hızlı şans tanıyor.",
+      "culture": "Sahada yoğun uçuş testi yapan, hızlı prototipleme ve ürünleştirme odaklı çevik savunma havacılık kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "dasal-havacilik",
+      "name": "DASAL Havacılık Teknolojileri",
+      "website": "https://www.dasal.com.tr",
+      "city": "İstanbul",
+      "location_detail": "Teknopark İstanbul, Pendik",
+      "category": "ai-autonomy",
+      "focus_areas": [
+        "Çok Rotorlu İHA",
+        "VTOL",
+        "Otonom Uçuş",
+        "Lojistik İHA",
+        "Faydalı Yük Entegrasyonu"
+      ],
+      "tech_stack": [
+        "C++",
+        "Python",
+        "ROS",
+        "MATLAB/Simulink",
+        "PX4",
+        "ArduPilot"
+      ],
+      "why_listed": "Altınay Savunma bünyesinde ağır yük taşıyabilen çok rotorlu ve VTOL otonom hava araçları (PUHU ailesi vb.) geliştiriyor. İstanbul merkezli savunma otonomi mühendisliği arayan, uçuş kontrol algoritmaları ve otonom görev yazılımlarında portfolyo sahibi geliştiriciler için güçlü bir merkez.",
+      "culture": "Teknopark İstanbul ekosisteminde konumlanan, mekanik-aviyonik-yazılım disiplinlerini bir arada çalıştıran Ar-Ge ve test odaklı yapı.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "asisguard",
+      "name": "ASİSGUARD",
+      "website": "https://www.asisguard.com.tr",
+      "city": "Ankara",
+      "location_detail": "ODTÜ Teknokent (MET BİM)",
+      "category": "ai-autonomy",
+      "focus_areas": [
+        "Silahlı Dron (SONGAR)",
+        "Mikro Sürü İHA",
+        "Bilgisayarlı Görü",
+        "Elektro-Optik",
+        "Edge-AI"
+      ],
+      "tech_stack": [
+        "C++",
+        "Python",
+        "OpenCV",
+        "CUDA",
+        "Gömülü C",
+        "ROS"
+      ],
+      "why_listed": "SONGAR silahlı dron sistemi, mikro sürü İHA projeleri ve askeri araçlar için yapay zeka destekli 360 derece durumsal farkındalık/görüntü işleme sistemleri geliştiriyor. Gerçek zamanlı nesne tespiti, hedef takibi ve gömülü görüntü işleme projeleri olan mühendisler için doğrudan sahaya inen ürünlerde çalışma fırsatı veriyor.",
+      "culture": "ODTÜ Teknokent Ar-Ge ofisi ile üretim tesisini entegre yöneten, hızlı ürün teslimatına ve saha geri bildirimine dayalı çevik kültür.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "esen-sistem",
+      "name": "ESEN Sistem Entegrasyon",
+      "website": "https://www.esensi.com.tr",
+      "city": "Ankara",
+      "location_detail": "ODTÜ Teknokent & Hacettepe Teknokent",
+      "category": "ai-autonomy",
+      "focus_areas": [
+        "GNSS Bağımsız Seyrüsefer",
+        "Bilgisayarlı Görü",
+        "Veri Füzyonu",
+        "Otonomi",
+        "Edge-AI"
+      ],
+      "tech_stack": [
+        "C++",
+        "Python",
+        "CUDA",
+        "OpenCV",
+        "SLAM",
+        "PyTorch"
+      ],
+      "why_listed": "GPS/GNSS karıştırması altındaki ortamlarda görüntü tabanlı seyrüsefer (Visual Navigation), sensör füzyonu ve yapay zeka destekli karar destek sistemleri üzerine derin uzmanlığa sahip. SLAM, görsel odometri ve uçta derin öğrenme alanında GitHub projeleri bulunan mühendisler için üst düzey teknik meydan okuma sunuyor.",
+      "culture": "Uluslararası havacılık standartlarıyla (SNC ekosistemi) çalışan, derin mühendislik ve Ar-Ge odaklı, hibrit çalışmaya elverişli yapı.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "robit-teknoloji",
+      "name": "Robit Teknoloji",
+      "website": "https://www.robit.com.tr",
+      "city": "Ankara",
+      "location_detail": "Etimesgut (Eskişehir Yolu)",
+      "category": "ai-autonomy",
+      "focus_areas": [
+        "FPV Kamikaze İHA",
+        "C-UAS (Anti-Dron)",
+        "Yapay Zeka",
+        "Otonom Hedef Takibi",
+        "Robotik"
+      ],
+      "tech_stack": [
+        "C++",
+        "Python",
+        "OpenCV",
+        "TensorRT",
+        "Gömülü C",
+        "MAVLink"
+      ],
+      "why_listed": "AZAB kamikaze İHA, FPV dron sistemleri ve drone karşı tedbir (C-UAS) çözümlerinde yapay zeka destekli hedef tespit ve takip algoritmaları geliştiriyor. Düşük maliyetli donanımlar üzerinde yüksek performanslı Edge-AI ve FPV/otonomi entegrasyonu yapabilen pratik geliştiricilere büyük önem veriyor.",
+      "culture": "Hızlı yineleme (iteration) ve saha odaklı prototipleme kültürüne sahip, hiyerarşisi düşük dinamik mühendislik ekibi.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "otonom-teknoloji",
+      "name": "Otonom Teknoloji",
+      "website": "https://www.otonomteknoloji.com",
+      "city": "Ankara",
+      "location_detail": "Hacettepe Teknokent",
+      "category": "ai-autonomy",
+      "focus_areas": [
+        "Kablolu Dron (Tethered)",
+        "Aerostat Sistemleri",
+        "Otonom Gözetleme",
+        "Kontrol Sistemleri"
+      ],
+      "tech_stack": [
+        "C++",
+        "C",
+        "Python",
+        "ROS",
+        "MATLAB/Simulink",
+        "Gömülü Linux"
+      ],
+      "why_listed": "DORUK aerostat ve TETRON kablolu dron gibi niş otonom gözetleme ve haberleşme platformlarında dikey uzmanlaşmış bir Ar-Ge firması. Küçük ve odaklanmış ekip yapısı sayesinde genç mühendislerin kontrol, gömülü yazılım ve sistem entegrasyonunun tamamına dokunmasına olanak tanıyor.",
+      "culture": "Teknokent merkezli, butik ve dikey uzmanlaşmış, yüksek mühendislik otonomisi sunan Ar-Ge kültürü.",
+      "size": "Startup (<50)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "elektroland-defence",
+      "name": "ElektroLand Defence",
+      "website": "https://www.elektrolanddefence.com",
+      "city": "Ankara",
+      "location_detail": "Gölbaşı / İncek",
+      "category": "ai-autonomy",
+      "focus_areas": [
+        "İKA (İnsansız Kara Aracı)",
+        "Bomba İmha Robotları",
+        "Otonom Navigasyon",
+        "Teleoperasyon"
+      ],
+      "tech_stack": [
+        "C++",
+        "ROS2",
+        "Python",
+        "CAN Bus",
+        "LiDAR/SLAM",
+        "Gömülü C"
+      ],
+      "why_listed": "HANÇER, BOĞAÇ ve ACROB gibi envantere girmiş ve ihraç edilen insansız kara araçları ile bomba imha robotlarını üretiyor. ROS2, LiDAR haritalama, CAN Bus haberleşmesi ve saha robotiği üzerine çalışan geliştiriciler için gerçek zorlu arazi koşullarında kod çalıştırma fırsatı sunuyor.",
+      "culture": "Saha testleri ve gerçek operasyonel dayanıklılık odaklı, donanım-yazılım ekiplerinin omuz omuza çalıştığı üretken mühendislik ortamı.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "milvus-robotics",
+      "name": "Milvus Robotics",
+      "website": "https://milvusrobotics.com",
+      "city": "Ankara",
+      "location_detail": "ODTÜ Teknokent (MET B Blok)",
+      "category": "ai-autonomy",
+      "focus_areas": [
+        "Otonom Mobil Robot (AMR)",
+        "SLAM",
+        "Filo Yönetimi",
+        "Sürü Algoritmaları",
+        "Rota Planlama"
+      ],
+      "tech_stack": [
+        "C++",
+        "ROS2",
+        "Python",
+        "LiDAR",
+        "Docker",
+        "Linux"
+      ],
+      "why_listed": "Küresel pazara otonom mobil robotlar (SEIT) ve filo yönetim yazılımları sunan, çift kullanımlı (dual-use) otonomi ve sürü navigasyon teknolojilerinde Türkiye'nin en güçlü robotik yazılım ekiplerinden biri. İKA/otonomi kariyeri için dünya standardında ROS2, SLAM ve çoklu robot koordinasyonu pratiği arayan yetenekler için ideal.",
+      "culture": "ODTÜ Teknokent çıkışlı, modern yazılım mühendisliği pratiklerini (CI/CD, simülasyon, konteynerizasyon) uygulayan küresel ölçekli startup kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "zyrone-dynamics",
+      "name": "Zyrone Dynamics",
+      "website": "https://zyrone.com",
+      "city": "Ankara",
+      "location_detail": "Teknopark Ankara, Yenimahalle",
+      "category": "ai-autonomy",
+      "focus_areas": [
+        "VTOL İHA",
+        "Otonom Uçuş",
+        "Keşif ve Gözetleme",
+        "Lojistik Dron"
+      ],
+      "tech_stack": [
+        "C++",
+        "Python",
+        "PX4",
+        "ROS2",
+        "MAVLink",
+        "Gömülü Sistemler"
+      ],
+      "why_listed": "Kompakt, zorlu hava koşullarına dayanıklı dikey iniş-kalkış (VTOL) otonom hava araçları geliştiriyor ve uluslararası ortaklıklarla büyüyor. Açık kaynak otopilot (PX4/ArduPilot) özelleştirmesi, görev planlama ve uçuş kontrolü üzerine çalışan genç geliştiriciler için çevik bir girişim ortamı sağlıyor.",
+      "culture": "Startup hızında karar alan, genç mühendislerin doğrudan uçuş testlerine ve tasarım kararlarına katıldığı girişimci kültür.",
+      "size": "Startup (<50)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "maxwell-innovations",
+      "name": "Maxwell Innovations",
+      "website": "https://maxwell-innovations.com",
+      "city": "Ankara",
+      "location_detail": "İvedik OSB, Yenimahalle",
+      "category": "ai-autonomy",
+      "focus_areas": [
+        "VTOL İHA",
+        "Otonom Uçuş Kontrolcü",
+        "Sabit Kanatlı İHA",
+        "Faydalı Yük Entegrasyonu"
+      ],
+      "tech_stack": [
+        "C++",
+        "C",
+        "Python",
+        "PX4",
+        "ArduPilot",
+        "ROS"
+      ],
+      "why_listed": "Manta Ray ve Jackal gibi sabit kanatlı/VTOL insansız hava sistemleri ile özgün uçuş kontrol alt sistemleri geliştiriyor. Bürokrasiden uzak, doğrudan uçan platformlar üzerinde gömülü yazılım, kontrol ve otonomi geliştirmek isteyen hands-on mühendisler için biçilmiş kaftan.",
+      "culture": "Maker ve Ar-Ge ruhunu koruyan, hızlı prototipleme ve saha uçuş testleriyle ilerleyen yalın mühendislik ekibi.",
+      "size": "Startup (<50)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "desistek-robotik",
+      "name": "Desistek Robotik",
+      "website": "https://desistek.com.tr",
+      "city": "Ankara",
+      "location_detail": "ODTÜ Teknokent",
+      "category": "ai-autonomy",
+      "focus_areas": [
+        "İnsansız Su Altı Aracı (ROV/AUV)",
+        "Su Altı Otonomisi",
+        "Sonar İşleme",
+        "Deniz Robotikleri"
+      ],
+      "tech_stack": [
+        "C++",
+        "Python",
+        "ROS",
+        "OpenCV",
+        "Gömülü C",
+        "Qt"
+      ],
+      "why_listed": "Savunma ve sivil denizcilik için yerli insansız su altı araçları (ROV/AUV) ve su altı algılama/kontrol sistemleri geliştiriyor. Özellikle TEKNOFEST İnsansız Su Altı Sistemleri yarışmalarında tecrübe edinmiş öğrenciler ve deniz robotiğine tutkulu geliştiriciler için Türkiye'deki en doğru adreslerden biri.",
+      "culture": "ODTÜ Teknokent bünyesinde, su altı testleri ve mekatronik-yazılım bütünleşmesine dayanan samimi ve teknik derinliği yüksek butik ekip.",
+      "size": "Startup (<50)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "fly-bvlos-technology",
+      "name": "Fly BVLOS Technology",
+      "website": "https://flybvlostechnology.com",
+      "city": "Ankara",
+      "location_detail": "Etimesgut & Kalecik İHA Test Merkezi",
+      "category": "ai-autonomy",
+      "focus_areas": [
+        "BVLOS İHA",
+        "Otonom Hava Platformları",
+        "Saha Test ve Doğrulama",
+        "Uçuş Simülasyonu"
+      ],
+      "tech_stack": [
+        "C++",
+        "Python",
+        "PX4",
+        "ArduPilot",
+        "MAVLink",
+        "Gazebo"
+      ],
+      "why_listed": "Görüş hattı ötesi (BVLOS) otonom İHA sistemleri (JACKAL, SANCAK) ve uçuş doğrulama teknolojileri üzerine çalışıyor. Otonom görev yazılımları, yer kontrol istasyonları ve Gazebo/HIL simülasyon ortamlarında tecrübeli geliştiriciler için kendi test pistinde hızlı iterasyon imkanı sunuyor.",
+      "culture": "Kendi uçuş test sahasına sahip, teori kadar gerçek uçuş saatine ve saha mühendisliğine önem veren dinamik ekip.",
+      "size": "Startup (<50)",
+      "remote_policy": "Ofis"
+    }
+  ]
+}

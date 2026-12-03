@@ -1,0 +1,60 @@
+name: Şirket Bilgisi Güncelleme
+description: Katalogdaki mevcut bir şirketin bilgilerini güncelleyin, bozuk link bildirin veya düzeltme önerin.
+title: "[Güncelleme]: "
+labels: ["guncelleme", "inceleme-bekliyor"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### 🔄 Şirket Bilgisi Güncelleme / Düzeltme
+        Mevcut bir kayıttaki eksiklikleri, değişen web sitesi/kariyer bağlantılarını veya işe alım kültürü güncellemelerini buradan bildirebilirsiniz.
+        Lütfen yalnızca **kamuya açık (OSINT)** ve doğrulanabilir bilgiler paylaşın.
+
+  - type: input
+    id: company_name
+    attributes:
+      label: Şirket Adı
+      description: Güncellenmesini istediğiniz şirketin katalogdaki adı.
+      placeholder: "Örn: MilSOFT"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: update_type
+    attributes:
+      label: Güncelleme Türü
+      description: Yapmak istediğiniz değişikliğin türünü seçin.
+      options:
+        - Bilgi Güncelleme (Odak alanı, teknoloji yığını, kültür vb.)
+        - Bozuk Link / URL Düzeltme
+        - Kategori Değişikliği
+        - Şirket Kaldırma Talebi (Kapandı / Kriterleri Karşılamıyor)
+        - Diğer
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Değişiklik Detayları
+      description: Mevcut bilgi ile önerilen yeni bilgiyi net biçimde yazın.
+      placeholder: "Mevcut: ...\nÖnerilen: ..."
+    validations:
+      required: true
+
+  - type: input
+    id: source_url
+    attributes:
+      label: Doğrulanabilir Kaynak Bağlantısı
+      description: Değişikliği doğrulayan resmi web sitesi, kariyer sayfası veya basın duyurusu linki.
+      placeholder: "https://..."
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: OPSEC ve Doğrulama Onayı
+      options:
+        - label: Paylaştığım bilgiler yalnızca kamuya açık kaynaklara dayanmaktadır; gizli, tasnifli veya NDA kapsamındaki hiçbir bilgi içermemektedir (OPSEC).
+          required: true

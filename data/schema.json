@@ -1,0 +1,141 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/savunma-arka-kapi/data/schema.json",
+  "title": "Savunma Arka Kapı Şirket Kategori Dosyası",
+  "description": "data/companies/*.json dosyaları için doğrulama şeması.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "category_id",
+    "category_name",
+    "companies"
+  ],
+  "properties": {
+    "category_id": {
+      "type": "string",
+      "description": "Kategori benzersiz kimliği.",
+      "enum": [
+        "ai-autonomy",
+        "ew-rf-comms",
+        "embedded-avionics"
+      ]
+    },
+    "category_name": {
+      "type": "string",
+      "description": "Kategorinin görünen Türkçe adı.",
+      "minLength": 1
+    },
+    "companies": {
+      "type": "array",
+      "description": "Bu kategoriye ait şirket kayıtları.",
+      "items": {
+        "$ref": "#/definitions/company"
+      }
+    }
+  },
+  "definitions": {
+    "company": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "website",
+        "city",
+        "location_detail",
+        "category",
+        "focus_areas",
+        "tech_stack",
+        "why_listed",
+        "culture",
+        "size",
+        "remote_policy"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Tüm şirketler arasında benzersiz kebab-case kimlik.",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "name": {
+          "type": "string",
+          "description": "Şirketin resmi veya yaygın adı.",
+          "minLength": 1
+        },
+        "website": {
+          "type": "string",
+          "description": "Şirketin http:// veya https:// ile başlayan web sitesi adresi.",
+          "format": "uri",
+          "pattern": "^https?://[^\\s]+$"
+        },
+        "city": {
+          "type": "string",
+          "description": "Şirketin bulunduğu ana şehir.",
+          "minLength": 1
+        },
+        "location_detail": {
+          "type": "string",
+          "description": "Teknokent, ilçe veya yerleşke detayı."
+        },
+        "category": {
+          "type": "string",
+          "description": "Şirketin ait olduğu kategori kimliği (dosyanın category_id alanı ile eşleşmelidir).",
+          "enum": [
+            "ai-autonomy",
+            "ew-rf-comms",
+            "embedded-avionics"
+          ]
+        },
+        "focus_areas": {
+          "type": "array",
+          "description": "Şirketin uzmanlaştığı teknik odak alanları.",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "tech_stack": {
+          "type": "array",
+          "description": "Şirkette kullanılan temel diller, araçlar ve teknolojiler.",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "why_listed": {
+          "type": "string",
+          "description": "Şirketin Savunma Arka Kapı listesinde yer alma gerekçesi.",
+          "minLength": 1
+        },
+        "culture": {
+          "type": "string",
+          "description": "Mühendislik kültürü ve çalışma ortamı özeti.",
+          "minLength": 1
+        },
+        "size": {
+          "type": "string",
+          "description": "Şirket büyüklüğü.",
+          "enum": [
+            "Startup (<50)",
+            "Orta Ölçekli (50-250)",
+            "Büyüyen (250+)"
+          ]
+        },
+        "remote_policy": {
+          "type": "string",
+          "description": "Uzaktan / hibrit çalışma politikası.",
+          "enum": [
+            "Ofis",
+            "Hibrit",
+            "Uzaktan",
+            "Belirsiz"
+          ]
+        }
+      }
+    }
+  }
+}

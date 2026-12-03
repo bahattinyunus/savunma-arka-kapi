@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Savunma Arka Kapı — İnteraktif Şirket Radarı</title>
+  <meta
+    name="description"
+    content="Diploma değil, GitHub ve saha tecrübesi. Türkiye savunma, otonomi, havacılık ve derin teknoloji ekosistemindeki mühendislik odaklı şirketlerin interaktif radarı."
+  />
+  <meta name="theme-color" content="#070b14" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Ana içeriğe atla</a>
+
+  <header class="hero" role="banner">
+    <div class="radar-backdrop" aria-hidden="true">
+      <div class="radar-ring radar-ring--outer"></div>
+      <div class="radar-ring radar-ring--mid"></div>
+      <div class="radar-ring radar-ring--inner"></div>
+      <div class="radar-crosshair radar-crosshair--h"></div>
+      <div class="radar-crosshair radar-crosshair--v"></div>
+      <div class="radar-sweep"></div>
+      <span class="radar-blip radar-blip--1"></span>
+      <span class="radar-blip radar-blip--2"></span>
+      <span class="radar-blip radar-blip--3"></span>
+    </div>
+
+    <div class="container hero__inner">
+      <div class="hero__topbar">
+        <div class="brand">
+          <span class="brand__shield" aria-hidden="true">🛡️</span>
+          <div class="brand__text">
+            <span class="brand__eyebrow">AÇIK KAYNAK KARİYER RADARI</span>
+            <h1 class="brand__title">Savunma Arka Kapı</h1>
+          </div>
+        </div>
+
+        <nav class="hero__actions" aria-label="Proje bağlantıları">
+          <a
+            class="btn btn--ghost"
+            href="https://github.com/bahattinyunus/savunma-arka-kapi"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="btn__icon" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor">
+              <path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.65 7.65 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+            </svg>
+            <span>GitHub Repo</span>
+            <span class="btn__arrow" aria-hidden="true">↗</span>
+          </a>
+          <a
+            class="btn btn--primary"
+            href="https://github.com/bahattinyunus/savunma-arka-kapi/pulls"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>Katkıda Bulun</span>
+            <span class="btn__arrow" aria-hidden="true">↗</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="hero__content">
+        <div class="status-pill">
+          <span class="status-pill__dot" aria-hidden="true"></span>
+          <span>RADAR AKTİF · CANLI KATALOG</span>
+        </div>
+        <p class="hero__tagline">Diploma değil, GitHub ve saha tecrübesi.</p>
+        <p class="hero__subtitle">
+          Bürokrasiye takılmadan ürün geliştiren; otonomi, uç bilişim, gömülü sistemler, RF/EW,
+          siber güvenlik ve havacılık alanlarında gerçek mühendislik arayan şirketleri keşfet.
+        </p>
+      </div>
+
+      <section class="kpi-grid" aria-label="Katalog istatistikleri">
+        <div class="kpi-card">
+          <span class="kpi-card__label">Toplam Şirket</span>
+          <strong class="kpi-card__value" id="kpi-companies">—</strong>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-card__label">Kategori</span>
+          <strong class="kpi-card__value" id="kpi-categories">—</strong>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-card__label">Şehir</span>
+          <strong class="kpi-card__value" id="kpi-cities">—</strong>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-card__label">Teknoloji</span>
+          <strong class="kpi-card__value" id="kpi-techs">—</strong>
+        </div>
+      </section>
+    </div>
+  </header>
+
+  <main id="main-content" class="container main">
+    <section class="controls" aria-label="Arama ve filtreleme">
+      <div class="controls__primary">
+        <div class="search-box">
+          <svg class="search-box__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" stroke-linecap="round" />
+          </svg>
+          <input
+            id="search-input"
+            class="search-box__input"
+            type="search"
+            placeholder="Şirket, şehir, teknokent, odak alanı veya teknoloji ara... ( / )"
+            aria-label="Şirket, şehir, odak alanı veya teknoloji ara"
+            autocomplete="off"
+            spellcheck="false"
+          />
+          <button
+            id="search-clear"
+            class="search-box__clear"
+            type="button"
+            aria-label="Aramayı temizle"
+            hidden
+          >
+            ✕
+          </button>
+        </div>
+
+        <div class="select-group">
+          <label class="select-field">
+            <span class="select-field__label">Şehir</span>
+            <select id="city-filter" class="select-field__control">
+              <option value="">Tüm Şehirler</option>
+            </select>
+          </label>
+
+          <label class="select-field">
+            <span class="select-field__label">Çalışma Modeli</span>
+            <select id="remote-filter" class="select-field__control">
+              <option value="">Tüm Modeller</option>
+            </select>
+          </label>
+
+          <label class="select-field">
+            <span class="select-field__label">Sıralama</span>
+            <select id="sort-filter" class="select-field__control">
+              <option value="default">Varsayılan</option>
+              <option value="name-asc">İsim (A → Z)</option>
+              <option value="name-desc">İsim (Z → A)</option>
+              <option value="city-asc">Şehir (A → Z)</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div class="filter-block">
+        <div class="filter-block__header">
+          <span class="filter-block__title">Kategoriler</span>
+        </div>
+        <div id="category-pills" class="pill-list" role="group" aria-label="Kategori filtreleri"></div>
+      </div>
+
+      <div class="filter-block" id="tech-filter-block" hidden>
+        <div class="filter-block__header">
+          <span class="filter-block__title">Popüler Teknolojiler</span>
+          <span class="filter-block__hint">Birden fazla seçilebilir</span>
+        </div>
+        <div id="tech-chips" class="chip-list" role="group" aria-label="Teknoloji hızlı filtreleri"></div>
+      </div>
+
+      <div class="results-bar">
+        <p id="results-summary" class="results-bar__text" aria-live="polite">
+          Radar verileri yükleniyor...
+        </p>
+        <button id="reset-filters-btn" class="btn btn--subtle" type="button" hidden>
+          Filtreleri Sıfırla
+        </button>
+      </div>
+    </section>
+
+    <section id="loading-state" class="state-panel" aria-live="polite">
+      <div class="loader-ring" aria-hidden="true"></div>
+      <h2 class="state-panel__title">Radar Taraması Başlatılıyor</h2>
+      <p class="state-panel__desc">Şirket kataloğu yükleniyor, lütfen bekleyin...</p>
+    </section>
+
+    <section id="error-state" class="state-panel state-panel--error" hidden role="alert">
+      <div class="state-panel__icon" aria-hidden="true">⚠️</div>
+      <h2 class="state-panel__title" id="error-title">Katalog Verisi Yüklenemedi</h2>
+      <p class="state-panel__desc" id="error-message"></p>
+      <div id="error-code-block" class="code-box" hidden>
+        <code id="error-command">python -m http.server 8000</code>
+        <button id="copy-command-btn" class="btn btn--subtle btn--sm" type="button">Kopyala</button>
+      </div>
+      <div class="state-panel__actions">
+        <button id="retry-btn" class="btn btn--primary" type="button">Tekrar Dene</button>
+      </div>
+    </section>
+
+    <section id="empty-state" class="state-panel" hidden>
+      <div class="state-panel__icon" aria-hidden="true">📡</div>
+      <h2 class="state-panel__title">Eşleşen Hedef Bulunamadı</h2>
+      <p class="state-panel__desc">
+        Seçtiğiniz arama terimi ve filtre kombinasyonuna uyan bir şirket kaydı bulunamadı.
+        Filtreleri gevşeterek tekrar deneyebilirsiniz.
+      </p>
+      <div class="state-panel__actions">
+        <button id="empty-reset-btn" class="btn btn--primary" type="button">Filtreleri Sıfırla</button>
+      </div>
+    </section>
+
+    <section id="companies-grid" class="company-grid" aria-label="Şirket listesi" hidden></section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <p class="footer__text">
+        <strong>🛡️ Savunma Arka Kapı</strong> · Topluluk destekli açık kaynak savunma &amp; derin teknoloji kariyer rehberi.
+      </p>
+      <div class="footer__meta">
+        <span id="generated-at" class="footer__timestamp"></span>
+        <a
+          class="footer__link"
+          href="https://github.com/bahattinyunus/savunma-arka-kapi"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub'da Görüntüle ↗
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

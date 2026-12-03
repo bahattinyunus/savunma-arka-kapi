@@ -1,0 +1,396 @@
+{
+  "category_id": "embedded-avionics",
+  "category_name": "Gömülü Sistemler, Aviyonik ve FPGA",
+  "companies": [
+    {
+      "id": "milsoft",
+      "name": "MilSOFT",
+      "website": "https://www.milsoft.com.tr",
+      "city": "Ankara",
+      "location_detail": "ODTÜ Teknokent, Çankaya",
+      "category": "embedded-avionics",
+      "focus_areas": [
+        "C4ISR / C5ISR",
+        "Taktik Veri Linkleri (Link 16/22)",
+        "Savaş Yönetim Sistemleri",
+        "Gömülü ve Gerçek Zamanlı Yazılım"
+      ],
+      "tech_stack": [
+        "C",
+        "C++",
+        "Java",
+        "DDS",
+        "RTOS",
+        "Linux"
+      ],
+      "why_listed": "Türkiye'nin ilk CMMI Seviye 5 yazılım şirketlerinden biri olarak büyük ana yüklenici bürokrasisi yerine doğrudan saf yazılım mühendisliği ve taktik haberleşme protokolleri üzerine derinleşme imkanı sunar. C++ ve ağ/dağıtık sistem portfolyosu güçlü mühendisler için yüksek teknik standartlı bir okuldur.",
+      "culture": "Yazılım mühendisliği süreçlerinin olgunlaştığı, Ar-Ge ve ekip içi teknik paylaşımın güçlü olduğu Teknokent kültürü.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "yaltes",
+      "name": "YALTES",
+      "website": "https://www.yaltes.com",
+      "city": "İstanbul",
+      "location_detail": "Teknopark İstanbul, Pendik",
+      "category": "embedded-avionics",
+      "focus_areas": [
+        "Deniz Savaş Yönetim Sistemleri",
+        "Entegre Platform Kontrol ve İzleme (IPMS)",
+        "Gömülü Gerçek Zamanlı Sistemler",
+        "Donanım-Yazılım Entegrasyonu"
+      ],
+      "tech_stack": [
+        "C",
+        "C++",
+        "Embedded Linux",
+        "RTOS",
+        "Qt",
+        "CAN / MIL-STD-1553"
+      ],
+      "why_listed": "Deniz kuvvetleri platformlarının (fırkateyn, korvet, denizaltı) kritik kontrol ve konsol sistemlerini uçtan uca entegre eden niş bir mühendislik evidir. Saha testleri ve gerçek donanım üzerinde çalışan gömülü yazılım deneyimi kazanmak isteyenler için güçlü bir adrestir.",
+      "culture": "Niş mühendislik odaklı, uluslararası denizcilik projeleriyle beslenen disiplinli ve teknik ağırlıklı ekip yapısı.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "electraic",
+      "name": "ElectraIC",
+      "website": "https://www.electraic.com",
+      "city": "İstanbul",
+      "location_detail": "Teknopark İstanbul, Pendik (Ankara ofisi: Mahall Ankara)",
+      "category": "embedded-avionics",
+      "focus_areas": [
+        "FPGA & ASIC Tasarım ve Doğrulama",
+        "Gömülü Sistemler",
+        "DO-254 / DO-178C Fonksiyonel Güvenlik",
+        "Yüksek Güvenilirlikli Elektronik Kart Tasarımı"
+      ],
+      "tech_stack": [
+        "VHDL",
+        "Verilog",
+        "SystemVerilog",
+        "UVM",
+        "C/C++",
+        "Vivado / Quartus"
+      ],
+      "why_listed": "Türkiye'de saf FPGA, ASIC ve fonksiyonel güvenlik (DO-254, ISO 26262) alanında uluslararası projeler yürüten ender butik Ar-Ge firmalarındandır. Diplomanızdan çok RTL tasarım, doğrulama (UVM) ve donanım projelerinizdeki hakimiyetinize odaklanır.",
+      "culture": "Eğitim ve mentorluk kültürünün çok güçlü olduğu, derin donanım mühendisliğine odaklı çevik Ar-Ge ortamı.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "yongatek-microelectronics",
+      "name": "Yongatek Microelectronics",
+      "website": "https://www.yongatek.com",
+      "city": "İstanbul",
+      "location_detail": "Teknopark İstanbul, Pendik (Ankara ofisi: YDA Center)",
+      "category": "embedded-avionics",
+      "focus_areas": [
+        "ASIC / SoC Yonga Tasarımı",
+        "FPGA Tasarım",
+        "Görüntü İşleme Yongaları (KIRMIK)",
+        "Uydu ve 5G/6G Haberleşme Donanımları"
+      ],
+      "tech_stack": [
+        "SystemVerilog",
+        "Verilog",
+        "VHDL",
+        "RISC-V",
+        "C",
+        "RTL / Physical Design"
+      ],
+      "why_listed": "Yerli video işleme yongası (KIRMIK) ve RISC-V tabanlı SoC projeleriyle Türkiye'nin yarı iletken ekosisteminde öncü rol oynar. Yonga tasarımı, RTL geliştirme veya düşük seviye gömülü yazılım alanında portfolyosu olan genç mühendislere hızlı sorumluluk verir.",
+      "culture": "Girişimci, akademik derinliği yüksek ve uluslararası yarı iletken standartlarında ürün geliştiren dinamik Ar-Ge kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "mikro-tasarim",
+      "name": "Mikro-Tasarım",
+      "website": "https://www.mikro-tasarim.com.tr",
+      "city": "Ankara",
+      "location_detail": "ODTÜ Teknokent, Çankaya",
+      "category": "embedded-avionics",
+      "focus_areas": [
+        "ROIC (Okuma Devresi) Tasarımı",
+        "Analog ve Karışık Sinyal ASIC",
+        "Kızılötesi / Termal Görüntüleme Sensörleri",
+        "Gömülü Test ve Karakterizasyon"
+      ],
+      "tech_stack": [
+        "Cadence Virtuoso",
+        "SPICE",
+        "Verilog-A",
+        "FPGA",
+        "MATLAB",
+        "Python"
+      ],
+      "why_listed": "Termal kameraların ve kızılötesi dedektörlerin kalbi olan ROIC yongalarını sıfırdan tasarlayan çok niş bir derin teknoloji şirketidir. Mikroelektronik ve analog/mixed-signal tasarım tutkusu olan mühendisler için küresel ölçekte nadir bulunan bir uzmanlaşma fırsatı sunar.",
+      "culture": "Akademik kökenli, derin Ar-Ge ve laboratuvar odaklı, küçük ama yüksek uzmanlık gerektiren butik ekip kültürü.",
+      "size": "Startup (<50)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "simsoft",
+      "name": "Simsoft",
+      "website": "https://www.simsoft.com.tr",
+      "city": "Ankara",
+      "location_detail": "ODTÜ Teknokent, Bilkent Cyberpark & Hacettepe Teknokent",
+      "category": "embedded-avionics",
+      "focus_areas": [
+        "Modelleme ve Simülasyon",
+        "Gerçek Zamanlı Taktik Simülatörler",
+        "C4ISR Yazılımları",
+        "Sanal / Artırılmış Gerçeklik (VR/AR)"
+      ],
+      "tech_stack": [
+        "C++",
+        "C#",
+        "Unreal Engine",
+        "Unity",
+        "HLA / DIS",
+        "OpenGL / Vulkan"
+      ],
+      "why_listed": "Askeri kara, hava ve deniz aracı simülatörleri ile gerçek zamanlı grafik/fizik motorları konusunda Türkiye'nin en çevik Teknokent şirketlerindendir. Kendi oyun motoru, 3D simülasyon veya modern C++ projeleri geliştiren adaylar için akademik filtrelerden bağımsız güçlü bir kapıdır.",
+      "culture": "Oyun teknolojileri ile savunma mühendisliğini harmanlayan, genç, yaratıcı ve Teknokent ruhunu koruyan yapı.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "bites",
+      "name": "BİTES",
+      "website": "https://www.bites.com.tr",
+      "city": "Ankara",
+      "location_detail": "ODTÜ Teknokent Bilişim İnovasyon Merkezi, Çankaya",
+      "category": "embedded-avionics",
+      "focus_areas": [
+        "Aviyonik ve Savunma Yazılımları",
+        "Simülasyon ve Eğitim Teknolojileri",
+        "C4ISR ve Görev Planlama",
+        "Artırılmış Gerçeklik (AR) ve Dijital İkiz"
+      ],
+      "tech_stack": [
+        "C++",
+        "C#",
+        "Qt",
+        "Unreal Engine",
+        "Linux",
+        "RTOS"
+      ],
+      "why_listed": "Hava ve kara platformları için görev yazılımları, simülatörler ve AR tabanlı bakım/operasyon sistemleri geliştirir. Görsel simülasyon, gömülü arayüz veya aviyonik yazılım portfolyosu olan geliştiricilere hızlı proje sorumluluğu verir.",
+      "culture": "İnovasyon odaklı, modern yazılım pratiklerini savunma standartlarıyla birleştiren çevik Teknokent kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "ayesas",
+      "name": "AYESAŞ",
+      "website": "https://www.ayesas.com",
+      "city": "Ankara",
+      "location_detail": "ODTÜ Teknokent Titanyum Blok (Ar-Ge) & Sincan OSB",
+      "category": "embedded-avionics",
+      "focus_areas": [
+        "Aviyonik Yazılım ve Donanım",
+        "C4ISR Komuta Kontrol Sistemleri",
+        "Gömülü Sistemler",
+        "Askeri Elektromekanik Üretim"
+      ],
+      "tech_stack": [
+        "C",
+        "C++",
+        "Ada",
+        "VxWorks",
+        "DO-178C",
+        "MIL-STD-1553 / ARINC 429"
+      ],
+      "why_listed": "Hem uluslararası havacılık projelerine (F-35/küresel OEM tecrübesi dahil) hem de yerli komuta kontrol sistemlerine kritik yazılım ve donanım üreten köklü ama çevik bir alt yüklenicidir. Aviyonik standartları ve gömülü C/C++ konusunda ciddi mühendislik pratiği kazandırır.",
+      "culture": "Uluslararası havacılık ve kalite standartlarını benimsemiş, mühendislik disiplini yüksek ve köklü kurumsal-teknokent dengesi.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "kocsavunma",
+      "name": "KoçSavunma",
+      "website": "https://www.kocsavunma.com.tr",
+      "city": "Ankara",
+      "location_detail": "Etimesgut, Ankara",
+      "category": "embedded-avionics",
+      "focus_areas": [
+        "Su Altı Akustik ve Sonar Sistemleri",
+        "Gerçek Zamanlı Sinyal İşleme (DSP)",
+        "Deniz Platformu Gömülü Elektroniği",
+        "C4ISR ve Platform Entegrasyonu"
+      ],
+      "tech_stack": [
+        "C",
+        "C++",
+        "FPGA",
+        "DSP",
+        "MATLAB",
+        "Embedded Linux"
+      ],
+      "why_listed": "Torpido karşı tedbir sistemlerinden dalgıç tespit sonarlarına kadar Türkiye'nin en özgün su altı akustik ve gömülü sinyal işleme ürünlerini geliştirir. DSP, akustik, FPGA ve gömülü C++ alanlarında somut proje üretmiş mühendisler için ana devlere harika bir alternatiftir.",
+      "culture": "Ürün odaklı, saha/deniz testlerinin yoğun olduğu, yüksek mühendislik özerkliği sunan Ar-Ge kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "icterra",
+      "name": "ICterra",
+      "website": "https://www.icterra.com",
+      "city": "Ankara",
+      "location_detail": "ODTÜ Teknokent, Çankaya (İstanbul ofisi: Teknopark İstanbul)",
+      "category": "embedded-avionics",
+      "focus_areas": [
+        "Gömülü Yazılım Mühendisliği",
+        "Aviyonik ve Emniyet Kritik Yazılımlar",
+        "Fonksiyonel Güvenlik (DO-178C / ISO 26262)",
+        "Haberleşme ve Bağlantılı Sistemler"
+      ],
+      "tech_stack": [
+        "C",
+        "C++",
+        "Embedded Linux",
+        "FreeRTOS",
+        "AUTOSAR",
+        "Python"
+      ],
+      "why_listed": "Hem Türk savunma sanayii hem de Avrupa (Almanya) otomotiv/havacılık ekosistemi için emniyet kritik gömülü yazılımlar geliştirir. Katı not ortalaması filtreleri yerine temiz C/C++ kodu, test güdümlü geliştirme ve gömülü sistem pratiğine önem verir.",
+      "culture": "Yatay hiyerarşili, uluslararası projelerde çalışma imkanı sunan modern ve esnek yazılım mühendisliği kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "savronik",
+      "name": "Savronik",
+      "website": "https://www.savronik.com.tr",
+      "city": "Ankara",
+      "location_detail": "Beysukent, Çankaya (Üretim Tesisi: Eskişehir OSB)",
+      "category": "embedded-avionics",
+      "focus_areas": [
+        "Aviyonik Sistemler",
+        "Gömülü Güç ve Kontrol Elektroniği",
+        "Komuta Kontrol ve Haberleşme",
+        "Simülasyon ve Test Sistemleri"
+      ],
+      "tech_stack": [
+        "C",
+        "C++",
+        "VHDL",
+        "RTOS",
+        "PCB / Altium",
+        "MIL-STD-1553"
+      ],
+      "why_listed": "Hava ve kara platformları için askeri standartlarda gömülü bilgisayarlar, aviyonik alt sistemler ve test düzenekleri tasarlar. Donanım-yazılım arayüzünde (firmware, sürücü, kart getirme) elini taşın altına koymayı seven mühendisler için geniş bir oyun alanı sunar.",
+      "culture": "Köklü mühendislik geleneğine sahip, donanım ve yazılım ekiplerinin iç içe çalıştığı üretim-Ar-Ge bütünleşik yapı.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "onur-yuksek-teknoloji",
+      "name": "Onur Yüksek Teknoloji",
+      "website": "https://www.onur.net",
+      "city": "Ankara",
+      "location_detail": "Mutlukent, Çankaya (Ar-Ge Merkezi)",
+      "category": "embedded-avionics",
+      "focus_areas": [
+        "Görev Kritik Ses ve Veri Haberleşme (VCS)",
+        "Askeri ve Sivil Havacılık CNS/ATM Sistemleri",
+        "Gömülü IP Ağ ve Kayıt Sistemleri",
+        "Mobil Hava Trafik Kontrol Kuleleri"
+      ],
+      "tech_stack": [
+        "C",
+        "C++",
+        "Embedded Linux",
+        "VoIP / SIP / ED-137",
+        "FPGA",
+        "Qt"
+      ],
+      "why_listed": "Hava kuvvetleri ve sivil havacılık için EUROCAE/NATO standartlarında görev kritik ses/veri haberleşme sistemleri geliştiren özgün bir teknoloji şirketidir. Gömülü Linux, düşük gecikmeli ağ programlama ve ses işleme konularında kendini kanıtlamış geliştiriciler için değerli bir adrestir.",
+      "culture": "Yerli ürün geliştirme odaklı, uluslararası havacılık standartlarını yakından takip eden teknik ağırlıklı Ar-Ge kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "altinay-savunma",
+      "name": "Altınay Savunma Teknolojileri",
+      "website": "https://www.altinaysavunma.com",
+      "city": "İstanbul",
+      "location_detail": "Teknopark İstanbul, Pendik & Tuzla/Kocaeli Yerleşkeleri",
+      "category": "embedded-avionics",
+      "focus_areas": [
+        "Hareket Kontrol ve Stabilizasyon Sistemleri",
+        "Gömülü Gerçek Zamanlı Kontrol Yazılımları",
+        "İnsansız Hava ve Kara Aracı Alt Sistemleri",
+        "Elektro-Mekanik Eyleyiciler"
+      ],
+      "tech_stack": [
+        "C",
+        "C++",
+        "MATLAB / Simulink",
+        "RTOS",
+        "CANopen / EtherCAT",
+        "STM32 / TI DSP"
+      ],
+      "why_listed": "Savunma platformlarının kritik hareket kontrol, eyleyici ve insansız sistem alt bileşenlerini tasarlayan hızlı büyüyen bir mühendislik şirketidir. Kontrol teorisi, motor sürücüleri, TEKNOFEST İHA/İKA takımları ve gömülü C geçmişi olan adaylara somut sorumluluk verir.",
+      "culture": "Mekatronik, yazılım ve donanımın sahada birleştiği, hızlı prototipleme ve ürünleştirme odaklı mühendislik kültürü.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "3e-eos",
+      "name": "3E EOS (3E Elektro Optik Sistemler)",
+      "website": "https://www.3eeos.com",
+      "city": "Ankara",
+      "location_detail": "Ahi Evran OSB, Sincan",
+      "category": "embedded-avionics",
+      "focus_areas": [
+        "Elektro-Optik ve Termal Görüş Sistemleri",
+        "Gece Görüş ve Lazer Mesafe Ölçerler",
+        "Gömülü Görüntü İşleme",
+        "Balistik Hesaplama Yazılımları"
+      ],
+      "tech_stack": [
+        "C",
+        "C++",
+        "FPGA",
+        "Embedded Linux",
+        "OpenCV",
+        "STM32 / ARM"
+      ],
+      "why_listed": "Termal kameralar, balistik nişangahlar ve taktik elektro-optik cihazları yüksek ihracat odağıyla sıfırdan ürünleştiren çevik bir savunma firmasıdır. Düşük güç tüketimli gömülü sistemler, FPGA görüntü işleme ve optoelektronik alanında hızlı etki yaratmak isteyenler için idealdir.",
+      "culture": "Hızlı karar alma mekanizmasına sahip, doğrudan ürüne ve saha performansına odaklanan çevik mühendislik ortamı.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "fotoniks",
+      "name": "Fotoniks",
+      "website": "https://www.fotoniks.com.tr",
+      "city": "Ankara",
+      "location_detail": "Ankara Üniversitesi Teknokent & Gölbaşı, Ankara",
+      "category": "embedded-avionics",
+      "focus_areas": [
+        "Elektro-Optik Keşif ve Gözetleme Sistemleri",
+        "Muharip-Er ve Platform Entegre Sistemler",
+        "Lazer ve Optik Haberleşme",
+        "Gömülü Elektronik ve Sensör Füzyonu"
+      ],
+      "tech_stack": [
+        "C",
+        "C++",
+        "FPGA",
+        "Embedded Linux",
+        "RTOS",
+        "PCB / Gömülü Donanım"
+      ],
+      "why_listed": "Askeri keşif, gözetleme ve elektro-optik sistemlerde özgün donanım ve gömülü yazılımlar geliştiren Teknokent tabanlı bir firmadır. Küçük ve çevik ekiplerde donanım tasarımı, gömülü yazılım ve sensör entegrasyonunu bir arada öğrenmek isteyen yeteneklere kapı açar.",
+      "culture": "Ar-Ge yoğun, multidisipliner (optik-elektronik-yazılım) çalışan ve bireysel inisiyatife değer veren Teknokent ortamı.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis"
+    }
+  ]
+}

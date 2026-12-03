@@ -1,0 +1,54 @@
+name: Veri Doğrulama ve Katalog Derleme
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  validate-and-build:
+    name: JSON Doğrulama ve Katalog Kontrolü
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Depoyu klonla
+        uses: actions/checkout@v4
+
+      - name: Python 3.11 kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Bağımlılıkları yükle (varsa)
+        run: |
+          if [ -f requirements.txt ]; then
+            python -m pip install --upgrade pip
+            pip install -r requirements.txt
+          fi
+
+      - name: Şirket verilerini doğrula
+        run: python scripts/validate_data.py
+
+      - name: Katalog çıktısını derle
+        run: python scripts/build_catalog.py
+
+      - name: docs/site/companies.json çıktısını doğrula
+        run: |
+          python -c "
+          import json
+          from pathlib import Path
+
+          catalog_path = Path('docs/site/companies.json')
+          assert catalog_path.exists(), 'docs/site/companies.json oluşturulamadı!'
+          assert catalog_path.stat().st_size > 0, 'docs/site/companies.json boş!'
+
+          data = json.loads(catalog_path.read_text(encoding='utf-8'))
+          assert isinstance(data, (list, dict)) and len(data) > 0, 'docs/site/companies.json geçerli veri içermiyor!'
+          print(f'Katalog başarıyla doğrulandı: {catalog_path} ({catalog_path.stat().st_size} bayt)')
+          "
