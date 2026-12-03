@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Teknik Mülakat Soru Bankası, Teknokentler ve Açık Kaynak Ekosistemi">
+  <defs>
+    <linearGradient id="bgWar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="60%" stop-color="#0e172a"/>
+      <stop offset="100%" stop-color="#13182e"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <pattern id="gridWar" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bgWar)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#gridWar)"/>
+  <rect x="2" y="2" width="1196" height="316" rx="16" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Left Oscilloscope / FPGA Silicon Motif -->
+  <g transform="translate(46, 48)">
+    <rect width="300" height="224" rx="14" fill="#09101d" stroke="#06b6d4" stroke-width="1.5"/>
+    <text x="18" y="28" fill="#22d3ee" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">SIGNAL &amp; TIMING LAB // CH1-CH2</text>
+    <line x1="18" y1="112" x2="282" y2="112" stroke="#1e293b" stroke-dasharray="4 4"/>
+    <path d="M 18 112 Q 44 52, 70 112 T 122 112 T 174 112 T 226 112 T 282 112" fill="none" stroke="url(#waveGrad)" stroke-width="3"/>
+    <path d="M 18 156 L 54 156 L 54 134 L 96 134 L 96 156 L 146 156 L 146 134 L 204 134 L 204 156 L 282 156" fill="none" stroke="#f59e0b" stroke-width="2" stroke-opacity="0.85"/>
+    <rect x="18" y="178" width="124" height="28" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="28" y="196" fill="#34d399" font-family="ui-monospace, monospace" font-size="11">CDC: 2-FF + FIFO</text>
+    <rect x="152" y="178" width="130" height="28" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="162" y="196" fill="#c4b5fd" font-family="ui-monospace, monospace" font-size="11">INT8: 11.8 ms</text>
+  </g>
+
+  <!-- Center Title & Track Cards -->
+  <g transform="translate(384, 50)">
+    <text x="0" y="18" fill="#8b5cf6" font-family="ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="2">MÜLAKAT SAVAŞ ODASI // EKOSİSTEM VE ARAÇLAR</text>
+    <text x="0" y="54" fill="#f8fafc" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="27" font-weight="800">27 Kıdemli Mülakat Sorusu, Teknokentler &amp; 51 Araç</text>
+    <rect x="0" y="70" width="210" height="3" rx="2" fill="url(#waveGrad)"/>
+
+    <g transform="translate(0, 96)">
+      <rect width="182" height="78" rx="10" fill="#0b1220" stroke="#10b981" stroke-width="1.3"/>
+      <text x="14" y="26" fill="#34d399" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700">C / C++ &amp; RTOS</text>
+      <text x="14" y="48" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">DMA, ISR, Lock-Free</text>
+      <text x="14" y="65" fill="#64748b" font-family="ui-monospace, monospace" font-size="11">8 Kıdemli Senaryo</text>
+    </g>
+
+    <g transform="translate(196, 96)">
+      <rect width="182" height="78" rx="10" fill="#0b1220" stroke="#06b6d4" stroke-width="1.3"/>
+      <text x="14" y="26" fill="#22d3ee" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700">Edge-AI &amp; ROS2</text>
+      <text x="14" y="48" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">TensorRT, DDS, EKF</text>
+      <text x="14" y="65" fill="#64748b" font-family="ui-monospace, monospace" font-size="11">6 Kıdemli Senaryo</text>
+    </g>
+
+    <g transform="translate(392, 96)">
+      <rect width="182" height="78" rx="10" fill="#0b1220" stroke="#f59e0b" stroke-width="1.3"/>
+      <text x="14" y="26" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700">RF, DSP &amp; FPGA</text>
+      <text x="14" y="48" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">IQ, CFAR, STA, CDC</text>
+      <text x="14" y="65" fill="#64748b" font-family="ui-monospace, monospace" font-size="11">7 Kıdemli Senaryo</text>
+    </g>
+
+    <g transform="translate(588, 96)">
+      <rect width="182" height="78" rx="10" fill="#0b1220" stroke="#8b5cf6" stroke-width="1.3"/>
+      <text x="14" y="26" fill="#c4b5fd" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700">Saha Mimarisi</text>
+      <text x="14" y="48" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">GNSS-Denied, DDIL</text>
+      <text x="14" y="65" fill="#64748b" font-family="ui-monospace, monospace" font-size="11">6 Kıdemli Senaryo</text>
+    </g>
+
+    <text x="0" y="210" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">10 Teknokent · 5 Savunma Kümelenmesi · TÜBİTAK 2209-B / BİGG · TEKNOFEST · 51 Açık Kaynak Araç</text>
+  </g>
+</svg>
