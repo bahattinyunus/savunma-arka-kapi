@@ -58,8 +58,10 @@
     remote: '',
     sort: 'default',
     selectedTechs: new Set(),
+    userSkillsInput: '',
     shortlist: loadShortlist(),
     onlyShortlist: false,
+    compareIds: [],
     activeModalCompanyId: null,
   };
 
@@ -70,6 +72,8 @@
     kpiTechs: document.getElementById('kpi-techs'),
     searchInput: document.getElementById('search-input'),
     searchClear: document.getElementById('search-clear'),
+    skillMatcherInput: document.getElementById('skill-matcher-input'),
+    skillMatcherClear: document.getElementById('skill-matcher-clear'),
     cityFilter: document.getElementById('city-filter'),
     remoteFilter: document.getElementById('remote-filter'),
     sortFilter: document.getElementById('sort-filter'),
@@ -107,6 +111,12 @@
     modalCopyOutreach: document.getElementById('modal-copy-outreach'),
     modalShortlistBtn: document.getElementById('modal-shortlist-btn'),
     modalVisitLink: document.getElementById('modal-visit-link'),
+    compareDock: document.getElementById('compare-dock'),
+    compareDockChips: document.getElementById('compare-dock-chips'),
+    compareOpenBtn: document.getElementById('compare-open-btn'),
+    compareClearBtn: document.getElementById('compare-clear-btn'),
+    compareModal: document.getElementById('compare-modal'),
+    compareTableWrap: document.getElementById('compare-table-wrap'),
   };
 
   function normalizeText(value) {
@@ -151,9 +161,14 @@
       const city = params.get('city');
       const remote = params.get('remote');
       const saved = params.get('saved');
+      const skills = params.get('skills');
       if (q) {
         state.query = q;
         dom.searchInput.value = q;
+      }
+      if (skills && dom.skillMatcherInput) {
+        state.userSkillsInput = skills;
+        dom.skillMatcherInput.value = skills;
       }
       if (cat && (cat === 'all' || state.categories.some((c) => c.id === cat))) {
         state.category = cat;
@@ -182,6 +197,7 @@
       if (state.city) params.set('city', state.city);
       if (state.remote) params.set('remote', state.remote);
       if (state.onlyShortlist) params.set('saved', '1');
+      if (state.userSkillsInput.trim()) params.set('skills', state.userSkillsInput.trim());
       const qs = params.toString();
       const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
       window.history.replaceState(null, '', nextUrl);
@@ -573,9 +589,120 @@
     dom.categoryTelemetry.hidden = false;
   }
 
+  function parseUserSkills() {
+    return state.userSkillsInput
+      .split(',')
+      .map((item) => item.trim())
+      .filter(Boolean);
+  }
+
+  function computeSkillMatch(company, userSkills) {
+    if (!userSkills.length) return { score: 0, matched: [] };
+    const stackBlob = normalizeText((company.tech_stack || []).join(' '));
+    const focusBlob = normalizeText((company.focus_areas || []).join(' '));
+    const whyBlob = normalizeText(company.why_listed || '');
+
+    let weighted = 0;
+    const matched = [];
+    userSkills.forEach((skill) => {
+      const norm = normalizeText(skill);
+      if (!norm) return;
+      if (stackBlob.includes(norm)) {
+        weighted += 1.0;
+        matched.push(skill);
+      } else if (focusBlob.includes(norm)) {
+        weighted += 0.85;
+        matched.push(skill);
+      } else if (whyBlob.includes(norm)) {
+        weighted += 0.65;
+        matched.push(skill);
+      }
+    });
+
+    if (weighted === 0) return { score: 0, matched: [] };
+    return {
+      score: Math.min(100, Math.round((weighted / userSkills.length) * 100)),
+      matched,
+    };
+  }
+
+  function toggleCompare(companyId) {
+    if (!companyId) return;
+    const idx = state.compareIds.indexOf(companyId);
+    if (idx !== -1) {
+      state.compareIds.splice(idx, 1);
+    } else if (state.compareIds.length < 3) {
+      state.compareIds.push(companyId);
+    } else {
+      state.compareIds.shift();
+      state.compareIds.push(companyId);
+    }
+    render();
+  }
+
+  function renderCompareDock() {
+    if (!dom.compareDock || !dom.compareDockChips || !dom.compareOpenBtn) return;
+    if (state.compareIds.length === 0) {
+      dom.compareDock.hidden = true;
+      return;
+    }
+
+    const selected = state.compareIds
+      .map((id) => state.companies.find((c) => c.id === id))
+      .filter(Boolean);
+
+    dom.compareDockChips.innerHTML = selected
+      .map(
+        (c) =>
+          `<span class="compare-chip"><span>${escapeHtml(c.name)}</span><button type="button" class="compare-chip__remove" data-remove-compare="${escapeHtml(c.id)}" aria-label="${escapeHtml(c.name)} çıkar">✕</button></span>`
+      )
+      .join('');
+
+    dom.compareOpenBtn.textContent = `⚖️ Karşılaştır (${selected.length}/3)`;
+    dom.compareOpenBtn.disabled = selected.length < 2;
+    dom.compareDock.hidden = false;
+  }
+
+  function openCompareModal() {
+    if (!dom.compareModal || !dom.compareTableWrap || state.compareIds.length < 2) return;
+    const selected = state.compareIds
+      .map((id) => state.companies.find((c) => c.id === id))
+      .filter(Boolean);
+    if (selected.length < 2) return;
+
+    const rows = [
+      ['Kategori', (c) => `${getCategoryEmoji(c.category)} ${escapeHtml(c.category_name || c.category)}`],
+      ['Konum', (c) => escapeHtml([c.city, c.location_detail].filter(Boolean).join(' · '))],
+      ['Ekip Ölçeği', (c) => escapeHtml(c.size || '—')],
+      ['Çalışma Modeli', (c) => escapeHtml(c.remote_policy || '—')],
+      ['Odak Alanları', (c) => (c.focus_areas || []).map((a) => `<span class="focus-pill">${escapeHtml(a)}</span>`).join(' ')],
+      ['Teknoloji Yığını', (c) => (c.tech_stack || []).map((t) => `<span class="stack-chip">${escapeHtml(t)}</span>`).join(' ')],
+      ['Neden Bu Listede?', (c) => escapeHtml(c.why_listed || '—')],
+      ['Kültür', (c) => escapeHtml(c.culture || '—')],
+      ['Web Sitesi', (c) => {
+        const u = safeUrl(c.website);
+        return u ? `<a class="footer__link" href="${escapeHtml(u)}" target="_blank" rel="noopener noreferrer">${escapeHtml(u)} ↗</a>` : '—';
+      }],
+    ];
+
+    const thead = `<thead><tr><th>Kriter</th>${selected.map((c) => `<th>${escapeHtml(c.name)}</th>`).join('')}</tr></thead>`;
+    const tbody = `<tbody>${rows.map(([label, fn]) => `<tr><th>${label}</th>${selected.map((c) => `<td>${fn(c)}</td>`).join('')}</tr>`).join('')}</tbody>`;
+    dom.compareTableWrap.innerHTML = `<table class="compare-table">${thead}${tbody}</table>`;
+
+    dom.compareModal.hidden = false;
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeCompareModal() {
+    if (!dom.compareModal || dom.compareModal.hidden) return;
+    dom.compareModal.hidden = true;
+    document.body.style.overflow = '';
+  }
+
   function hasActiveFilters() {
     return (
       state.query.trim().length > 0 ||
+      state.userSkillsInput.trim().length > 0 ||
       state.category !== 'all' ||
       state.city !== '' ||
       state.remote !== '' ||
@@ -590,48 +717,61 @@
       .split(/\s+/)
       .filter(Boolean);
 
-    const filtered = state.companies.filter((company) => {
-      if (state.onlyShortlist && !state.shortlist.has(company.id)) {
-        return false;
-      }
+    const userSkills = parseUserSkills();
+    const filtered = state.companies
+      .filter((company) => {
+        if (state.onlyShortlist && !state.shortlist.has(company.id)) {
+          return false;
+        }
 
-      if (state.category !== 'all' && company.category !== state.category) {
-        return false;
-      }
+        if (state.category !== 'all' && company.category !== state.category) {
+          return false;
+        }
 
-      if (state.city && (company.city || '').trim() !== state.city) {
-        return false;
-      }
+        if (state.city && (company.city || '').trim() !== state.city) {
+          return false;
+        }
 
-      if (state.remote && (company.remote_policy || '').trim() !== state.remote) {
-        return false;
-      }
+        if (state.remote && (company.remote_policy || '').trim() !== state.remote) {
+          return false;
+        }
 
-      if (state.selectedTechs.size > 0) {
-        const companyTechs = new Set(
-          (Array.isArray(company.tech_stack) ? company.tech_stack : []).map((t) =>
-            normalizeText(t)
-          )
-        );
-        for (const tech of state.selectedTechs) {
-          if (!companyTechs.has(normalizeText(tech))) {
-            return false;
+        if (state.selectedTechs.size > 0) {
+          const companyTechs = new Set(
+            (Array.isArray(company.tech_stack) ? company.tech_stack : []).map((t) =>
+              normalizeText(t)
+            )
+          );
+          for (const tech of state.selectedTechs) {
+            if (!companyTechs.has(normalizeText(tech))) {
+              return false;
+            }
           }
         }
-      }
 
-      if (queryTokens.length > 0) {
-        for (const token of queryTokens) {
-          if (!company._searchIndex.includes(token)) {
-            return false;
+        if (queryTokens.length > 0) {
+          for (const token of queryTokens) {
+            if (!company._searchIndex.includes(token)) {
+              return false;
+            }
           }
         }
-      }
 
-      return true;
-    });
+        return true;
+      })
+      .map((company) => ({
+        ...company,
+        _match: computeSkillMatch(company, userSkills),
+      }));
 
-    if (state.sort === 'name-asc') {
+    if (state.sort === 'match-desc' || (state.sort === 'default' && userSkills.length > 0)) {
+      filtered.sort(
+        (a, b) =>
+          b._match.score - a._match.score ||
+          b._match.matched.length - a._match.matched.length ||
+          (a.name || '').localeCompare(b.name || '', 'tr-TR')
+      );
+    } else if (state.sort === 'name-asc') {
       filtered.sort((a, b) => (a.name || '').localeCompare(b.name || '', 'tr-TR'));
     } else if (state.sort === 'name-desc') {
       filtered.sort((a, b) => (b.name || '').localeCompare(a.name || '', 'tr-TR'));
@@ -658,12 +798,21 @@
     const focusAreas = Array.isArray(company.focus_areas) ? company.focus_areas.filter(Boolean) : [];
     const techStack = Array.isArray(company.tech_stack) ? company.tech_stack.filter(Boolean) : [];
     const isSaved = state.shortlist.has(company.id);
+    const isComparing = state.compareIds.includes(company.id);
+    const matchScore = company._match ? company._match.score : 0;
+    const matchedSkills = company._match ? company._match.matched : [];
 
     const visitHtml = website
       ? `<a class="card__visit" href="${escapeHtml(website)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(company.name)} web sitesini aç">Web Sitesi <span aria-hidden="true">↗</span></a>`
       : '';
 
+    const matchBadgeHtml =
+      matchScore > 0
+        ? `<span class="match-badge${matchScore >= 70 ? ' match-badge--high' : ''}" title="Eşleşen yetenekler: ${escapeHtml(matchedSkills.join(', '))}">🎯 %${matchScore} Eşleşme</span>`
+        : '';
+
     const badgesHtml = [
+      matchBadgeHtml,
       locationText ? `<span class="meta-badge" title="Konum">📍 ${escapeHtml(locationText)}</span>` : '',
       company.size ? `<span class="meta-badge" title="Ekip Ölçeği">👥 ${escapeHtml(company.size)}</span>` : '',
       company.remote_policy
@@ -739,6 +888,9 @@
         <button type="button" class="card__action-btn${isSaved ? ' is-saved' : ''}" data-toggle-shortlist="${escapeHtml(company.id)}">
           ${isSaved ? '★ Hedefte' : '☆ Hedefle'}
         </button>
+        <button type="button" class="card__action-btn${isComparing ? ' is-comparing' : ''}" data-toggle-compare="${escapeHtml(company.id)}">
+          ${isComparing ? '✓ Karşılaştırmada' : '⚖️ Karşılaştır'}
+        </button>
         <button type="button" class="card__action-btn" data-open-modal="${escapeHtml(company.id)}">
           ⚡ Arka Kapı Mesajı
         </button>
@@ -753,6 +905,9 @@
     const total = state.companies.length;
 
     dom.searchClear.hidden = state.query.length === 0;
+    if (dom.skillMatcherClear) {
+      dom.skillMatcherClear.hidden = state.userSkillsInput.length === 0;
+    }
     dom.resetFiltersBtn.hidden = !hasActiveFilters();
 
     if (dom.shortlistCount) {
@@ -785,6 +940,7 @@
     renderCategoryPills();
     renderTechChips();
     renderTelemetry(filtered);
+    renderCompareDock();
     syncUrlFromState();
 
     if (filtered.length === 0) {
@@ -808,6 +964,7 @@
 
   function resetFilters() {
     state.query = '';
+    state.userSkillsInput = '';
     state.category = 'all';
     state.city = '';
     state.remote = '';
@@ -816,6 +973,7 @@
     state.selectedTechs.clear();
 
     dom.searchInput.value = '';
+    if (dom.skillMatcherInput) dom.skillMatcherInput.value = '';
     dom.cityFilter.value = '';
     dom.remoteFilter.value = '';
     dom.sortFilter.value = 'default';
@@ -910,6 +1068,24 @@
       render();
     });
 
+    if (dom.skillMatcherInput) {
+      dom.skillMatcherInput.addEventListener('input', (event) => {
+        state.userSkillsInput = event.target.value;
+        render();
+      });
+    }
+
+    if (dom.skillMatcherClear) {
+      dom.skillMatcherClear.addEventListener('click', () => {
+        state.userSkillsInput = '';
+        if (dom.skillMatcherInput) {
+          dom.skillMatcherInput.value = '';
+          dom.skillMatcherInput.focus();
+        }
+        render();
+      });
+    }
+
     dom.cityFilter.addEventListener('change', (event) => {
       state.city = event.target.value;
       render();
@@ -963,6 +1139,12 @@
         return;
       }
 
+      const compareBtn = event.target.closest('button[data-toggle-compare]');
+      if (compareBtn) {
+        toggleCompare(compareBtn.dataset.toggleCompare);
+        return;
+      }
+
       const modalBtn = event.target.closest('button[data-open-modal]');
       if (modalBtn) {
         openCompanyModal(modalBtn.dataset.openModal);
@@ -991,6 +1173,32 @@
       dom.modal.addEventListener('click', (event) => {
         if (event.target.closest('[data-modal-close]')) {
           closeCompanyModal();
+        }
+      });
+    }
+
+    if (dom.compareDockChips) {
+      dom.compareDockChips.addEventListener('click', (event) => {
+        const rmBtn = event.target.closest('button[data-remove-compare]');
+        if (rmBtn) toggleCompare(rmBtn.dataset.removeCompare);
+      });
+    }
+
+    if (dom.compareOpenBtn) {
+      dom.compareOpenBtn.addEventListener('click', openCompareModal);
+    }
+
+    if (dom.compareClearBtn) {
+      dom.compareClearBtn.addEventListener('click', () => {
+        state.compareIds = [];
+        render();
+      });
+    }
+
+    if (dom.compareModal) {
+      dom.compareModal.addEventListener('click', (event) => {
+        if (event.target.closest('[data-compare-close]')) {
+          closeCompareModal();
         }
       });
     }
@@ -1032,6 +1240,11 @@
     });
 
     document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && dom.compareModal && !dom.compareModal.hidden) {
+        closeCompareModal();
+        return;
+      }
+
       if (event.key === 'Escape' && dom.modal && !dom.modal.hidden) {
         closeCompanyModal();
         return;

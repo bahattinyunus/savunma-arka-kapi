@@ -26,6 +26,7 @@ if str(SCRIPTS_DIR) not in sys.path:
 
 import build_catalog  # noqa: E402
 import export_csv  # noqa: E402
+import stats  # noqa: E402
 import validate_data  # noqa: E402
 
 EXPECTED_CSV_COLUMNS = (
@@ -343,6 +344,40 @@ class TestNegativeValidation(unittest.TestCase):
                     self.assertEqual(code, 1)
                     self.assertIn("geçerli bir http:// veya https:// URL'si olmalıdır", output)
 
+    def test_rejects_duplicate_domain_across_files(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            comp_a = make_valid_company(
+                company_id="sirket-alfa",
+                name="Şirket Alfa",
+                category="ai-autonomy",
+                website="https://example.com",
+            )
+            comp_b = make_valid_company(
+                company_id="sirket-beta",
+                name="Şirket Beta",
+                category="ew-rf-comms",
+                website="https://www.example.com/kariyer",
+            )
+            write_temp_repo(
+                root,
+                {
+                    "ai-autonomy.json": {
+                        "category_id": "ai-autonomy",
+                        "category_name": "Yapay Zeka ve Otonomi",
+                        "companies": [comp_a],
+                    },
+                    "ew-rf-comms.json": {
+                        "category_id": "ew-rf-comms",
+                        "category_name": "Elektronik Harp ve RF",
+                        "companies": [comp_b],
+                    },
+                },
+            )
+            code, output = run_validate_silent(root)
+            self.assertEqual(code, 1)
+            self.assertIn("Yinelenen şirket alan adı 'example.com'", output)
+
 
 class TestCatalogAndCsvBuilders(unittest.TestCase):
     """Katalog derleyici (Türkçe sıralama) ve CSV dışa aktarım (UTF-8-BOM) testleri."""
@@ -511,6 +546,98 @@ class TestCatalogAndCsvBuilders(unittest.TestCase):
                 row["culture"],
                 "Güçlü mühendislik kültürü, şeffaf iletişim ve sürekli öğrenme.",
             )
+
+
+class TestStatsAndCli(unittest.TestCase):
+    """İstatistik üreteci ve terminal radarı (radar_cli.py) testleri."""
+
+    def test_stats_build_generates_markdown_report(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            companies = [
+                make_valid_company(
+                    company_id="alfa-ai",
+                    name="Alfa AI",
+                    city="Ankara",
+                    tech_stack=["C++", "ROS2", "TensorRT"],
+                    website="https://alfa.example.com",
+                ),
+                make_valid_company(
+                    company_id="beta-ai",
+                    name="Beta AI",
+                    city="İstanbul",
+                    tech_stack=["C++", "Python", "CUDA"],
+                    website="https://beta.example.com",
+                ),
+            ]
+            write_temp_repo(
+                root,
+                {
+                    "ai-autonomy.json": {
+                        "category_id": "ai-autonomy",
+                        "category_name": "Yapay Zeka ve Otonomi",
+                        "companies": companies,
+                    }
+                },
+            )
+
+            buf = io.StringIO()
+            with contextlib.redirect_stdout(buf):
+                out_path = stats.build_stats(root)
+            self.assertTrue(out_path.is_file())
+            content = out_path.read_text(encoding="utf-8")
+            self.assertIn("Toplam Doğrulanmış Şirket", content)
+            self.assertIn("| **2** |", content)
+            self.assertIn("`C++`", content)
+
+    def test_radar_cli_subcommands(self) -> None:
+        cli_path = SCRIPTS_DIR / "radar_cli.py"
+
+        res_search = subprocess.run(
+            [sys.executable, str(cli_path), "search", "--city", "Ankara", "--json"],
+            cwd=REPO_ROOT,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            check=False,
+        )
+        self.assertEqual(res_search.returncode, 0, msg=res_search.stderr)
+        parsed = json.loads(res_search.stdout)
+        self.assertGreater(len(parsed), 10)
+        self.assertTrue(all(item["city"] == "Ankara" for item in parsed))
+
+        res_match = subprocess.run(
+            [sys.executable, str(cli_path), "match", "--skills", "C++,ROS2", "--top", "5"],
+            cwd=REPO_ROOT,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            check=False,
+        )
+        self.assertEqual(res_match.returncode, 0, msg=res_match.stderr)
+        self.assertIn("Beceri Eşleştirme Sonuçları", res_match.stdout)
+
+        res_outreach = subprocess.run(
+            [sys.executable, str(cli_path), "outreach", "kuartis"],
+            cwd=REPO_ROOT,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            check=False,
+        )
+        self.assertEqual(res_outreach.returncode, 0, msg=res_outreach.stderr)
+        self.assertIn("Kuartis", res_outreach.stdout)
+
+        res_random = subprocess.run(
+            [sys.executable, str(cli_path), "random"],
+            cwd=REPO_ROOT,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            check=False,
+        )
+        self.assertEqual(res_random.returncode, 0, msg=res_random.stderr)
+        self.assertIn("Günün Savunma Arka Kapı Hedefi", res_random.stdout)
 
 
 if __name__ == "__main__":

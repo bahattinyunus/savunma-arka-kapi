@@ -76,15 +76,21 @@ Veritabanı **6 ana teknik kulvarda 90 benzersiz, doğrulanmış şirket** içer
 [`docs/site/`](docs/site/) klasöründe dış bağımlılığı olmayan, **GitHub Pages** uyumlu karanlık tema bir **İnteraktif Şirket Radarı** yer alır:
 
 - **90 şirket** içinde anlık Türkçe arama (şirket adı, şehir, teknokent, odak alanı, teknoloji yığını) ve **canlı kategori telemetri çubuğu**
-- **6 kategori**, şehir, çalışma modeli (Ofis / Hibrit), çoklu teknoloji etiketi (`C++`, `ROS2`, `FPGA`, `CUDA`, `SDR`, `ANSYS` vb.) ve **paylaşılabilir URL filtreleri** (`?cat=...&city=...`)
-- **🎯 Hedef Listem** (`localStorage` ile favori şirketlerini kaydet) + **📋 Markdown Kopyala** (tek tıkla başvuru takip tablosu) + **⚡ Kişiselleştirilmiş Arka Kapı Mesaj Taslağı** modalı
-- **📥 CSV İndir** ile mevcut filtreli sonuçları doğrudan Excel uyumlu (UTF-8 BOM) CSV olarak dışa aktarma
+- **🎯 Beceri Eşleştirici:** Kendi yeteneklerini (`C++, ROS2, TensorRT, FPGA, STM32`) girerek şirketlerle yüzdelik (`%`) uyum skorunu gör
+- **⚖️ Yan Yana Karşılaştırma:** En fazla 3 şirketi seçip odak alanları, teknoloji yığını ve çalışma kültürünü tek tabloda kıyasla
+- **6 kategori**, şehir, çalışma modeli (Ofis / Hibrit), çoklu teknoloji etiketi ve **paylaşılabilir URL filtreleri** (`?cat=...&city=...&skills=...`)
+- **🎯 Hedef Listem** (`localStorage`) + **📋 Markdown Kopyala** + **⚡ Kişiselleştirilmiş Arka Kapı Mesaj Taslağı** + **📥 Excel CSV İndir**
 
-Yerel olarak önizlemek için:
+Yerel web radarı veya terminal radarı için:
 
 ```bash
+# Web radarı (http://localhost:8000)
 python -m http.server 8000 --directory docs/site
-# Tarayıcıda aç: http://localhost:8000
+
+# 💻 Terminal Radarı (tarayıcı açmadan arama, beceri eşleştirme, soğuk mesaj)
+python scripts/radar_cli.py search --city Ankara --tech ROS2
+python scripts/radar_cli.py match --skills "C++,ROS2,CUDA" --top 5
+python scripts/radar_cli.py outreach kuartis
 ```
 
 > **GitHub Pages ile otomatik yayın:** [`.github/workflows/pages.yml`](.github/workflows/pages.yml) iş akışı, `data/`, `docs/site/` veya `scripts/` güncellendiğinde `docs/site` içeriğini **GitHub Pages** üzerine otomatik dağıtır.
@@ -148,9 +154,10 @@ savunma-arka-kapi/
 │   ├── validate_data.py        # Sıfır bağımlılıklı şema, ID, ad ve alan adı doğrulayıcı
 │   ├── build_catalog.py        # Birleşik JSON, Markdown ve CSV katalog derleyici
 │   ├── export_csv.py           # Excel uyumlu UTF-8 BOM CSV dışa aktarıcı
-│   └── stats.py                # Ekosistem istatistik raporu üreteci
+│   ├── stats.py                # Ekosistem istatistik raporu üreteci
+│   └── radar_cli.py            # Terminal radarı (search, match, outreach, random)
 ├── tests/
-│   └── test_pipeline.py        # Veri ve derleme hattı için stdlib unittest paketi
+│   └── test_pipeline.py        # Veri, CLI ve derleme hattı için stdlib unittest paketi
 ├── .github/                    # Issue/PR şablonları, CI doğrulama ve Pages workflow'ları
 ├── CONTRIBUTING.md             # Katkı sağlama rehberi
 ├── CODE_OF_CONDUCT.md          # Topluluk kuralları ve OPSEC ilkeleri

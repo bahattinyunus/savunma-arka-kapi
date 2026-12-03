@@ -1,7 +1,7 @@
 # 📊 Savunma Arka Kapı — Ekosistem İstatistikleri
 
 > Bu rapor [`scripts/stats.py`](../scripts/stats.py) tarafından [`data/companies/`](../data/companies/) verilerinden otomatik üretilmiştir.
-> Son güncelleme: `2026-12-03 12:14 UTC`
+> Son güncelleme: `2026-12-03 12:22 UTC`
 
 ## 🧭 Genel Özet
 

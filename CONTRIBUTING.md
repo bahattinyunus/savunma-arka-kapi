@@ -47,24 +47,28 @@ git checkout -b sirket/<sirket-adi>
 - Mevcut kayıtların şemasını (alan adları, veri tipleri, etiket formatı) birebir takip ederek yeni şirketi ekleyin.
 - Türkçe karakterlerin düzgün kodlandığından (UTF-8) ve geçerli JSON sözdizimi kullandığınızdan emin olun.
 
-### 3. Doğrulama ve Katalog Oluşturma Betiklerini Çalıştırın
+### 3. Doğrulama, Katalog ve İstatistik Betiklerini Çalıştırın
 
-PR göndermeden önce verilerin şemaya uygun olduğunu doğrulamak ve katalog çıktılarını güncellemek için aşağıdaki iki komutu çalıştırın:
+PR göndermeden önce verilerin şemaya uygun olduğunu doğrulamak, katalog/CSV/istatistik çıktılarını güncellemek ve birim testlerini çalıştırmak için aşağıdaki komutları çalıştırın:
 
 ```bash
 python scripts/validate_data.py
 python scripts/build_catalog.py
+python scripts/stats.py
+python -m unittest discover -s tests -v
 ```
 
-- `validate_data.py`: Tüm JSON dosyalarını şema, zorunlu alanlar, URL biçimi ve tekrar eden kayıtlar açısından kontrol eder.
-- `build_catalog.py`: Web arayüzü ve statik katalog için `docs/site/companies.json` (ve varsa diğer üretilen çıktıları) derler.
+- `validate_data.py`: Tüm 6 kategori JSON dosyasını (`ai-autonomy`, `ew-rf-comms`, `embedded-avionics`, `naval-space-aerospace`, `robotics-mechatronics-power`, `cyber-simulation-software`) şema, URL ve benzersiz ID/ad/alan adı kurallarına göre kontrol eder.
+- `build_catalog.py`: Web arayüzü ve dokümantasyon için `docs/site/companies.json`, `docs/site/companies.csv` ve `docs/tum-sirketler.md` dosyalarını derler.
+- `stats.py`: `docs/istatistikler.md` ekosistem analiz raporunu günceller.
+- `tests/test_pipeline.py`: Tüm veri ve derleme hattı için birim testlerini çalıştırır.
 
-> **Not:** Python 3.11+ kullanmanız önerilir. Her iki betik de hatasız (`exit code 0`) tamamlanmalıdır.
+> **Not:** Python 3.10+ kullanmanız önerilir. Tüm komutlar harici paket gerektirmeden hatasız (`exit code 0`) tamamlanmalıdır.
 
 ### 4. Değişiklikleri Commit Edin ve PR Açın
 
 ```bash
-git add data/companies/ docs/site/companies.json
+git add data/companies/ docs/site/companies.json docs/site/companies.csv docs/tum-sirketler.md docs/istatistikler.md
 git commit -m "feat: <Şirket Adı> eklendi"
 git push origin sirket/<sirket-adi>
 ```

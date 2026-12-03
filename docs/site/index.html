@@ -171,11 +171,36 @@
             <span class="select-field__label">Sıralama</span>
             <select id="sort-filter" class="select-field__control">
               <option value="default">Varsayılan</option>
+              <option value="match-desc">Beceri Eşleşmesi (Yüksek → Düşük)</option>
               <option value="name-asc">İsim (A → Z)</option>
               <option value="name-desc">İsim (Z → A)</option>
               <option value="city-asc">Şehir (A → Z)</option>
             </select>
           </label>
+        </div>
+      </div>
+
+      <div class="skill-matcher">
+        <label class="skill-matcher__label" for="skill-matcher-input">
+          🎯 Beceri Eşleştirici
+        </label>
+        <div class="skill-matcher__field">
+          <input
+            id="skill-matcher-input"
+            class="skill-matcher__input"
+            type="text"
+            placeholder="Kendi yeteneklerini yaz: C++, ROS2, TensorRT, FPGA, STM32..."
+            autocomplete="off"
+            spellcheck="false"
+          />
+          <button
+            id="skill-matcher-clear"
+            class="btn btn--subtle btn--sm"
+            type="button"
+            hidden
+          >
+            Temizle
+          </button>
         </div>
       </div>
 
@@ -358,6 +383,37 @@
       <div class="modal__footer">
         <button id="modal-shortlist-btn" class="btn btn--shortlist" type="button">☆ Hedefle</button>
         <a id="modal-visit-link" class="btn btn--primary" href="#" target="_blank" rel="noopener noreferrer">Web Sitesi ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="compare-dock" class="compare-dock" aria-live="polite" hidden>
+    <div class="container compare-dock__inner">
+      <div class="compare-dock__info">
+        <span class="compare-dock__title">⚖️ Karşılaştırma Listesi</span>
+        <div id="compare-dock-chips" class="compare-dock__chips"></div>
+      </div>
+      <div class="compare-dock__actions">
+        <button id="compare-open-btn" class="btn btn--primary btn--sm" type="button" disabled>
+          ⚖️ Karşılaştır (0/3)
+        </button>
+        <button id="compare-clear-btn" class="btn btn--subtle btn--sm" type="button">Temizle</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="compare-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="compare-modal-title" hidden>
+    <div class="modal__backdrop" data-compare-close></div>
+    <div class="modal__dialog modal__dialog--wide">
+      <div class="modal__header">
+        <div>
+          <span class="card__category">⚖️ YAN YANA KARŞILAŞTIRMA</span>
+          <h2 id="compare-modal-title" class="modal__title">Şirket Karşılaştırma Tablosu</h2>
+        </div>
+        <button id="compare-close-btn" class="modal__close" type="button" aria-label="Karşılaştırma penceresini kapat" data-compare-close>✕</button>
+      </div>
+      <div class="modal__body">
+        <div id="compare-table-wrap" class="compare-table-wrap"></div>
       </div>
     </div>
   </div>

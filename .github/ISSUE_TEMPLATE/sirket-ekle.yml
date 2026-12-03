@@ -36,10 +36,10 @@ body:
       options:
         - Yapay Zeka, Uç Bilişim (Edge-AI) ve Otonomi
         - Elektronik Harp, Haberleşme ve RF
-        - Gömülü Sistemler ve Aviyonik Yazılım
-        - İnsansız Sistemler ve Robotik (İHA / İDA / İKA)
-        - Siber Güvenlik, Simülasyon ve Komuta Kontrol (C4ISR)
-        - Optik, Sensör, Mekanik ve Güç Sistemleri
+        - Gömülü Sistemler, Aviyonik ve FPGA
+        - Deniz, Uzay ve Havacılık Sistemleri
+        - Robotik, Mekatronik, Malzeme ve Güç Sistemleri
+        - Siber Güvenlik, Simülasyon ve Kritik Yazılım
         - Diğer
     validations:
       required: true

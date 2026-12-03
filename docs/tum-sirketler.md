@@ -141,4 +141,4 @@ Toplam **90** şirket, **6** kategori altında listelenmektedir.
 
 ---
 
-_Son derleme (UTC): `2026-12-03T12:14:34Z`_
+_Son derleme (UTC): `2026-12-03T12:22:11Z`_
