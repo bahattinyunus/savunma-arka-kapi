@@ -50,6 +50,6 @@ jobs:
           data = json.loads(json_path.read_text(encoding='utf-8'))
           with csv_path.open('r', encoding='utf-8-sig', newline='') as fh:
               rows = list(csv.DictReader(fh))
-          assert data['total_companies'] == len(rows) and len(rows) >= 90
+          assert data['total_companies'] == len(rows) and len(rows) >= 120
           print(f'Doğrulandı: {len(rows)} şirket (JSON + CSV)')
           "

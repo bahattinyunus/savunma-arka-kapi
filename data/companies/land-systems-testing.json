@@ -1,0 +1,411 @@
+{
+  "category_id": "land-systems-testing",
+  "category_name": "Kara Sistemleri, Platform Elektroniği ve Test",
+  "companies": [
+    {
+      "id": "fnss-savunma",
+      "name": "FNSS Savunma Sistemleri",
+      "website": "https://www.fnss.com.tr",
+      "city": "Ankara",
+      "location_detail": "Oğulbey, Gölbaşı / Ankara (Merkez & Üretim Yerleşkesi)",
+      "category": "land-systems-testing",
+      "focus_areas": [
+        "Paletli ve Tekerlekli Zırhlı Araçlar",
+        "Vetronik ve Araç Elektroniği",
+        "Hibrit Elektrikli Tahrik Sistemleri",
+        "Amfibi ve İstihkam Araçları",
+        "İnsansız Kara Araçları"
+      ],
+      "tech_stack": [
+        "C/C++",
+        "CAN-FD / J1939",
+        "MATLAB/Simulink",
+        "CATIA / Siemens NX",
+        "ANSYS / LS-DYNA",
+        "MIL-STD-810 / STANAG 4569"
+      ],
+      "why_listed": "PARS, KAPLAN ve ZAHA gibi özgün kara ve amfibi zırhlı platformlarının yanında hibrit güç grupları, insanlı/insansız kuleler ve Gölge Süvari gibi insansız kara araçlarını uçtan uca tasarlayıp kalifiye ediyor. Vetronik, şasi/süspansiyon dinamiği, hibrit tahrik ve araç entegrasyonu alanında doğrudan test pisti deneyimi sunan lider bir mühendislik üssü.",
+      "culture": "Gölbaşı yerleşkesinde tasarım ofisleri ile kendi dinamik/amfibi test pistlerini bir arada barındıran, sistem mühendisliği disiplini yüksek kurumsal Ar-Ge kültürü.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "otokar-savunma",
+      "name": "Otokar Savunma",
+      "website": "https://defense.otokar.com.tr",
+      "city": "Sakarya",
+      "location_detail": "Arifiye, Sakarya (Ar-Ge ve Üretim Tesisleri)",
+      "category": "land-systems-testing",
+      "focus_areas": [
+        "Tekerlekli ve Paletli Zırhlı Platformlar",
+        "Elektrikli Zırhlı Araçlar (AKREP IIe)",
+        "Vetronik Mimari ve Görev Bilgisayarı",
+        "Silah Kulesi Entegrasyonu",
+        "Balistik ve Mayın Koruma Testleri"
+      ],
+      "tech_stack": [
+        "C/C++",
+        "CAN Bus / J1939",
+        "MATLAB/Simulink",
+        "CATIA",
+        "ANSYS / Adams",
+        "LabVIEW"
+      ],
+      "why_listed": "COBRA II, ARMA ve TULPAR aileleriyle 40'tan fazla ülkeye ihracat yaparken, Türkiye'nin ilk elektrikli zırhlı aracı AKREP IIe ve modüler vetronik mimarisiyle kara araçları elektroniğinde sınırları zorluyor. Arifiye'deki Ar-Ge ve kalifikasyon laboratuvarları, araç elektroniği, yüksek voltajlı tahrik ve çoklu cisim dinamiği mühendisleri için benzersiz bir uygulama alanı sağlıyor.",
+      "culture": "Köklü otomotiv seri üretim kasını askeri araç mühendisliği ve küresel ihracat çevikliğiyle birleştiren, saha ve test odaklı büyük ölçekli Ar-Ge ortamı.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "nurol-makina",
+      "name": "Nurol Makina",
+      "website": "https://www.nurolmakina.com.tr",
+      "city": "Ankara",
+      "location_detail": "ASO 1. OSB, Sincan / Ankara",
+      "category": "land-systems-testing",
+      "focus_areas": [
+        "Taktik Tekerlekli Zırhlı Araçlar",
+        "V-Gövde Mayın ve Balistik Mühendisliği",
+        "Platform Elektroniği ve Vetronik",
+        "Araç Dinamiği ve Şasi Tasarımı",
+        "Görev Ekipmanı Entegrasyonu"
+      ],
+      "tech_stack": [
+        "CATIA / SolidWorks",
+        "LS-DYNA",
+        "ANSYS",
+        "CAN Bus / J1939",
+        "MATLAB/Simulink",
+        "STANAG 4569"
+      ],
+      "why_listed": "Ejder Yalçın ve Yörük 4x4 (NMS) platformlarıyla NATO ve uluslararası pazarlarda kendini kanıtlamış taktik tekerlekli zırhlı araçlar geliştiriyor. Yüksek mobilite, bağımsız süspansiyon kinematiği, patlama simülasyonu ve araç içi elektronik entegrasyonu alanlarında hızlı ürün döngüsüne sahip bir adres.",
+      "culture": "Sincan OSB'deki tesislerinde tasarım, prototipleme ve seri üretimi sıkı şekilde bağlayan, çevik karar alabilen ve ihracat temposu yüksek mühendislik kültürü.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "bmc-power",
+      "name": "BMC Power",
+      "website": "https://www.bmcpower.com.tr",
+      "city": "İstanbul",
+      "location_detail": "Teknopark İstanbul, Pendik (Ar-Ge) & Arifiye, Sakarya (Test) & Kahramankazan, Ankara",
+      "category": "land-systems-testing",
+      "focus_areas": [
+        "Yüksek Güçlü Askeri Dizel Motorlar",
+        "Çapraz Tahrikli Transmisyon Sistemleri",
+        "Motor Kontrol Ünitesi (ECU) ve Kalibrasyon",
+        "Güç Grubu Test ve Dinamometre Merkezleri",
+        "Termodinamik ve Akış Analizi"
+      ],
+      "tech_stack": [
+        "C/C++ (ECU / Gömülü)",
+        "MATLAB/Simulink",
+        "GT-POWER / AVL",
+        "ANSYS CFD / FEA",
+        "CAN / J1939",
+        "INCA / HIL Test"
+      ],
+      "why_listed": "ALTAY ana muharebe tankı için 1500 beygirlik BATU başta olmak üzere UTKU (1000 BG), AZRA (600 BG) ve TUNA (400 BG) askeri güç gruplarını sıfırdan tasarlayıp dinamometre ve araç üstü testlerle doğruluyor. Türkiye'de ağır sınıf içten yanmalı motor tasarımı, ECU yazılımı, transmisyon ve güç grubu kalibrasyonu üzerine çalışılabilecek en kritik merkezlerden biri.",
+      "culture": "Teknopark İstanbul'daki Ar-Ge ekiplerini Sakarya ve Ankara'daki dev motor test hücreleriyle doğrudan buluşturan, derin uzmanlık ve sabır gerektiren stratejik mühendislik kültürü.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "katmerciler-savunma",
+      "name": "Katmerciler",
+      "website": "https://katmerciler.com.tr",
+      "city": "İzmir",
+      "location_detail": "AOSB Çiğli, İzmir (Merkez & Üretim) & Çukurambar, Ankara (Savunma Bölge Müd.)",
+      "category": "land-systems-testing",
+      "focus_areas": [
+        "Taktik Tekerlekli Zırhlı Araçlar (HIZIR / EREN)",
+        "İnsansız Kara Araçları (UKAP)",
+        "Zırhlı İş Makineleri ve KBRN Araçları",
+        "Hidrolik ve Araç Üstü Ekipman",
+        "Teleskopik ve Özel Amaçlı Platformlar"
+      ],
+      "tech_stack": [
+        "SolidWorks / CATIA",
+        "ANSYS",
+        "CAN Bus / PLC",
+        "C/C++",
+        "Hidrolik / Pnömatik",
+        "STANAG 4569"
+      ],
+      "why_listed": "HIZIR 4x4, EREN ve uzaktan kumandalı insansız kara aracı UKAP gibi kara platformlarının yanı sıra zırhlı iş makineleri ve özel güvenlik araçları geliştirip ihraç ediyor. İzmir AOSB'de savunma kara araçları şasi, zırh entegrasyonu, hidrolik ve elektro-mekanik alt sistemlerde çalışmak isteyen mühendisler için güçlü bir bölgesel merkez.",
+      "culture": "Araç üstü ekipman tecrübesini savunma sanayi standartlarıyla birleştiren, İzmir üretim üssü ile Ankara savunma yapılanmasını koordine eden pratik sanayi kültürü.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "koluman-otomotiv",
+      "name": "Koluman Otomotiv Endüstri (Koluman Tech)",
+      "website": "https://www.kolumantech.com",
+      "city": "Mersin",
+      "location_detail": "Tarsus, Mersin (Üretim & Mühendislik) & Ankara (Ar-Ge Ofisi)",
+      "category": "land-systems-testing",
+      "focus_areas": [
+        "8x8 Zırhlı Taktik Lojistik Araçlar (DERMAN)",
+        "Askeri Treyler ve DROPS Taşıyıcılar",
+        "Ağır Şasi ve Süspansiyon Entegrasyonu",
+        "Hidrolik Yükleme ve Kanca Sistemleri",
+        "Balistik Kabin Tasarımı"
+      ],
+      "tech_stack": [
+        "Siemens NX / SolidWorks",
+        "ANSYS",
+        "CAN Bus / J1939",
+        "Hidrolik / Elektro-Hidrolik",
+        "EPLAN",
+        "MIL-STD-810"
+      ],
+      "why_listed": "DERMAN 8x8 zırhlı lojistik destek ve konteyner taşıyıcı aracıyla ağır sınıf taktik tekerlekli lojistik platformları TSK envanterine kazandırıyor. Yüksek tonajlı şasi mühendisliği, hidrolik kanca/yükleme otomasyonu, zırhlı kabin ergonomisi ve askeri üstyapı elektroniği alanlarında somut mühendislik sorumluluğu sunuyor.",
+      "culture": "Tarsus'taki geniş seri üretim tesisleri ile Ankara'daki savunma Ar-Ge ekibini birleştiren, ağır araç ve lojistik sistemlerde disiplinli üretim kültürü.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "tumosan-savunma",
+      "name": "TÜMOSAN",
+      "website": "https://www.tumosan.com.tr",
+      "city": "İstanbul",
+      "location_detail": "İstanbul (Ar-Ge & Yönetim) & Selçuklu, Konya (Motor ve Araç Üretimi)",
+      "category": "land-systems-testing",
+      "focus_areas": [
+        "Yerli Askeri Dizel Motorlar (ALP Güç Grubu)",
+        "Taktik Tekerlekli Zırhlı Araç (PUSAT)",
+        "Marinize Savunma Motorları",
+        "Transmisyon ve Aktarma Organları",
+        "Motor Dinamometre Testleri"
+      ],
+      "tech_stack": [
+        "C/C++ (ECU)",
+        "MATLAB/Simulink",
+        "CATIA / SolidWorks",
+        "ANSYS CFD / FEA",
+        "CAN / J1939",
+        "Motor Test & Kalibrasyon"
+      ],
+      "why_listed": "Konya'daki entegre motor üretim altyapısını savunma sanayine taşıyarak PUSAT taktik tekerlekli zırhlı aracı, ALP güç grubu ve marinize dizel motor projelerini geliştiriyor. İçten yanmalı motor bloğu tasarımından döküm/talaşlı imalata ve ECU kalibrasyonuna kadar dikey entegre güç grubu mühendisliği deneyimi sunuyor.",
+      "culture": "Köklü yerli motor üretim geleneğini modern savunma Ar-Ge projeleriyle buluşturan, İstanbul ve Konya arasında çalışan sanayi odaklı yapı.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "mpg-makina",
+      "name": "MPG Makina",
+      "website": "https://www.mpg.com.tr",
+      "city": "Konya",
+      "location_detail": "Büyükkayacık OSB (2. OSB), Selçuklu / Konya",
+      "category": "land-systems-testing",
+      "focus_areas": [
+        "Mayına Karşı Kısmi Korumalı Kurtarıcı (M4K)",
+        "8x8 Zırhlı Araç Kurtarma Üstyapıları",
+        "Ağır Sınıf Savunma Hidroliği ve Vinçler",
+        "Teleskopik Bom ve Çeki Sistemleri",
+        "Platform Alt Sistem Entegrasyonu"
+      ],
+      "tech_stack": [
+        "SolidWorks / CATIA",
+        "ANSYS",
+        "Hidrolik Devre Tasarımı",
+        "PLC / CANopen",
+        "EPLAN",
+        "STANAG 4569"
+      ],
+      "why_listed": "Türk Silahlı Kuvvetleri envanterindeki M4K (Seyit 8x8) mayına karşı korumalı zırhlı kurtarıcı aracını özgün ağır hidrolik vinç ve bom sistemleriyle geliştiriyor. Yüksek mukavemetli çelik konstrüksiyon, ağır hidrolik devre tasarımı ve saha kurtarma otomasyonu üzerine çalışan mekanik ve mekatronik mühendisleri için Konya'daki en güçlü savunma adreslerinden biri.",
+      "culture": "Ağır makina ve hidrolik tasarım tecrübesini askeri kurtarma ve zırhlı araç projelerine başarıyla uyarlayan, üretimle iç içe mühendislik ortamı.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "mke-savunma",
+      "name": "MKE (Makine ve Kimya Endüstrisi)",
+      "website": "https://www.mke.gov.tr",
+      "city": "Ankara",
+      "location_detail": "Yenimahalle, Ankara (Genel Müdürlük) & Kırıkkale / Çankırı (Ar-Ge ve Üretim)",
+      "category": "land-systems-testing",
+      "focus_areas": [
+        "Kundağı Motorlu ve Çekili Obüsler (E-FIRTINA, BORAN, YAVUZ)",
+        "Hibrit Tahrikli Ağır Silah Platformları",
+        "Atış Kontrol ve Balistik Mühendislik",
+        "Yakın Hava Savunma Sistemleri",
+        "Otomatik Mühimmat Doldurma Mekaniği"
+      ],
+      "tech_stack": [
+        "Siemens NX / SolidWorks",
+        "ANSYS / LS-DYNA",
+        "C/C++",
+        "PLC / Hareket Kontrol",
+        "CAN Bus",
+        "İç/Dış Balistik Simülasyon"
+      ],
+      "why_listed": "105mm havadan taşınabilir BORAN obüsü, kamyona monteli YAVUZ, hibrit elektrikli tahrik ve otomatik mühimmat yükleme mekanizmaları barındıran yeni nesil obüs ve yakın hava savunma projelerini yönetiyor. Ağır namlu mekaniği, geri tepme hidroliği, hibrit araç tahriki ve yüksek enerjili test sahalarında çalışmak isteyen mühendisler için ölçek ve derinlik sunuyor.",
+      "culture": "Yüzlerce yıllık sanayi mirasını Ar-Ge dönüşümüyle yenileyen, atış poligonları ve ağır test altyapılarıyla desteklenen kurumsal savunma sanayi yapısı.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "unirobotics",
+      "name": "UNIROBOTICS",
+      "website": "https://www.unirobotics.com.tr",
+      "city": "İstanbul",
+      "location_detail": "Dudullu OSB (İMES), Ümraniye / İstanbul",
+      "category": "land-systems-testing",
+      "focus_areas": [
+        "Uzaktan Komutalı Silah Sistemleri (TRAKON UKSS)",
+        "Çift Eksenli Stabilize Kule Kontrolü",
+        "Atış Kontrol Elektroniği ve Balistik Hesap",
+        "İKA ve SİDA Silah Entegrasyonu",
+        "Görüntü İşleme Destekli Hedef Takip"
+      ],
+      "tech_stack": [
+        "C/C++",
+        "STM32 / RTOS",
+        "MATLAB/Simulink",
+        "ROS2",
+        "CAN Bus / Ethernet",
+        "SolidWorks / ANSYS"
+      ],
+      "why_listed": "SYS (CANiK) grubunun robotik ve akıllı kule şirketi olarak TRAKON 30, TRAKON LITE ve TRAKON TARGAN UKSS ailelerini hem İKA'lara hem zırhlı kara ve deniz platformlarına entegre ediyor. Küçük ve çevik Ar-Ge kadrosu sayesinde jiroskopik stabilizasyon, servo kontrol, atış kontrol algoritmaları ve gerçek atış testlerinde hızlı sorumluluk alma imkanı tanıyor.",
+      "culture": "Ümraniye İMES merkezli, hızlı prototipleme yapan, genç ve uzman mühendislerin doğrudan çalışan kule sistemlerine kod ve tasarım ürettiği çevik ekip.",
+      "size": "Startup (<50)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "deico-muhendislik",
+      "name": "DEICO Mühendislik",
+      "website": "https://deico.com.tr",
+      "city": "Ankara",
+      "location_detail": "Ankara Teknopark, Yenimahalle & HAB OSB, Kahramankazan / Ankara",
+      "category": "land-systems-testing",
+      "focus_areas": [
+        "Otomatik Test Ekipmanları (ATE)",
+        "Donanım Döngüde Test (HIL) Sistemleri",
+        "Aviyonik Veri Yolu Testi (MIL-STD-1553 / ARINC-429)",
+        "PXI/PXIe Tabanlı Ölçüm ve Test İstasyonları",
+        "Özel Test Kablajı ve Arayüz Birimleri"
+      ],
+      "tech_stack": [
+        "LabVIEW / TestStand",
+        "C/C++ / C#",
+        "PXI / PXIe",
+        "MIL-STD-1553 / ARINC-429",
+        "CAN / RS-422/485",
+        "Altium Designer"
+      ],
+      "why_listed": "Türkiye'de savunma ve havacılık ana yüklenicilerinin LRU/elektronik kart ve sistem doğrulama hatları için anahtar teslim ATE ve HIL test sistemleri tasarlayan öncü uzman firmalardan biri. Donanım, gömülü arayüz, PXI enstrümantasyon ve test otomasyon yazılımını aynı projede birleştirmek isteyen test ve elektronik mühendisleri için biçilmiş kaftan.",
+      "culture": "Ankara Teknopark ve HAB OSB'de proje bazlı terzi usulü mühendislik üreten, NI Alliance Partner ekosisteminde teknik derinliğe odaklanan uzman ekip.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "infinite-hil",
+      "name": "INFINITE-HIL",
+      "website": "https://infinitehil.com",
+      "city": "İstanbul",
+      "location_detail": "Teknopark İstanbul (Cube Incubation), Pendik / İstanbul",
+      "category": "land-systems-testing",
+      "focus_areas": [
+        "Modüler HIL (Hardware-in-the-Loop) Platformları",
+        "3 Eksenli Hareket ve Uçuş Kontrol Test Makineleri",
+        "Gerçek Zamanlı Kontrol Doğrulama",
+        "Sensör ve Aktüatör Döngüde Simülasyon",
+        "Özel Mekatronik Test Düzenekleri"
+      ],
+      "tech_stack": [
+        "C/C++",
+        "MATLAB/Simulink",
+        "Python",
+        "EtherCAT / CAN",
+        "Gerçek Zamanlı Linux / RTOS",
+        "SolidWorks"
+      ],
+      "why_listed": "Uçuş kontrol ve otonom platform bilgisayarlarını laboratuvar ortamında 3 eksenli fiziksel hareketle doğrulayan modüler HIL test platformları (INFINITE-HIL X1) geliştiriyor. Kontrol teorisi, gerçek zamanlı simülasyon, servo hareket kontrolü ve mekanik test düzeneği tasarımına meraklı genç mühendislere ürün odaklı startup çevikliği sunuyor.",
+      "culture": "Teknopark İstanbul Cube Incubation merkezli, araştırma-ürünleştirme döngüsünü hızlı tutan yenilikçi ve çok disiplinli deep-tech girişimi.",
+      "size": "Startup (<50)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "volt-teknoloji",
+      "name": "Volt Teknoloji",
+      "website": "https://voltteknoloji.com.tr",
+      "city": "İzmir",
+      "location_detail": "Gaziemir, İzmir",
+      "category": "land-systems-testing",
+      "focus_areas": [
+        "Askeri Güç Elektroniği ve Motor Sürücüler",
+        "MIL-STD-810 Çevresel Koşul ve Kalifikasyon Testleri",
+        "Yüksek Performanslı Elektrik Motorları",
+        "Elektromekanik Tahrik Sistemleri",
+        "Malzeme ve Hasar Analizi Laboratuvarı"
+      ],
+      "tech_stack": [
+        "Altium Designer",
+        "C/C++ (DSP / MCU)",
+        "MATLAB/Simulink",
+        "ANSYS Maxwell / Termal",
+        "MIL-STD-810",
+        "CMM / İklimlendirme Testi"
+      ],
+      "why_listed": "Savunma ve havacılık platformları için yüksek verimli elektrik motorları, sürücüler ve güç elektroniği sistemleri geliştirirken bünyesindeki akredite test laboratuvarında MIL-STD-810 çevre koşulu, tuz sisi ve mekanik doğrulama testlerini icra ediyor. Ege Bölgesi'nde hem güç elektroniği tasarımı hem fiziksel kalifikasyon testi yapabilen nadir savunma mühendisliği adreslerinden.",
+      "culture": "Saya Holding bünyesinde Great Place to Work sertifikalı, içten gelişimi ve laboratuvar-tasarım entegrasyonunu destekleyen modern mühendislik kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "isbir-elektrik",
+      "name": "İşbir Elektrik",
+      "website": "https://www.isbirelektrik.com.tr",
+      "city": "Balıkesir",
+      "location_detail": "Gaziosmanpaşa OSB, Altıeylül / Balıkesir & Çankaya, Ankara",
+      "category": "land-systems-testing",
+      "focus_areas": [
+        "Taktik Sessiz Askeri Jeneratör Setleri",
+        "Özgün Alternatör Tasarımı (10-2000 kVA)",
+        "400 Hz Dinamik Frekans Konvertörleri",
+        "Sahra Güç Dağıtım ve Hibrit Enerji Sistemleri",
+        "Askeri Yer Destek Güç Üniteleri"
+      ],
+      "tech_stack": [
+        "ANSYS Maxwell",
+        "SolidWorks",
+        "PLC / SCADA",
+        "CANopen / Modbus",
+        "Güç Elektroniği",
+        "MIL-STD-810 / EMI-EMC"
+      ],
+      "why_listed": "TSKGV iştiraki olarak Türkiye'de 10 kVA'dan 2000 kVA'ya özgün askeri alternatörleri sıfırdan tasarlayıp üreten tek firma konumunda; İHA yer kontrol istasyonlarından radar ve komuta merkezlerine kadar taktik sessiz jeneratörler ve 400 Hz frekans konvertörleri sağlıyor. Elektrik makinaları tasarımı, güç elektroniği, akustik izolasyon ve saha güç dağıtımı mühendisleri için stratejik bir okul.",
+      "culture": "Balıkesir'deki entegre Ar-Ge/üretim üssü ile Ankara savunma koordinasyonunu birleştiren, TSKGV disiplinine ve yüksek yerlilik hedefine odaklanan köklü yapı.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "hidroan-hidrolik",
+      "name": "HİDROAN Ankara Hidrolik",
+      "website": "https://hidroan.com.tr",
+      "city": "Ankara",
+      "location_detail": "ASO 1. OSB, Sincan & Ostim OSB, Yenimahalle / Ankara",
+      "category": "land-systems-testing",
+      "focus_areas": [
+        "Zırhlı Araç ve Lançer Hidrolik Sistemleri",
+        "Elektro-Hidrolik Aktüatör ve Dengeleme Silindirleri",
+        "Yüksek Basınçlı Hidrolik Güç Üniteleri (HPU)",
+        "Platform Kaldırma ve Stabilizasyon",
+        "Özel Amaçlı Savunma Hidrolik Blokları"
+      ],
+      "tech_stack": [
+        "SolidWorks / CATIA",
+        "ANSYS",
+        "Automation Studio",
+        "Proportional / Servo Hidrolik",
+        "CAN Bus / PLC",
+        "CNC / Hassas Honlama"
+      ],
+      "why_listed": "Zırhlı kara araçları, füze lançerleri ve askeri platformların seviyeleme (leveling), stabilizasyon, kapak/rampa tahriki ve yüksek basınçlı elektro-hidrolik aktüatör alt sistemlerini yerli olarak tasarlayıp üretiyor. Akışkan gücü, oransal valf kontrolü, sızdırmazlık mühendisliği ve ağır görev elektro-hidrolik entegrasyonuna odaklanan mühendisler için sektörün kilit tedarikçilerinden.",
+      "culture": "Sincan ASO 1. OSB'deki 30.000 m² üretim tesisi ve Ar-Ge merkeziyle büyük ana yüklenicilere doğrudan çözüm üreten, uygulamalı mühendislik ağırlıklı yapı.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis"
+    }
+  ]
+}

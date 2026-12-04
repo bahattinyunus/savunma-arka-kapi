@@ -134,14 +134,14 @@ class TestRealRepositoryIntegrity(unittest.TestCase):
             companies.extend(payload["companies"])
         return json_files, companies
 
-    def test_six_category_files_exist_and_validate_cleanly(self) -> None:
+    def test_eight_category_files_exist_and_validate_cleanly(self) -> None:
         json_files, companies = self._load_all_source_companies()
         self.assertEqual(
             len(json_files),
-            6,
-            f"Tam olarak 6 kategori JSON dosyası bekleniyor, bulunan: {len(json_files)}",
+            8,
+            f"Tam olarak 8 kategori JSON dosyası bekleniyor, bulunan: {len(json_files)}",
         )
-        self.assertGreaterEqual(len(companies), 90)
+        self.assertGreaterEqual(len(companies), 120)
 
         code, output = run_validate_silent(REPO_ROOT)
         self.assertEqual(code, 0, f"validate_repository başarısız oldu:\n{output}")
@@ -164,7 +164,7 @@ class TestRealRepositoryIntegrity(unittest.TestCase):
     def test_unique_ids_names_and_normalized_domains(self) -> None:
         _, companies = self._load_all_source_companies()
         total = len(companies)
-        self.assertGreaterEqual(total, 90, f"En az 90 şirket bekleniyor, bulunan: {total}")
+        self.assertGreaterEqual(total, 120, f"En az 120 şirket bekleniyor, bulunan: {total}")
 
         ids = [c["id"] for c in companies]
         names = [c["name"].strip().casefold() for c in companies]

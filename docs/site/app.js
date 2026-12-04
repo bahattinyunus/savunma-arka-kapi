@@ -12,6 +12,8 @@
     'naval-space-aerospace': { emoji: '🚀', badge: 'Deniz, Uzay & Havacılık', color: '#8b5cf6' },
     'robotics-mechatronics-power': { emoji: '🦾', badge: 'Robotik, Mekatronik & Güç', color: '#ec4899' },
     'cyber-simulation-software': { emoji: '🔐', badge: 'Siber Güvenlik & Simülasyon', color: '#3b82f6' },
+    'optics-laser-sensors': { emoji: '🔦', badge: 'Elektro-Optik, Lazer & Sensör', color: '#f43f5e' },
+    'land-systems-testing': { emoji: '🛡️', badge: 'Kara Sistemleri & Test', color: '#14b8a6' },
   };
 
   const CSV_COLUMNS = [

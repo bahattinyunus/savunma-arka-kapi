@@ -40,6 +40,8 @@ body:
         - Deniz, Uzay ve Havacılık Sistemleri
         - Robotik, Mekatronik, Malzeme ve Güç Sistemleri
         - Siber Güvenlik, Simülasyon ve Kritik Yazılım
+        - Elektro-Optik, Lazer, Fotonik ve Sensörler
+        - Kara Sistemleri, Platform Elektroniği ve Test
         - Diğer
     validations:
       required: true

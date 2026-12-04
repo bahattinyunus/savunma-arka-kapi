@@ -22,6 +22,8 @@ VALID_CATEGORIES = frozenset(
         "naval-space-aerospace",
         "robotics-mechatronics-power",
         "cyber-simulation-software",
+        "optics-laser-sensors",
+        "land-systems-testing",
     }
 )
 VALID_SIZES = frozenset({"Startup (<50)", "Orta Ölçekli (50-250)", "Büyüyen (250+)"})

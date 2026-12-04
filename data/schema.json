@@ -20,7 +20,9 @@
         "embedded-avionics",
         "naval-space-aerospace",
         "robotics-mechatronics-power",
-        "cyber-simulation-software"
+        "cyber-simulation-software",
+        "optics-laser-sensors",
+        "land-systems-testing"
       ]
     },
     "category_name": {
@@ -89,7 +91,9 @@
             "embedded-avionics",
             "naval-space-aerospace",
             "robotics-mechatronics-power",
-            "cyber-simulation-software"
+            "cyber-simulation-software",
+            "optics-laser-sensors",
+            "land-systems-testing"
           ]
         },
         "focus_areas": {

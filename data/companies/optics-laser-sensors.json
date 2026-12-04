@@ -1,0 +1,396 @@
+{
+  "category_id": "optics-laser-sensors",
+  "category_name": "Elektro-Optik, Lazer, Fotonik ve Sensörler",
+  "companies": [
+    {
+      "id": "fiberlast",
+      "name": "FiberLAST",
+      "website": "https://www.fiberlast.com.tr",
+      "city": "Ankara",
+      "location_detail": "ODTÜ Teknokent",
+      "category": "optics-laser-sensors",
+      "focus_areas": [
+        "Fiber Lazer Sistemleri",
+        "Ultrakısa Atımlı (fs/ps/ns) Lazerler",
+        "DIRCM ve LiDAR Lazer Kaynakları",
+        "Lazer Detonatör Sistemleri"
+      ],
+      "tech_stack": [
+        "Fiber Optik Tasarım",
+        "Lazer Fiziği / Rezonatör",
+        "Zemax",
+        "C/C++",
+        "Gömülü Sistemler",
+        "Optomekanik"
+      ],
+      "why_listed": "Türkiye'nin ilk yerli fiber lazer üreticilerinden biri olarak savunma (DIRCM, LiDAR, lazer ateşleme) ve sanayi için kritik lazer kaynakları geliştirir; fotonik laboratuvarı ve doğrudan ürün üretme deneyimine sahip mühendisler için yüksek sorumluluk sunar.",
+      "culture": "ODTÜ Teknokent merkezli, yarı-akademik Ar-Ge derinliğini doğrudan ticari ve savunma ürünlerine dönüştüren uzman mühendislik kültürü.",
+      "size": "Startup (<50)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "qubitrium",
+      "name": "Qubitrium",
+      "website": "https://www.qubitrium.tech",
+      "city": "İstanbul",
+      "location_detail": "Tuzla / Özyeğin Üniversitesi Kampüsü",
+      "category": "optics-laser-sensors",
+      "focus_areas": [
+        "Kuantum Fotonik",
+        "Kuantum Anahtar Dağıtımı (QKD)",
+        "Uydu Kuantum Haberleşmesi (QubitCore)",
+        "Kuantum Algılama ve Dolanık Foton Kaynakları"
+      ],
+      "tech_stack": [
+        "Kuantum Optik",
+        "FPGA / Zaman Etiketleme",
+        "C/C++",
+        "Python",
+        "Zemax / Lumerical",
+        "Fotonik Entegre Devreler"
+      ],
+      "why_listed": "CubeSat uyumlu kuantum haberleşme faydalı yükleri ve kuantum kriptografi donanımları geliştiren öncü bir derin teknoloji şirketidir; tek-foton deneyimi, FPGA senkronizasyonu ve fotonik portfolyosu güçlü yeteneklere nadir bir Ar-Ge sahası açar.",
+      "culture": "Akademi ve derin teknoloji girişimciliğini birleştiren, uluslararası Ar-Ge projeleriyle beslenen çevik ve araştırma odaklı ekip.",
+      "size": "Startup (<50)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "mikrosens",
+      "name": "Mikrosens",
+      "website": "https://www.mikrosens.com.tr",
+      "city": "Ankara",
+      "location_detail": "ODTÜ Teknokent",
+      "category": "optics-laser-sensors",
+      "focus_areas": [
+        "CMOS-MEMS Mikrobolometre Sensörler",
+        "Soğutmasız Kızılötesi (IR) Dedektörler",
+        "Minyatür Termal Kamera Çekirdekleri",
+        "Fabrikasız Yarı İletken (Fabless) Tasarım"
+      ],
+      "tech_stack": [
+        "MEMS Tasarım",
+        "CMOS / ROIC",
+        "C/C++",
+        "FPGA / VHDL",
+        "Görüntü İşleme",
+        "Termal Kalibrasyon"
+      ],
+      "why_listed": "ODTÜ MEMS Merkezi spin-off'u olarak standart CMOS süreçleriyle üretilebilen patentli soğutmasız mikrobolometre ve termal kamera çekirdekleri geliştirir; yarı iletken, ROIC, MEMS ve termal görüntü işleme tutkunları için benzersiz bir butik adrestir.",
+      "culture": "Yarı iletken ve MEMS Ar-Ge disipliniyle çalışan, teknik derinliği yüksek ve küçük çekirdek mühendislik ekibi.",
+      "size": "Startup (<50)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "opsin",
+      "name": "Opsin Elektro Optik",
+      "website": "https://opsin.com.tr",
+      "city": "Ankara",
+      "location_detail": "ODTÜ Teknokent / Çankaya",
+      "category": "optics-laser-sensors",
+      "focus_areas": [
+        "Stabilize EO/IR Gimbal Sistemleri",
+        "Yıldız İzler (Star Tracker) ve Güneş Sensörü",
+        "Lazer Mesafe Ölçer ve Aydınlatıcılar",
+        "Uzay ve Hava Platformu Faydalı Yükleri"
+      ],
+      "tech_stack": [
+        "Zemax",
+        "C/C++",
+        "FPGA",
+        "Görüntü İşleme / OpenCV",
+        "Kontrol Teorisi / Gimbal",
+        "SolidWorks"
+      ],
+      "why_listed": "Hava, kara, deniz ve uydu platformları için gimbal, yıldız izler ve lazer alt sistemlerini uçtan uca geliştirir; büyük savunma devlerine kıyasla optik, FPGA ve kontrol algoritmalarında çok daha hızlı uçtan uca sorumluluk verir.",
+      "culture": "ODTÜ Teknokent ve Çankaya ofislerinde genç, disiplinlerarası mühendislerin doğrudan sahaya çıkan donanımlar ürettiği dinamik Ar-Ge ortamı.",
+      "size": "Startup (<50)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "optonik",
+      "name": "Optonik Yarı İletken",
+      "website": "https://optonik.com",
+      "city": "Ankara",
+      "location_detail": "ODTÜ Teknokent",
+      "category": "optics-laser-sensors",
+      "focus_areas": [
+        "Bileşik Yarı İletken Fotonik Aygıtlar",
+        "SWIR / MWIR / LWIR Kızılötesi Sensörler",
+        "Çok Bantlı Termal Görüntüleme",
+        "Kuantum Aygıt ve Nanofotonik Ar-Ge"
+      ],
+      "tech_stack": [
+        "Yarı İletken Fiziği",
+        "Lumerical / TCAD",
+        "MATLAB",
+        "C/C++",
+        "Temiz Oda / Karakterizasyon",
+        "Kriyojenik Ölçüm"
+      ],
+      "why_listed": "SWIR'den VLWIR'a uzanan bantlarda bileşik yarı iletken tabanlı kızılötesi fotodedektörler ve sensör prototipleri geliştirir; aygıt fiziği, nanofotonik simülasyon ve elektro-optik karakterizasyonda derinleşmek isteyenler için nadir bir merkezdir.",
+      "culture": "Akademik temel araştırmayı sanayi prototiplerine dönüştüren, laboratuvar ve yarı iletken aygıt mühendisliği odaklı yapı.",
+      "size": "Startup (<50)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "quark-optical",
+      "name": "Quark Optical (QRK)",
+      "website": "https://www.quarkoptical.com",
+      "city": "İstanbul",
+      "location_detail": "Teknopark İstanbul",
+      "category": "optics-laser-sensors",
+      "focus_areas": [
+        "Tek Foton Dedektörleri (SPAD / APD)",
+        "Zaman Etiketleyiciler (Time Tagger)",
+        "Elektro-Optik Algılama Modülleri",
+        "Sismik-Akustik Tespit Sistemleri (SAR-6 / SATES)"
+      ],
+      "tech_stack": [
+        "FPGA / Yüksek Hızlı Sayısal Tasarım",
+        "C/C++",
+        "Analog / Düşük Gürültülü PCB",
+        "Python",
+        "DSP",
+        "Optik Algılama"
+      ],
+      "why_listed": "Teknopark İstanbul kuluçkasından çıkarak tek foton dedektörleri, pikosaniye çözünürlüklü zaman etiketleyiciler ve saha algılama cihazları üretir; yüksek hızlı elektronik, FPGA ve optik sensör prototipleme portfolyosuna doğrudan değer verir.",
+      "culture": "Girişimci, hızlı prototipleme odaklı ve donanım-yazılım sınırında özgün sensör sistemleri çıkaran yüksek tempolu teknoloji ekibi.",
+      "size": "Startup (<50)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "transvaro",
+      "name": "Transvaro",
+      "website": "https://www.transvaro.com",
+      "city": "İstanbul",
+      "location_detail": "Küçükçekmece",
+      "category": "optics-laser-sensors",
+      "focus_areas": [
+        "Termal Görüntüleme ve Gece Görüş Sistemleri",
+        "Silah Üstü Nişangâh ve Periskoplar",
+        "Lazer Mesafe Ölçer ve Aydınlatıcılar",
+        "Askeri Elektro-Optik Gözetleme"
+      ],
+      "tech_stack": [
+        "Optik ve Optomekanik Tasarım",
+        "Zemax",
+        "C/C++",
+        "Gömülü Sistemler",
+        "MIL-STD Çevre Testleri",
+        "CAD / SolidWorks"
+      ],
+      "why_listed": "Türkiye'nin köklü elektro-optik üreticilerinden biri olarak gece görüş gözlüklerinden termal nişangâhlara kadar seri üretim sahada kullanılan sistemler geliştirir; pratik optik montaj, kalifikasyon ve gömülü elektro-optik tecrübesi kazandırır.",
+      "culture": "Tasarım, optik üretim ve askeri kalite testlerini aynı çatı altında yürüten köklü ve ürün odaklı savunma sanayi kültürü.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "ermaksan-optoelektronik",
+      "name": "Ermaksan Optoelektronik",
+      "website": "https://www.ermaksan.com.tr",
+      "city": "Bursa",
+      "location_detail": "Nilüfer OSB",
+      "category": "optics-laser-sensors",
+      "focus_areas": [
+        "Yerli Yarı İletken Lazer Çipi (Eon Photonics)",
+        "Diyot Lazer Modülleri",
+        "Yüksek Güçlü Fiber Lazer Rezonatörleri",
+        "Lazer Eklemeli İmalat Sistemleri"
+      ],
+      "tech_stack": [
+        "Yarı İletken Lazer Fiziği",
+        "Optoelektronik Paketleme",
+        "Fiber Lazer / Rezonatör",
+        "C/C++",
+        "CNC / Gerçek Zamanlı Kontrol",
+        "Temiz Oda Üretimi"
+      ],
+      "why_listed": "Türkiye'nin ilk özel sektör yarı iletken optoelektronik Ar-Ge merkezini kurarak milli lazer çipi ve yüksek güçlü fiber lazer rezonatörü üretmektedir; fotonik çip, diyot lazer paketleme ve lazer fiziğinde ölçekli üretim deneyimi sunar.",
+      "culture": "Güçlü sanayi altyapısını ileri yarı iletken Ar-Ge yatırımlarıyla birleştiren, dikey entegrasyona ve ihracata odaklı büyük ölçekli teknoloji merkezi.",
+      "size": "Büyüyen (250+)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "saver",
+      "name": "SAVER İleri Savunma Teknolojileri",
+      "website": "https://saver.com.tr",
+      "city": "Bursa",
+      "location_detail": "Nilüfer OSB",
+      "category": "optics-laser-sensors",
+      "focus_areas": [
+        "FBG (Fiber Bragg Grating) Optik Sensörler",
+        "Yüksek Güçlü SM Fiber Lazerler",
+        "Lazer Haberleşme (LAHAS) ve Köreltme (LAGKÖS)",
+        "QCW Dizgi Lazer Diyot Modülleri"
+      ],
+      "tech_stack": [
+        "Fiber Optik / FBG Tasarım",
+        "Optik Sinyal İşleme",
+        "C/C++",
+        "FPGA",
+        "Lazer Diyot Sürücü Elektroniği",
+        "Optomekanik"
+      ],
+      "why_listed": "Türkiye'de yerli FBG fiber optik sensörleri (ANKA-2 yapısal izleme ve sınır güvenliği uygulamaları), lazer haberleşme ve geçici köreltme sistemlerini geliştirir; fiber optik algılama ve lazer donanımı çalışan mühendisler için güçlü bir adrestir.",
+      "culture": "Bursa sanayi ekosisteminde savunma sanayiine yönelik niş lazer ve fiber optik alt sistemler geliştiren Ar-Ge ve üretim odaklı yapı.",
+      "size": "Orta Ölçekli (50-250)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "ob-sensor",
+      "name": "OB Sensor Technologies",
+      "website": "https://www.obsensor.com",
+      "city": "Ankara",
+      "location_detail": "Teknopark Ankara",
+      "category": "optics-laser-sensors",
+      "focus_areas": [
+        "Fiber Optik Sensörler",
+        "MEMS ve Ataletsel Sensör Teknolojileri",
+        "GNSS-Bağımsız GNC İvmeölçerleri (FQA-550)",
+        "Zorlu Ortam Okuma Elektroniği"
+      ],
+      "tech_stack": [
+        "Düşük Gürültülü Analog Tasarım",
+        "MEMS / Fiber Optik Algılama",
+        "C/C++",
+        "DSP / Kalman Filtreleme",
+        "PCB Tasarım",
+        "Çevresel Kalifikasyon"
+      ],
+      "why_listed": "GNSS erişiminin olmadığı zorlu savunma ortamları için yüksek hassasiyetli ataletsel ve fiber optik sensörler geliştirir; sıfırdan sensör okuma elektroniği, mekanik paketleme ve kalifikasyon döngülerinde pratik yetkinlik arar.",
+      "culture": "Teknopark Ankara merkezli, çok disiplinli donanım tasarımı ve saha doğrulamasına odaklanan çevik sensör Ar-Ge ekibi.",
+      "size": "Startup (<50)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "sensorsan",
+      "name": "Sensorsan",
+      "website": "https://www.sensorsan.com",
+      "city": "Ankara",
+      "location_detail": "Gazi Teknopark",
+      "category": "optics-laser-sensors",
+      "focus_areas": [
+        "Ataletsel Navigasyon Sensörleri (IMU / INS)",
+        "MEMS ve Fiber Optik Jiroskop Sistemleri",
+        "Sensör Füzyonu ve Kalibrasyon",
+        "Hassas Ölçüm Elektroniği"
+      ],
+      "tech_stack": [
+        "C/C++",
+        "Gömülü Sistemler / STM32",
+        "Kalman / INS Algoritmaları",
+        "MATLAB",
+        "Analog / Sayısal PCB",
+        "Sıcaklık Kompanzasyonu"
+      ],
+      "why_listed": "Gazi Teknopark bünyesinde savunma ve havacılık için ataletsel ölçüm birimleri ve sensör kalibrasyon altyapıları geliştirir; gömülü sensör işleme, Kalman filtreleme ve donanım-yazılım entegrasyonunda somut proje geçmişine önem verir.",
+      "culture": "Sensör mühendisliği ve navigasyon algoritmaları etrafında şekillenen, bürokrasisi düşük ve teknik odaklı teknokent kültürü.",
+      "size": "Startup (<50)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "nanodev",
+      "name": "Nanodev Scientific",
+      "website": "https://www.nanodev.com.tr",
+      "city": "Ankara",
+      "location_detail": "Bilkent Cyberpark",
+      "category": "optics-laser-sensors",
+      "focus_areas": [
+        "Elektro-Optik ve Lazer Sistemleri",
+        "Yüzey Plazmon Rezonansı (SPR) Biyosensörleri",
+        "Optik Litografi Sistemleri",
+        "Savunma ve Biyomedikal Fotonik Cihazlar"
+      ],
+      "tech_stack": [
+        "Optik / Fotonik Tasarım",
+        "Lazer Sistemleri",
+        "Python / C++",
+        "Gömülü Kontrol",
+        "Plazmonik / İnce Film",
+        "Optomekanik"
+      ],
+      "why_listed": "Bilkent Cyberpark'ta SPR tabanlı optik biyosensörlerden litografi ve savunma elektro-optik düzeneklerine kadar yüksek katma değerli cihazlar geliştirir; deneysel fotonik, optik ölçüm ve cihaz prototipleme pratiği olan yeteneklere alan açar.",
+      "culture": "Bilkent ekosistemine yakın, çok disiplinli optik-elektronik cihaz geliştirme ve bilimsel enstrümantasyon odaklı Ar-Ge kültürü.",
+      "size": "Startup (<50)",
+      "remote_policy": "Hibrit"
+    },
+    {
+      "id": "nanovak",
+      "name": "Nanovak",
+      "website": "https://www.nanovak.com",
+      "city": "Ankara",
+      "location_detail": "Hacettepe Teknokent",
+      "category": "optics-laser-sensors",
+      "focus_areas": [
+        "Optik İnce Film Kaplama Sistemleri",
+        "Vakum ve Plazma Destekli Buharlaştırma",
+        "Savunma Optiği İçin AR / IR Kaplama Altyapıları",
+        "Uzay Simülatörleri ve Vakum Lehimleme"
+      ],
+      "tech_stack": [
+        "Vakum Teknolojileri",
+        "İnce Film Optik Tasarım",
+        "PLC / Gömülü Otomasyon",
+        "C# / C++",
+        "Plazma / Elektron Işını",
+        "CAD / Mekanik Tasarım"
+      ],
+      "why_listed": "Savunma sanayi ve araştırma merkezleri için özel tasarım optik kaplama sistemleri ve uzay simülatörleri üretir; ince film optiği, vakum fiziği ve yüksek hassasiyetli cihaz otomasyonunda uygulamalı mühendislik deneyimi sunar.",
+      "culture": "Hacettepe Teknokent merkezli, özel tasarım bilimsel/endüstriyel vakum ve kaplama cihazları üreten uzman mühendislik atölyesi.",
+      "size": "Startup (<50)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "mylaser",
+      "name": "Mylaser",
+      "website": "https://mylaser.com.tr",
+      "city": "Ankara",
+      "location_detail": "Hacettepe Teknokent / Başkent OSB",
+      "category": "optics-laser-sensors",
+      "focus_areas": [
+        "Kızılötesi Lazer Aydınlatıcı ve İşaretleyiciler",
+        "Silah Üstü Lazer Noktalayıcılar (KAHİN)",
+        "Askeri Tip NVIS / IR Aydınlatma Sistemleri",
+        "Opto-Mekanik ve Elektro-Optik Test Düzenekleri"
+      ],
+      "tech_stack": [
+        "Lazer Diyot / Sürücü Devreleri",
+        "Optomekanik Tasarım",
+        "Zemax / SolidWorks",
+        "C/C++",
+        "MIL-STD Dayanım Tasarımı",
+        "PCB Tasarım"
+      ],
+      "why_listed": "2008'den bu yana askeri standartlarda kızılötesi lazer noktalayıcılar, zırhlı araç aydınlatmaları ve opto-mekanik test sistemleri üretmektedir; sahada görev yapan kompakt lazer ve opto-mekanik ürünler geliştirmek isteyenler için somut bir okuldur.",
+      "culture": "Savunma ve havacılık standartlarına (MIL-STD) uygun hızlı mekanik, optik ve elektronik ürünleştirme odaklı pratik mühendislik yapısı.",
+      "size": "Startup (<50)",
+      "remote_policy": "Ofis"
+    },
+    {
+      "id": "optonom",
+      "name": "Optonom",
+      "website": "https://www.optonom.com.tr",
+      "city": "İzmir",
+      "location_detail": "Teknopark İzmir (İYTE)",
+      "category": "optics-laser-sensors",
+      "focus_areas": [
+        "Görüntüleme ve Aydınlatma Optiği Tasarımı",
+        "Opto-Mekanik Mühendislik ve Işın İzleme",
+        "Yerli Optik Dilatometre ve Bilimsel Ölçüm",
+        "TracePro Optik Simülasyon ve Optimizasyon"
+      ],
+      "tech_stack": [
+        "TracePro",
+        "Zemax",
+        "Optik Tasarım ve Tolerans Analizi",
+        "SolidWorks / CATIA",
+        "Python / Scheme Makro",
+        "Optik Metroloji"
+      ],
+      "why_listed": "Teknopark İzmir'de savunma, medikal ve otomotiv için ileri optik lens/aydınlatma sistemleri tasarlar ve Türkiye'nin ilk yerli optik dilatometresini geliştirmiştir; ışın izleme (ray-tracing), lens optimizasyonu ve optik metroloji uzmanları için nadir bir adrestir.",
+      "culture": "Fizik mühendisleri ve optik tasarımcıların ağırlıkta olduğu, simülasyon ile özgün cihaz Ar-Ge'sini birleştiren İYTE teknopark kültürü.",
+      "size": "Startup (<50)",
+      "remote_policy": "Hibrit"
+    }
+  ]
+}

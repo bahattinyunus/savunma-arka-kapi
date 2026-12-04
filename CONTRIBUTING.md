@@ -58,7 +58,7 @@ python scripts/stats.py
 python -m unittest discover -s tests -v
 ```
 
-- `validate_data.py`: Tüm 6 kategori JSON dosyasını (`ai-autonomy`, `ew-rf-comms`, `embedded-avionics`, `naval-space-aerospace`, `robotics-mechatronics-power`, `cyber-simulation-software`) şema, URL ve benzersiz ID/ad/alan adı kurallarına göre kontrol eder.
+- `validate_data.py`: Tüm 8 kategori JSON dosyasını (`ai-autonomy`, `ew-rf-comms`, `embedded-avionics`, `naval-space-aerospace`, `robotics-mechatronics-power`, `cyber-simulation-software`, `optics-laser-sensors`, `land-systems-testing`) şema, URL ve benzersiz ID/ad/alan adı kurallarına göre kontrol eder.
 - `build_catalog.py`: Web arayüzü ve dokümantasyon için `docs/site/companies.json`, `docs/site/companies.csv` ve `docs/tum-sirketler.md` dosyalarını derler.
 - `stats.py`: `docs/istatistikler.md` ekosistem analiz raporunu günceller.
 - `tests/test_pipeline.py`: Tüm veri ve derleme hattı için birim testlerini çalıştırır.
